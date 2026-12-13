@@ -1,0 +1,43 @@
+2 production intake --included-audio a.wav --included-audio b.wav
+2 production intake
+1 analyze_video episode.mp4
+1 transcribe episode.mp4
+0 production intake --seconds 12 --owner-turn 12 seconds please
+Run a77dde2cda954cfda4714995170a98fa
+0 analyze_video episode.mp4
+0 production approve --owner-turn Yes to both in that order
+0 extract_clips episode.mp4 cuts.json
+0 build_reel clips work/body.mp4 --crossfade 0
+0 make_captions --manifest edit_manifest.json --output work/captions.srt
+1 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 analyze_music analyze a.wav --json analysis.json
+a.wav
+  24.0s | 120.0 BPM (conf 0.92) | RMS -20.11343061291194 dB | crest 18.974286425289762 dB | onsets 1.9583333333333333/s | dynamics 3.3080671340593497 dB | peak at 13.5016875s
+  sizzle: PASS (tempo True, energy True, onsets True, dynamics True)
+
+1 production select --draft draft.json
+0 production select --draft draft.json
+0 analyze_music plan --track a.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json
+Track: /tmp/tmp9e1eajzn/a.wav (120.0 BPM, peak at 13.5016875s)
+Start the music at 7.501687499999999s into the track (section 7.501687499999999–19.5016875s)
+Beat-to-cut distance: cold start mean 0.017s -> planned mean 0.016s (max 0.017s)
+Track peak lands at 6.0s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.807
+
+0 mix_audio work/pre.mp4 a.wav work/master.mp4
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+PASS measured file refusals above and below tolerance
+PASS skipped verifier with handwritten pass and exit zero blocked
+1 review begin --project-dir .
+PASS interrupted before publish, no partial pair
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review check --project-dir .
+0 review begin --project-dir .
+PASS resumed both after publication and during review journal commit
+1 review record --project-dir . --answers happy.json
+0 review record --project-dir . --answers happy.json
+0 review check --project-dir .
+PASS interruption recovery and closure

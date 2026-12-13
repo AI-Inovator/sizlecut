@@ -1,0 +1,6 @@
+PASS clean .claude/skills/sizlecut 18 runtime files 22 profiles 14 aliases
+PASS clean .agents/skills/sizlecut 18 runtime files 22 profiles 14 aliases
+PASS upgrade from simulated older layout .claude/skills/sizlecut 18 runtime files 22 profiles 14 aliases
+PASS upgrade from simulated older layout .agents/skills/sizlecut 18 runtime files 22 profiles 14 aliases
+PASS repeat .claude/skills/sizlecut 18 runtime files 22 profiles 14 aliases
+PASS repeat .agents/skills/sizlecut 18 runtime files 22 profiles 14 aliases

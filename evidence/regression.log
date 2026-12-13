@@ -1,0 +1,454 @@
+0 production intake --project-dir 0 --seconds 45 --owner-turn 45 seconds
+0 production intake --project-dir 1 --minutes 1.25 --owner-turn 1.25 minutes
+0 production intake --project-dir 2 --defaulted --owner-turn default please
+0 production intake --project-dir 3 --defaulted --owner-turn you decide
+1 production intake --project-dir blank --defaulted
+1 production intake --project-dir blank --defaulted --owner-turn no response, use default
+1 production intake --project-dir blank --defaulted --owner-turn not the default
+1 production intake --project-dir blank --defaulted --owner-turn no answer
+1 production intake --project-dir blank --defaulted --owner-turn unknown
+1 production intake --project-dir blank --seconds 120 --owner-turn 45 seconds
+PASS vocabulary, listening exceptions, intake and duration boundaries
+PASS wrong, quiet, muted, cards only, six-second gap, missing peak and natural pauses
+2 production intake --included-audio a.wav --included-audio b.wav
+2 production intake
+1 analyze_video episode.mp4
+1 transcribe episode.mp4
+0 production intake --seconds 12 --owner-turn 12 seconds please
+Run f8b36f52d90c4c2ba86f9874cfc7420b
+0 analyze_video episode.mp4
+0 production approve --owner-turn Yes to both in that order
+0 extract_clips episode.mp4 cuts.json
+0 build_reel clips work/body.mp4 --crossfade 0
+0 make_captions --manifest edit_manifest.json --output work/captions.srt
+1 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 analyze_music analyze a.wav --json analysis.json
+a.wav
+  24.0s | 120.0 BPM (conf 0.92) | RMS -20.11343061291194 dB | crest 18.974286425289762 dB | onsets 1.9583333333333333/s | dynamics 3.3080671340593497 dB | peak at 13.5016875s
+  sizzle: PASS (tempo True, energy True, onsets True, dynamics True)
+
+1 production select --draft draft.json
+0 production select --draft draft.json
+0 analyze_music plan --track a.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json
+Track: /tmp/tmpi7h8c0x4/a.wav (120.0 BPM, peak at 13.5016875s)
+Start the music at 7.501687499999999s into the track (section 7.501687499999999–19.5016875s)
+Beat-to-cut distance: cold start mean 0.017s -> planned mean 0.016s (max 0.017s)
+Track peak lands at 6.0s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.807
+
+2 export_platforms work/pre.mp4 youtube-4k
+1 export_platforms work/pre.mp4 youtube-4k --candidates
+2 export_platforms work/pre.mp4 youtube-1080
+1 export_platforms work/pre.mp4 youtube-1080 --candidates
+2 export_platforms work/pre.mp4 linkedin
+1 export_platforms work/pre.mp4 linkedin --candidates
+2 export_platforms work/pre.mp4 linkedin-square
+1 export_platforms work/pre.mp4 linkedin-square --candidates
+2 export_platforms work/pre.mp4 tiktok
+1 export_platforms work/pre.mp4 tiktok --candidates
+2 export_platforms work/pre.mp4 tiktok-letterbox
+1 export_platforms work/pre.mp4 tiktok-letterbox --candidates
+2 export_platforms work/pre.mp4 instagram-reels
+1 export_platforms work/pre.mp4 instagram-reels --candidates
+2 export_platforms work/pre.mp4 instagram-feed
+1 export_platforms work/pre.mp4 instagram-feed --candidates
+2 export_platforms work/pre.mp4 twitter
+1 export_platforms work/pre.mp4 twitter --candidates
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3 --bg-volume 0
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3 --no-ducking
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3 --bg-end 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3 --music-start 0
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3 --bg-volume 1e-05
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3 --duck-ratio 20 --duck-threshold 0.001
+PASS direct mixer and all export preset refusals
+0 mix_audio work/pre.mp4 a.wav work/master.mp4
+1 export_platforms work/master.mp4 youtube-1080 --candidates --output-dir exports
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+1 review begin --project-dir .
+1 review check --project-dir .
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Fresh verification failed. Repair before delivery.  'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+FAIL alignment_hashes — track, exact plan bytes, master and offset
+FAIL alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 37.7 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 24.9 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: duplicate platform or invalid candidate receipt
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: missing track sha-256
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: repeat stage 11 for this edit
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: stale master or plan. Repeat mix
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: stale master or plan. Repeat mix
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: missing or changed evidence: /tmp/tmpi7h8c0x4/work/captions.srt
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Expecting value: line 1 column 1 (char 0)
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Expecting value: line 1 column 1 (char 0)
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: stage 1 choice changed. Recover the owner turn or repeat intake
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: stage 1 requires the owner’s reply and a positive target. How long would you like this reel to be? About two minutes is the default.
+
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: requested profile absent from selection: funk
+
+1 export_platforms work/pre.mp4 --deliver
+1 export_platforms work/pre.mp4 youtube-1080 --candidates
+0 export_platforms work/master.mp4 --deliver
+/tmp/tmpi7h8c0x4/exports/round-0001/youtube-1080.mp4 12.01 seconds
+/tmp/tmpi7h8c0x4/exports/round-0001/instagram-reels.mp4 12.01 seconds
+Track Test source intake from 7.501687499999999 s. Peak 6.0 s. Mean beat distance before/after [0.017, 0.016]
+User-supplied at her direction, rights not verified /tmp/tmpi7h8c0x4/exports/round-0001/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 1 delivery_id 983d0418df24424abf4cce492928c516 prepared
+
+Hashes {'youtube-1080': '247f20af2fc63f0342fe462843c69fe7fb24aabb85c09954bdec8af94857ebe1', 'instagram-reels': 'f922d3a3a86dff7c82a7c60f9bc815df9817eb10af699b07f77562a576b3d814'}
+0 verify_music --project-dir . --master work/master.mp4 --dialogue-only work/pre.mp4 --export work/candidates/master_youtube_1080p.mp4
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id 983d0418df24424abf4cce492928c516
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+1 review check --project-dir .
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: keep approved music and replace rejected music
+
+0 analyze_music analyze b.wav --json analysis.json
+b.wav
+  24.0s | 135.0 BPM (conf 0.98) | RMS -20.130721533445488 dB | crest 18.94823912267038 dB | onsets 2.2083333333333335/s | dynamics 3.3229888234190823 dB | peak at 13.8350625s
+  sizzle: PASS (tempo True, energy True, onsets True, dynamics True)
+
+1 production select --draft draft.json
+0 production select --draft draft.json
+0 analyze_music plan --track b.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json
+Track: /tmp/tmpi7h8c0x4/b.wav (135.0 BPM, peak at 13.8350625s)
+Start the music at 6.443467845866086s into the track (section 6.443467845866086–18.443467845866085s)
+Beat-to-cut distance: cold start mean 0.207s -> planned mean 0.015s (max 0.016s)
+Track peak lands at 7.391594654133914s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.817
+
+0 mix_audio work/pre.mp4 b.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+0 export_platforms work/master.mp4 --deliver
+/tmp/tmpi7h8c0x4/exports/round-0002/youtube-1080.mp4 12.01 seconds
+/tmp/tmpi7h8c0x4/exports/round-0002/instagram-reels.mp4 12.01 seconds
+Track Test source intake from 6.443467845866086 s. Peak 7.391594654133914 s. Mean beat distance before/after [0.207, 0.015]
+User-supplied at her direction, rights not verified /tmp/tmpi7h8c0x4/exports/round-0002/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 2 delivery_id cacf02f90f844df9b5e9ce5df3a0a8c5 prepared
+
+Hashes {'youtube-1080': '1ee7327a9d4fe380b9b85134d6b5887885e9ba78bb8dfdfbd43354008e001ab8', 'instagram-reels': '38906da2b7c89eff8c7829cb6e511399764be3bca3c5dad4ee22242ba8a8db4e'}
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id cacf02f90f844df9b5e9ce5df3a0a8c5
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+1 review check --project-dir .
+0 production select --draft draft.json
+0 analyze_music plan --track b.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json --music-start 6.693467845866086
+Track: /tmp/tmpi7h8c0x4/b.wav (135.0 BPM, peak at 13.8350625s)
+Start the music at 6.693467845866086s into the track (section 6.693467845866086–18.693467845866085s)
+Beat-to-cut distance: cold start mean 0.207s -> planned mean 0.21s (max 0.21s)
+Track peak lands at 7.141594654133914s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.817
+
+0 mix_audio work/pre.mp4 b.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+0 export_platforms work/master.mp4 --deliver
+/tmp/tmpi7h8c0x4/exports/round-0003/youtube-1080.mp4 12.01 seconds
+/tmp/tmpi7h8c0x4/exports/round-0003/instagram-reels.mp4 12.01 seconds
+Track Test source intake from 6.693467845866086 s. Peak 7.141594654133914 s. Mean beat distance before/after [0.207, 0.21]
+User-supplied at her direction, rights not verified /tmp/tmpi7h8c0x4/exports/round-0003/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 3 delivery_id 0f38beaa6bda4c16ad708ae18c4481ad prepared
+
+Hashes {'youtube-1080': '1ebfc29ad27532768c42903de49ba78cc023c34d8769c39a412de1c8077683a3', 'instagram-reels': 'd8cf6260115a9740cc92f9568aa728589c146f13ba7741c778f1f78918796b0f'}
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id 0f38beaa6bda4c16ad708ae18c4481ad
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+1 review check --project-dir .
+0 make_captions --manifest edit_manifest.json --reference-srt work/captions.srt --overrides replace.json --output work/new.srt
+0 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 production select --draft draft.json
+0 analyze_music plan --track b.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json --music-start 6.693467845866086
+Track: /tmp/tmpi7h8c0x4/b.wav (135.0 BPM, peak at 13.8350625s)
+Start the music at 6.693467845866086s into the track (section 6.693467845866086–18.693467845866085s)
+Beat-to-cut distance: cold start mean 0.207s -> planned mean 0.21s (max 0.21s)
+Track peak lands at 7.141594654133914s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.817
+
+0 mix_audio work/pre.mp4 b.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+0 export_platforms work/master.mp4 --deliver
+/tmp/tmpi7h8c0x4/exports/round-0004/youtube-1080.mp4 12.01 seconds
+/tmp/tmpi7h8c0x4/exports/round-0004/instagram-reels.mp4 12.01 seconds
+Track Test source intake from 6.693467845866086 s. Peak 7.141594654133914 s. Mean beat distance before/after [0.207, 0.21]
+User-supplied at her direction, rights not verified /tmp/tmpi7h8c0x4/exports/round-0004/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 4 delivery_id 07bfd522fe5d4590a7f689cbbc4ebeab prepared
+
+Hashes {'youtube-1080': 'a58d23808639d9f84624905c91c6cd16c1ee7dd81ca75f2bd806d0993a0b6645', 'instagram-reels': '4241a55bb76f19e152731aa4d7dd2cf149bfaa30ddb7e4e692b4f120e5492dab'}
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id 07bfd522fe5d4590a7f689cbbc4ebeab
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+1 review check --project-dir .
+0 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 production select --draft draft.json
+0 analyze_music plan --track b.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json --music-start 6.543467845866085
+Track: /tmp/tmpi7h8c0x4/b.wav (135.0 BPM, peak at 13.8350625s)
+Start the music at 6.543467845866085s into the track (section 6.543467845866085–18.543467845866086s)
+Beat-to-cut distance: cold start mean 0.207s -> planned mean 0.085s (max 0.085s)
+Track peak lands at 7.291594654133914s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.817
+
+0 mix_audio work/pre.mp4 b.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+0 export_platforms work/master.mp4 --deliver
+/tmp/tmpi7h8c0x4/exports/round-0005/youtube-1080.mp4 12.01 seconds
+/tmp/tmpi7h8c0x4/exports/round-0005/instagram-reels.mp4 12.01 seconds
+Track Test source intake from 6.543467845866085 s. Peak 7.291594654133914 s. Mean beat distance before/after [0.207, 0.085]
+User-supplied at her direction, rights not verified /tmp/tmpi7h8c0x4/exports/round-0005/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 5 delivery_id 19ddbe4119bd4b9599c6768cce57a2ad prepared
+
+Hashes {'youtube-1080': '5fb396823c414e906df4a6981cbf648b484cbab93275e45392bedf59fbcce927', 'instagram-reels': '95b3b103070289e216848d41fb17c3a5c566d2f8375c5d50ec18e54b0a8fb09f'}
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id 19ddbe4119bd4b9599c6768cce57a2ad
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+0 review check --project-dir .
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/pre.mp4.finish.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/pre.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/body.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/finish.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/new.srt
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/body.mp4.assembly.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/edit_manifest.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/b.wav
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/MUSIC_LICENSE.md
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/analysis.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/a.wav
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/INTAKE.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/MOMENTS.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/INSPECTION.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/MUSIC_PLAN.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/master.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/MUSIC_ALIGNMENT.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/candidates/master_youtube_1080p.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/candidates/master_youtube_1080p.mp4.source.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/candidates/master_ig_reels.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced /tmp/tmpi7h8c0x4/work/candidates/master_ig_reels.mp4.source.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced exports/round-0005/DELIVERY.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced exports/round-0005/instagram-reels.mp4.source.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced exports/round-0005/instagram-reels.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced exports/round-0005/youtube-1080.mp4.source.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced exports/round-0005/youtube-1080.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced exports/round-0005/MUSIC_LICENSE.md
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced REVIEW.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced MUSIC_STATUS.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced project_state.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced MUSIC_VERIFICATION.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced REVIEW_SEAL.json
+1 review check --project-dir .
+1 review check --project-dir .
+BLOCK deleted and replaced PAIR_STATUS.json
+1 review check --project-dir .
+1 review check --project-dir .
+1 review check --project-dir .
+1 review check --project-dir .
+1 review check --project-dir .
+PASS 33 dependencies independently removed and replaced
+0 review check --project-dir .
+1 verify_music --project-dir . --master work/master.mp4 --dialogue-only work/pre.mp4 --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+1 review check --project-dir .
+1 review check --project-dir .
+0 verify_music --project-dir . --master work/master.mp4 --dialogue-only work/pre.mp4 --export work/candidates/master_youtube_1080p.mp4
+1 review check --project-dir .
+0 verify_music --project-dir . --master work/master.mp4 --dialogue-only work/pre.mp4 --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+0 review check --project-dir .
+PASS completed acceptance fixtures

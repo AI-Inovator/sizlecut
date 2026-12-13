@@ -1,0 +1,143 @@
+2 production intake --included-audio a.wav --included-audio b.wav
+2 production intake
+1 analyze_video episode.mp4
+1 transcribe episode.mp4
+0 production intake --seconds 12 --owner-turn 12 seconds please
+Run 9c468514281f4e8595357025c0c5bb76
+0 analyze_video episode.mp4
+0 production approve --owner-turn Yes to both in that order
+0 extract_clips episode.mp4 cuts.json
+0 build_reel clips work/body.mp4 --crossfade 0
+0 make_captions --manifest edit_manifest.json --output work/captions.srt
+1 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 analyze_music analyze a.wav --json analysis.json
+a.wav
+  24.0s | 120.0 BPM (conf 0.92) | RMS -20.11343061291194 dB | crest 18.974286425289762 dB | onsets 1.9583333333333333/s | dynamics 3.3080671340593497 dB | peak at 13.5016875s
+  sizzle: PASS (tempo True, energy True, onsets True, dynamics True)
+
+1 production select --draft draft.json
+0 production select --draft draft.json
+0 analyze_music plan --track a.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json
+Track: /tmp/tmpft53qyui/a.wav (120.0 BPM, peak at 13.5016875s)
+Start the music at 7.501687499999999s into the track (section 7.501687499999999–19.5016875s)
+Beat-to-cut distance: cold start mean 0.017s -> planned mean 0.016s (max 0.017s)
+Track peak lands at 6.0s in the reel; reel peak segment is [6.0, 10.0]; peak on segment: True; energy-arc correlation 0.807
+
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+1 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+0 mix_audio work/pre.mp4 a.wav work/master.mp4 --intro-duration 2 --fade-duration 0.4 --outro-fade 1 --bg-volume 0.38 --duck-ratio 3
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Fresh verification failed. Repair before delivery. 0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+FAIL streams:master_youtube_1080p.mp4 — (320, 180), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 37.7 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 24.9 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+
+
+PASS youtube-1080 shape substitution refused with matching candidate hash
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Fresh verification failed. Repair before delivery. 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+FAIL decoded_master_match:master_youtube_1080p.mp4 — decoded channel differs from master at 0.00s
+FAIL selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 24.9 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+
+
+PASS youtube-1080 speech substitution refused with matching candidate hash
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Fresh verification failed. Repair before delivery. 0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 37.7 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+FAIL streams:master_ig_reels.mp4 — (320, 180), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 24.9 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+
+
+PASS instagram-reels shape substitution refused with matching candidate hash
+1 export_platforms work/master.mp4 --deliver
+Blocked. Check mix, inspection and review state: Fresh verification failed. Repair before delivery. 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 37.7 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+FAIL decoded_master_match:master_ig_reels.mp4 — decoded channel differs from master at 0.00s
+FAIL selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+
+
+PASS instagram-reels speech substitution refused with matching candidate hash
+0 export_platforms work/master.mp4 --deliver
+/tmp/tmpft53qyui/exports/round-0001/youtube-1080.mp4 12.01 seconds
+/tmp/tmpft53qyui/exports/round-0001/instagram-reels.mp4 12.01 seconds
+Track Test source intake from 7.501687499999999 s. Peak 6.0 s. Mean beat distance before/after [0.017, 0.016]
+User-supplied at her direction, rights not verified /tmp/tmpft53qyui/exports/round-0001/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 1 delivery_id 0abf6680dc124753ba55abca7e675d38 prepared
+
+Hashes {'youtube-1080': 'a2cf5068b66685c885a0f0cdff1dacf10cd8f1b372978e57ea1c6c6d464f51a8', 'instagram-reels': 'bd1147e4c5f471713e28089be50c5f8952c76909e537233ec9c8f02616dd9a62'}
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id 0abf6680dc124753ba55abca7e675d38
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+0 review check --project-dir .
+1 review check --project-dir .
+0 review check --project-dir .
+PASS strict receipt flag, restored pair and review
