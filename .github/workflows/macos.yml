@@ -16,7 +16,7 @@ jobs:
       - name: Restore bundle icon from its base64 transport copy
         run: |
           set -euo pipefail
-          openssl base64 -d -in desktop/Sizlecut.icns.b64 -out desktop/Sizlecut.icns
+          base64 -D -i desktop/Sizlecut.icns.b64 -o desktop/Sizlecut.icns
           echo "18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b  desktop/Sizlecut.icns" | shasum -a 256 -c -
       - uses: actions/setup-python@v5
         with:
