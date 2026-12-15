@@ -1,0 +1,67 @@
+name: Apple silicon build and launch
+on:
+  workflow_dispatch:
+  push:
+    paths: ['desktop/**','tools/**','scripts/**','references/**','requirements.txt','.github/workflows/macos.yml']
+permissions:
+  contents: read
+jobs:
+  arm64:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore bundle icon from its base64 transport copy
+        run: |
+          set -euo pipefail
+          openssl base64 -d -in desktop/Sizlecut.icns.b64 -out desktop/Sizlecut.icns
+          echo "18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b  desktop/Sizlecut.icns" | shasum -a 256 -c -
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Stage unsigned developer bundle and check resources
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          python3 -B tools/build.py
+          python3 -B tools/audit.py dist/Sizlecut.app
+      - name: Gatekeeper assessment of the built bundle (recorded, not gated)
+        run: |
+          mkdir -p "$RUNNER_TEMP/GK"
+          ditto dist/Sizlecut.app "$RUNNER_TEMP/GK/Sizlecut.app"
+          xattr -w com.apple.quarantine "0081;00000000;Safari;00000000-0000-0000-0000-000000000000" "$RUNNER_TEMP/GK/Sizlecut.app" || true
+          echo '--- codesign --verify --deep --strict ---'
+          codesign --verify --deep --strict --verbose=4 "$RUNNER_TEMP/GK/Sizlecut.app" || true
+          echo '--- spctl --assess (execute, quarantined) ---'
+          spctl --assess --type execute --verbose=4 "$RUNNER_TEMP/GK/Sizlecut.app" || true
+          echo '--- Gatekeeper step done (verdicts above are evidence, not a job gate) ---'
+      - name: Launch the packaged editor twice in new profiles
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/Test Applications"
+          ditto dist/Sizlecut.app "$RUNNER_TEMP/Test Applications/Sizlecut.app"
+          BIN="$RUNNER_TEMP/Test Applications/Sizlecut.app/Contents/MacOS/Sizlecut"
+          for run in 1 2; do
+            "$BIN" --sizlecut-preflight | tee "$RUNNER_TEMP/launch-$run.log"
+            grep -q 'Sizlecut packaged preflight passed' "$RUNNER_TEMP/launch-$run.log"
+          done
+      - name: Exercise bundled tools without contacting music sites
+        run: |
+          set -euo pipefail
+          r="$PWD/dist/Sizlecut.app/Contents/Resources"
+          export PATH="$r/media/bin:$PATH" SIZLECUT_BROWSER="$r/browser/chrome-headless-shell"
+          export SIZLECUT_MODEL="$r/model" PYTHONDONTWRITEBYTECODE=1
+          p="$r/python/bin/python3.12"
+          node --test tests/desktop.cjs
+          for s in fail_closed installer interface session_guard source_policy media_guards regression recovery long_form intake_resume desktop_contract desktop_loop workflow; do
+            "$p" -B "tests/$s.py"
+          done
+          mkdir -p "$RUNNER_TEMP/Test Home"
+          HOME="$RUNNER_TEMP/Test Home" /bin/bash install.sh
+          mkdir -p "$RUNNER_TEMP/Test Home"
+          HOME="$RUNNER_TEMP/Test Home" /bin/bash install.sh
