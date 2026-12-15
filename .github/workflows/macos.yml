@@ -2,13 +2,13 @@ name: Apple silicon build and launch
 on:
   workflow_dispatch:
   push:
-    paths: ['desktop/**','tools/**','scripts/**','references/**','requirements.txt','.github/workflows/macos.yml']
+    paths: ['desktop/**','tools/**','tests/**','scripts/**','references/**','requirements.txt','install.sh','.github/workflows/macos.yml']
 permissions:
   contents: read
 jobs:
   arm64:
     runs-on: macos-15
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,44 +24,58 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Stage unsigned developer bundle and check resources
+      - name: Build with pinned inputs and final ad hoc signature
+        id: build
         run: |
           set -euo pipefail
           test "$(uname -m)" = arm64
           python3 -B tools/build.py
           python3 -B tools/audit.py dist/Sizlecut.app
-      - name: Gatekeeper assessment of the built bundle (recorded, not gated)
-        run: |
-          mkdir -p "$RUNNER_TEMP/GK"
-          ditto dist/Sizlecut.app "$RUNNER_TEMP/GK/Sizlecut.app"
-          xattr -w com.apple.quarantine "0081;00000000;Safari;00000000-0000-0000-0000-000000000000" "$RUNNER_TEMP/GK/Sizlecut.app" || true
-          echo '--- codesign --verify --deep --strict ---'
-          codesign --verify --deep --strict --verbose=4 "$RUNNER_TEMP/GK/Sizlecut.app" || true
-          echo '--- spctl --assess (execute, quarantined) ---'
-          spctl --assess --type execute --verbose=4 "$RUNNER_TEMP/GK/Sizlecut.app" || true
-          echo '--- Gatekeeper step done (verdicts above are evidence, not a job gate) ---'
-      - name: Launch the packaged editor twice in new profiles
-        run: |
-          set -euo pipefail
+          python3 -B tools/native.py dist/Sizlecut.app
+          /usr/bin/codesign --verify --deep --strict --verbose=4 dist/Sizlecut.app
           mkdir -p "$RUNNER_TEMP/Test Applications"
           ditto dist/Sizlecut.app "$RUNNER_TEMP/Test Applications/Sizlecut.app"
-          BIN="$RUNNER_TEMP/Test Applications/Sizlecut.app/Contents/MacOS/Sizlecut"
-          for run in 1 2; do
-            "$BIN" --sizlecut-preflight | tee "$RUNNER_TEMP/launch-$run.log"
-            grep -q 'Sizlecut packaged preflight passed' "$RUNNER_TEMP/launch-$run.log"
-          done
-      - name: Exercise bundled tools without contacting music sites
+          /usr/bin/codesign --verify --deep --strict --verbose=4 "$RUNNER_TEMP/Test Applications/Sizlecut.app"
+      - name: Report verbatim execution policy separately from signature integrity
+        run: /bin/bash tools/assess.sh dist/Sizlecut.app
+      - name: Launch packaged editor twice in separate fresh profiles
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           set -euo pipefail
-          r="$PWD/dist/Sizlecut.app/Contents/Resources"
+          BIN="$RUNNER_TEMP/Test Applications/Sizlecut.app/Contents/MacOS/Sizlecut"
+          failed=0
+          for run in 1 2; do
+            profile="$(mktemp -d "$RUNNER_TEMP/launch-$run.XXXXXX")"
+            TMPDIR="$profile/" "$BIN" --sizlecut-preflight 2>&1 | tee "$profile/output.log" || failed=1
+            grep -Fq 'Sizlecut packaged preflight passed' "$profile/output.log" || failed=1
+          done
+          exit "$failed"
+      - name: Run every suite serially with the bundled Python FFmpeg and browser
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          export SIZLECUT_TEST_APP="$PWD/dist/Sizlecut.app"
+          r="$SIZLECUT_TEST_APP/Contents/Resources"
           export PATH="$r/media/bin:$PATH" SIZLECUT_BROWSER="$r/browser/chrome-headless-shell"
           export SIZLECUT_MODEL="$r/model" PYTHONDONTWRITEBYTECODE=1
-          p="$r/python/bin/python3.12"
-          node --test tests/desktop.cjs
-          for s in fail_closed installer interface session_guard source_policy media_guards regression recovery long_form intake_resume desktop_contract desktop_loop workflow; do
-            "$p" -B "tests/$s.py"
-          done
-          mkdir -p "$RUNNER_TEMP/Test Home"
-          HOME="$RUNNER_TEMP/Test Home" /bin/bash install.sh
-          mkdir -p "$RUNNER_TEMP/Test Home"
-          HOME="$RUNNER_TEMP/Test Home" /bin/bash install.sh
+          test "$(command -v ffmpeg)" = "$r/media/bin/ffmpeg"
+          "$r/python/bin/python3.12" -B tools/test_all.py
+      - name: Exercise both optional mirror installations twice with a verified external cache
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          export HOME="$RUNNER_TEMP/Test Home"
+          mkdir -p "$HOME/Applications"
+          ln -s "$PWD/dist/Sizlecut.app" "$HOME/Applications/Sizlecut.app"
+          r="$PWD/dist/Sizlecut.app/Contents/Resources"
+          export SIZLECUT_MODEL="$HOME/Library/Caches/Sizlecut/large-v3-turbo-4df90f75"
+          export SSL_CERT_FILE="$r/python/lib/python3.12/site-packages/certifi/cacert.pem"
+          "$r/python/bin/python3.12" -B "$r/engine/scripts/model_cache.py"
+          /bin/bash install.sh
+          /bin/bash install.sh
+      - name: Require intact seals after launch and testing
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          /usr/bin/codesign --verify --deep --strict --verbose=4 dist/Sizlecut.app
+          /usr/bin/codesign --verify --deep --strict --verbose=4 "$RUNNER_TEMP/Test Applications/Sizlecut.app"
