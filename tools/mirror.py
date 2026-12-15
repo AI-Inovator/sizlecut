@@ -30,7 +30,11 @@ def deploy(home,resources,check=preflight,src=ROOT):
     wrapper='''#!/bin/bash
 set -eu
 r='''+shlex.quote(str(resources))+'''
-export SIZLECUT_MODEL="$r/model" SIZLECUT_BROWSER="$r/browser/chrome-headless-shell"
+export SIZLECUT_MODEL="$r/model"
+if [ ! -f "$SIZLECUT_MODEL/model.bin" ]; then
+  export SIZLECUT_MODEL="$HOME/Library/Caches/Sizlecut/large-v3-turbo-4df90f75"
+fi
+export SIZLECUT_BROWSER="$r/browser/chrome-headless-shell"
 export SSL_CERT_FILE="$r/python/lib/python3.12/site-packages/certifi/cacert.pem"
 export PATH="$r/media/bin:/usr/bin:/bin" PYTHONUTF8=1 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
 export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 HF_HUB_DISABLE_IMPLICIT_TOKEN=1 DO_NOT_TRACK=1

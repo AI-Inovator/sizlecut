@@ -1,11 +1,12 @@
 """181-second local pair and synthetic sourced-rights fixture. No real license inferred."""
+from narration import narration
 from regression import *
 
 def exercise_long():
     Path("work").mkdir()
     run("production","intake","--seconds",181,"--owner-turn","181 seconds")
     subprocess.run(["ffmpeg","-loglevel","error","-f","lavfi","-i","color=c=teal:s=320x180:r=2:d=177",
-            "-f","lavfi","-i","flite=text=We travel around the world looking for good stories. This week we met an amazing family who changed our minds. Join us today to hear their story.",
+            "-i",narration(Path("voice.wav")),
             "-af","aresample=48000,volume=0.65,aloop=loop=-1:size=300000","-t","177","-ac","2","episode.mp4"],check=True)
     save("edit_manifest.json",dict(clips=[dict(start=0,end=177,timeline_start=0,transcript="transcript.json",source="episode.mp4")]))
     run("production","approve","--owner-turn","Use this clip")

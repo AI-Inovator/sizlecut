@@ -16,7 +16,7 @@ def check(home):
        duration=15.3,bpm=120,peak=11,tone='reflective',timing=[.2,.1],questions=review_module.QUESTIONS,
        cues=[dict(text='Old',time=2,end=6)],chosen='Instrumental',musicStart=0)
     library=[dict(id='sample',thumb=graph['media'][0]['thumb'],version=1,name='Reel',length=15.3,changes='Automatic edit',status='Ready',date=1797296040000)]
-    entry=(scripts.parent/'Sizlecut.app/Contents/Resources/app/index.html').as_uri()
+    entry=(Path(os.environ.get('SIZLECUT_TEST_APP',scripts.parent/'Sizlecut.app')).resolve()/'Contents/Resources/app/index.html').as_uri()
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=os.environ['SIZLECUT_BROWSER'],headless=True)
         for w,h in [(1480,900),(1024,680)]:

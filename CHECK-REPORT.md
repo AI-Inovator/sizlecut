@@ -1,76 +1,42 @@
-# Sizlecut 3.0 · Compact dashboard verification · 14 December 2026
+# Sizlecut 3.0 dashboard · Run 5 acceptance check
 
-**Scope.** One agent, sequential tests, one compact app with matching source. The host had Linux x86-64 tools. After the workspace reset, the prior compact ZIP was recovered, its SHA-256 and source checksums verified, the dashboard reconstructed, and the checks rerun. No external release or repository write took place.
+15 December 2026 · One compact arm64 ZIP · Tested on Linux x86_64
 
-**Verdict — 10 conditions passed in the tested scope. Distribution remains unresolved by instruction. Overall superiority to v2.8 remains unproven.**
+**Local verdict — 18 of 18 suites passed. Native Mac acceptance is pending.** This host cannot run the Apple silicon app, Apple codesign or spctl. I did not start a remote workflow. The earlier Mac results in the supplied brief belong to the previous build.
 
-The tests ran sequentially on Linux x86-64. Desktop tests exercised the real worker and renderer separately. The renderer used a simulated Electron bridge. The worker produced real media with FFmpeg. The four-round and short-loop exercises substituted fixed transcripts, instrumental-screen results and anonymous catalog responses. The packaged large-v3-turbo model was tested separately. No real episode or owner response was used. Fixture grants confer no rights.
+## Acceptance criteria
 
-| # | Audit condition | Result | Evidence and limits |
-|---|---|---|---|
-| 1 | Autonomous operation | PASS in tested workflow | No setup, music-approval, account, credentials or technical controls in the owner flow. Missing material, failed tools and failed rights can block. |
-| 2 | Intake | PASS | Silence refused. Explicit default recorded as 120 with its button wording. A replacement duration of 15.3 seconds was recorded as asked. A swap, restart and stale proposal check succeeded. No cut before approval. |
-| 3 | Music fails closed | PASS | All 15 eligible routes exhausted with no release. Wrong hash, absent licence, stale evidence, altered duration, silent or substituted bed and invalid selection were rejected. |
-| 4 | Measured selection and timing | PASS on fixtures | Default and directed picks used actual signal measurements. A qualifying replacement moved from approximately 120 to 135 BPM. A same-track revision moved the peak earlier. |
-| 5 | Immediate prompt abandonment | PASS on intercepted pages | The original session guard remains intact. Email, login, cookie, JavaScript prompt, permission, late modal, form submission, disguised HTML and short-response cases all stopped. NCS was rejected before any network dispatch. |
-| 6 | Licence verification | PASS on evidence checks | Positive and negative fixtures covered CC BY 2.0, 2.5, 3.0, 4.0, CC0, conditional public domain, Mixkit, Pixabay and StreamBeats. Exact digest, selected file, credit, rights fields, source order, prompt flags and completed acquisition are checked. No claim of new live-source clearance. |
-| 7 | Exact delivered bytes | PASS | The actual verifier, full decode, bed evidence, private candidates and atomic paired publication ran. Replacing either video, receipts, licence or state prevented opening. A round numbered 10001 passed the independent JavaScript path check. |
-| 8 | Structured review | PASS for implemented controls | Four real render rounds, four explicit answers, caption wording and styling, faster re-pick, same-track placement, closure, persisted preferences and a rendered distinct v2. Both revision choices were exercised. No round cap. |
-| 9 | Branded finish | PASS on fixtures | Local logo and sampled color, two cards, speech-safe fade, clean-cut decision, punch-ins, timed burned captions and 1920 × 1080 plus 1080 × 1920 exports. Sampled frame comparisons and audio metrics were used. |
-| 10 | Checkpoint resume | PASS for revised projects | Forced stops after selection, premix and master reused evidence. Publication and journal interruptions recovered. Missing pointer recovery, cached transcription, pending approval, pending review and corrupt-pair refusal were exercised. |
-| 11 | Distribution | FAIL · outside scope | Inherited ad hoc native signatures, changed resources and a stale outer seal. No signing or notarization attempted. No macOS execution, Finder launch, Gatekeeper result or complete public-release source compliance. |
-| 12 | Better than v2.8 | NOT ESTABLISHED | The model, controls, branding, looping, timing and version workflow improved over the earlier desktop build. No blinded or matched real-episode review compared v2.8 with this revision. Deterministic editorial ranking, limited language interpretation and live catalog reliability remain limitations. |
+| Brief item | Outcome | Evidence |
+| --- | --- | --- |
+| 1. Full macOS test loop | **Mac pending. Linux PASS** | The serial run executed all 18 suites through the final panel test. Exit 0. The formerly blocked interface test passed at 1480 × 900 and 1024 × 680. The bundled Mac FFmpeg executable was inspected statically. Runtime FFmpeg tests used Linux 7.1.6. |
+| 2. Strict signature and assessment | **Mac pending. Cross-host checks PASS** | The app was signed ad hoc after resource assembly. The resource checker rejected the old app, then accepted the replacement and eight nested bundles. Apple codesign and spctl were unavailable. There is no new spctl output to quote. The workflow prints both results verbatim and rechecks both seals after testing. |
+| 3. Two fresh-profile packaged launches | **Mac pending. Worker probes PASS twice** | Two separate home directories, shared verified speech cache, two successful 4.2-second media round trips, browser tests and model loads. The worker returned healthy twice. These were Python worker tests. Neither was a launch of the macOS Electron executable. |
+| 4. No new owner tasks and fail-closed music | **PASS within tested scope** | Identical desktop, scripts and references. All 15 sources exhausted with no release. NCS blocked before access. Prompts and invalid rights aborted. Both output formats rejected replaced dialogue/music mixes. A verified pair and revisions succeeded using fixture grants. Live catalog availability was outside this run. |
+| 5. Single agent and reporting | **PASS** | One agent. No delegation, GitHub upload, external workflow launch, account action, paid upgrade, notarization or change to a Mac protection. |
 
-## Test record
+A rejection by local execution policy can occur with a good seal. A failed strict verification or explicit broken-resource diagnostic fails this build check. No Finder outcome or public distribution readiness is asserted.
 
-| Test or check | Observed result |
-|---|---|
-| tests/desktop_contract.py and tests/intake_resume.py | Passed rights fixtures, closed intake, direction parsing, measured controls, arithmetic, explicit default, length change, swap, automatic revision decisions and cached speech. |
-| tests/workflow.py | Passed the clean four-round run and v2 proposal. The test also calls desktop/check.cjs on actual first and accepted pair records when Node is available, as it was here. |
-| tests/desktop_loop.py | Passed a 12-second synthetic bed looped from 9.1267 seconds across a 15.3-second reel with both exports checked. |
-| tests/interface.py and tests/desktop.cjs | Passed with the packaged renderer at 1480 × 900 and 1024 × 680, including the four answers, full inspector labels and tamper cases. |
-| tests/fail_closed.py, tests/session_guard.py and tests/source_policy.py | Passed exhaustion, origin and access checks, catalog order, historical exclusion and credential/prompt cases. |
-| tests/media_guards.py and tests/regression.py | Passed invalid shape and substituted-audio cases, including refreshed file hashes, profile and tempo failures, revision rules and 34 independently removed and replaced dependencies. |
-| tests/recovery.py | Passed the simulated missing verifier, pre-publication interruption, post-publication interruption, partial journal and restored closure. |
-| tests/long_form.py | Passed a 181-second paired render using the shared production scripts, with a planned zero offset and repeating bed. |
-| tests/installer.py | Passed optional mirror preservation, backup and refusal checks using fixtures. No owner installation was performed. |
-| scripts/preflight.py | Passed from the packaged resources with Linux host tools. Rendered and decoded the synthetic 4.2-second card, caption and punch-in check. Opened an isolated browser and loaded the model. |
-| Packaged transcription | Decoded a locally generated spoken MP4. Language detection returned English and 18 timed words. The host used float32 CPU inference. The sandbox reported an auxiliary socket warning. Audio and timed text succeeded. No accuracy or speed benchmark is inferred. |
-| tools/audit.py, tools/native.py and resource comparison | Passed 44 hashed runtime assets, four app helpers, 197 arm64 images and 183,864 executable code-page hashes. Script and desktop copies matched source. Python parse and JavaScript syntax checks passed. These scans do not verify the outer bundle seal. |
+## Build and integrity evidence
 
+- Recovered baseline SHA-256 was `14addc61916634ad39296fcfa152743bb9cf72022e7e4e654e519abb0fc524bb`. All original source checksums passed.
+- Rebuilt with verified archives for Electron 45.7.0, Python 3.12.16, FFmpeg 9.0.1 and Chrome Headless Shell 151.0.7922.34, plus 23 hash-pinned wheels. Final app contains 4,037 regular files and 20 symlinks. Desktop code, production scripts, references and requirements match the recovered source. Within the app only the signing notice, CodeResources and the main executable changed. The first 33,552 executable bytes before its signature are identical.
+- Resource audit passed for 44 assets and four helper identities. Source and packaged icon SHA-256 both equal `18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b`. Native scanner verified 197 arm64 images, 183,864 code-page hashes and bundled non-system dependency names.
+- The final Linux ad-hoc signing pass used rcodesign 0.29.0. The independent checker validated 3,787 outer v2 entries, 3,773 legacy entries, nested hashes, symlinks, code pages, identifiers and special slots. Outer CDHash is `ac5ad1174861afd027dd601a9c0bb1b1376bb927`. CodeResources SHA-256 is `d5d5d1b39ac332843c758483166ebb8bbc789e17dadadccbe872cca53013b83b`.
+- Compact preparation fetched and verified 1,617,884,929 bytes outside the app. Model SHA-256 was `e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da`. Both cache rechecks worked with an unreachable proxy. The Linux runtime logged a UCX diagnostic-socket permission error and automatic float32 conversion. Both worker processes returned healthy and exited 0.
+- The three replaced fixtures retain all 49 original assertion statements. Repeated generation gave identical 408,492-frame WAV files. FFmpeg decoded the gain, pad and loop paths at exactly 8, 24 and 177 seconds with signal in every second. No occurrence of the missing filter remains anywhere in tests. The output tests judge signal, timing and workflow state. Transcripts and catalog responses are fixtures.
 
-## Dashboard checks
+## Suite record
 
-All results below concern the exercised paths. The Electron bridge in the visible UI test was simulated. A separate integration test connected the packaged Python worker, Node release check, monitor and byte streams using an actual verified project. The Mac window and native file dialogs were not run.
+| Suites | Observed results |
+| --- | --- |
+| desktop, media, interface | Checked release refusal, opaque playback, both viewports, labels, menus and owner controls. |
+| fail_closed, session_guard, source_policy, desktop_contract | Exhaustion, NCS, credential and prompt refusal, license evidence, intake and speech-safe cuts. |
+| installer | Both targets, repeat, previous environments, rollback, mismatch, symlink and unknown destination refusal. Wrapper cache locations also passed with a separate interpreter stub. Actual Mac installer invocations remain pending. |
+| media_guards, regression, recovery | Substituted audio and dimensions rejected on both platforms. Full acceptance and interruption recovery completed. |
+| long_form, desktop_loop | Checked 181-second pair, zero offset and verified loop from a 12-second bed into a 15.3-second reel. |
+| intake_resume, workflow | Asked and defaulted durations, approved moments, restored checkpoints, four delivered rounds and closure. |
+| variation, bridge, panel | Distinct second version, preserved original, range playback, thumbnail, library, caption and genre changes, 139 style bindings and 139 off-style refusals. |
 
-| Check | Result and evidence |
-|---|---|
-| One editor and generic names | PASS. The media pool, collapsible library, inspector, central monitor, transport and full-width V1, A1 and CC rows share one screen. New reel stays visible. No show-specific example survived the source scan. |
-| Visual fit | PASS on both test viewports. The earlier narrow layout clipped Moments and Captions. The new tabs use intrinsic widths. The browser asserted scroll width and height against each button’s visible size and checked the right edge. A screenshot at 1024 × 680 showed all five labels. This is a layout assessment, not a claim of user design approval. |
-| Folder and media | PASS with a simulated choice. The name, change control, dimensions, frame rate and real FFmpeg thumbnails appeared. Local fixtures produced six-frame strips per selected moment. |
-| Reel library | PASS. A version was accepted, reopened using its library key and checked again. Its changes, platform, date and status persisted. The second project appeared separately. A traversal key was rejected. Play, open file and make another version route through project selection. |
-| Length | PASS. The initial action stayed disabled until explicit selection. Slider and time field, presets 1, 2, 3 and 5 minutes, typed seconds and explicit default use one intake command. Intake, length replacement, no silent default and wrong reply tests passed. |
-| Automatic path | PASS. The renderer went from a folder and typed length to proposal approval and all four answers without Customize or music input. The worker separately produced and verified both videos without manual editing. Neither run required an account or owner rights decision. |
-| Program monitor | PASS. The renderer played and paused local media, stepped frames and measured the frame boxes at 9:16 and 16:9. Node served byte ranges from both checked files, the source and selected track. Changed and revoked resources were refused. |
-| Platforms | PASS. Both initially selected. A YouTube revision followed by Instagram acceptance persisted the new preference. All versions still passed paired YouTube and Instagram verification. The platform setting filters the presented outputs. |
-| Caption options | PASS. Placement, size, highlight swatches and exact text flowed into the next render. Middle, large and mint were exercised. A decoded caption frame contained 3,000 pixels near the selected mint in landscape and 583 in portrait. Top and bottom placements, retained approved captions and density changes were also exercised. |
-| Timeline | PASS. Real media yielded thumbnails and a filled waveform, including 4,096 measured peaks from the selected music. Caption segments, ruler, playhead, track controls and time readout were present. Reordering, two-sided trims and removal produced new manifests and matching duration records. Stale approvals failed. Reopening recovered each new proposal. |
-| Music controls | PASS on fixtures. Both native selects defaulted to Auto with the full supplied ordering. The source and packaged JSON match the supplied bytes. All 139 styles accepted matching text and rejected unrelated text. A House and faster review obtained a measured qualifying replacement. An unrelated style and a previously used recording were refused. Source evidence, timing, matching and licence rules still applied. |
-| Optional music | PASS within the catalog constraint. The ordinary route needed no local track. A local fixture with the exact digest of an independently acquired recording matched in version two. No permission is inferred from possession. Unmatched audio cannot be substituted for the checked catalog file. |
-| Review | PASS. Four answers, change notes, exact wording, direction and tempo, placement revision, decision choices, repeated rounds and closure were exercised. A synthetic round 10001 passed the JavaScript path check. Unlimited means no programmed cap. |
-| Different variation and rerun | PASS. The controls route separately to fresh variation, automatic rerun and editable copy. Version two rendered and verified with disjoint moments, a different recording digest and different subtitle bytes. Version one's state stayed unchanged. A separate copy supported trim, drop and reorder. |
-| Recovery, gate and isolation | PASS on controlled cases. Interrupted work resumed from recorded evidence. Invalid media and state blocked release. The packaged bridge test exposed no project path in the owner payload. No Gatekeeper assessment follows from this test. |
+The suites ran in sequence with a local harness. The six affected installer, interface, bridge, desktop, media and fail-closed checks then passed again against the final tree. Selected real output is in evidence/run5-local.log. Older evidence files are historical.
 
-### Tests added for the dashboard
-
-The new or revised tests are tests/interface.py, tests/panel.py, tests/variation.py, tests/media.cjs and tests/bridge.cjs. The last test uses the checked project left by the variation test. Tests use local generated speech, picture and instrumental fixtures. The speech model worker separately fetched the pinned 1.62 GB file into an empty cache and passed a second time with an unreachable HTTPS proxy. Packaged preflight loaded the cached model.
-
-### Fix and recheck record
-
-- Recovered the exact earlier compact archive after workspace loss. Restored the start screen's length state and repaired the test bridge's menu initialization.
-- Fixed narrow inspector tabs, explicit accessible names and review test targeting. Repeated both viewport passes after adding confirmation for changed clip lengths and editable copies.
-- Rechecked packaged source equality, Python parsing, JavaScript syntax, all pinned runtime resources and native component scans. The final archive check covers source digests, ZIP integrity, app-file hashes, executable modes and symlink destinations.
-
-### Remaining limits
-
-The test host used Chromium Headless Shell after the system launcher pointed to a missing executable. Synthetic pages and recorded terms exercised the music guards. The earlier live Mixkit check failed TLS validation. No live catalog success rate, new track clearance, independent artistic comparison or real-world Mac reliability is claimed. A silent, unlicensed or unverifiable job must stop. The preserved native executables have ad hoc signatures, but changed resources invalidate the original outer seal. Signing and notarization were excluded. The package may be refused by macOS. Keep security controls enabled.
+The new runner was separately exercised with a simulated interface exit 8. It attempted every suite, reported the failure and returned nonzero. Workflow YAML and shell syntax passed. A call-order simulation verified 14 native signing invocations followed by strict verification. Five simulated assessment cases covered acceptance, policy rejection, failed verification, damaged resources and an unexpected error. Simulations establish control flow only.

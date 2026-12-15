@@ -1,4 +1,5 @@
 """Offline desktop production exercise. Only speech and catalog responses are fixtures."""
+from narration import narration
 from regression import *
 import engine, contextlib, review as review_module
 from unittest.mock import patch
@@ -47,7 +48,7 @@ def fixture(home):
     src=home/'Show Episode 1.mp4'
     if not src.exists():
         subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','testsrc2=size=384x216:rate=10:duration=24',
-          '-f','lavfi','-i','flite=text=We travel around the world looking for good stories. This week we met an amazing family who changed our minds. Join us today to hear their story.',
+          "-i",narration(home/"voice.wav"),
           '-af','aresample=48000,volume=0.65,aloop=loop=-1:size=300000','-t','24','-ac','2','-metadata','show=Travel',str(src)],check=True)
         subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','color=c=purple:size=128x128','-frames:v','1',str(home/'logo.png')],check=True)
     return root,src

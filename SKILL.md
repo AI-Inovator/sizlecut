@@ -14,7 +14,7 @@ Version: 3.0
 
 ## Desktop and optional local-agent use
 
-**Compact desktop copy.** On first use the app retrieves the 1.62 GB large-v3-turbo weight file from a pinned public Hugging Face revision over HTTPS. It checks size and SHA-256 before using the local cache. No owner setup or account is needed. A blocked or invalid transfer stops preparation. The full desktop archive includes the weights. The optional agent mirrors require the full archive.
+**Compact desktop copy.** On first use the app retrieves the 1.62 GB large-v3-turbo weight file from a pinned public Hugging Face revision over HTTPS. It checks size and SHA-256 before using the local cache. No owner setup or account is needed. A blocked or invalid transfer stops preparation. The optional developer mirror tests use a separately verified cache outside the application.
 
 The standalone desktop app is the default. Wait for an explicit duration choice and consolidated sequence approval. Apply the same four-part review after every verified delivery. Review closure alone enables a new version. Keep the episode media local.
 

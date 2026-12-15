@@ -16,6 +16,10 @@ def audit(app):
     app=app.resolve(strict=True)
     contents=app/'Contents'
     r=contents/'Resources'
+    icon='18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b'
+    for item in (Path(__file__).resolve().parents[1]/'desktop/Sizlecut.icns',r/'Sizlecut.icns'):
+        check(hashlib.sha256(item.read_bytes()).hexdigest()==icon,item)
+    print('PASS source and packaged icon SHA-256',icon)
     sp=r/'python/lib/python3.12/site-packages'
     info=plistlib.loads((contents/'Info.plist').read_bytes())
     check(info['CFBundleIdentifier']=='com.agy.sizlecut' and info['CFBundleExecutable']=='Sizlecut',info)

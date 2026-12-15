@@ -1,11 +1,11 @@
 // Run after tests/variation.py against its private fixture directory.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {execFileSync}=require('node:child_process');
-const R=path.resolve(__dirname,'../Sizlecut.app/Contents/Resources');
+const R=path.resolve(process.env.SIZLECUT_TEST_APP||path.join(__dirname,'../Sizlecut.app'),'Contents/Resources');
 const m=require(path.join(R,'app/media.cjs'));
-const root=path.resolve(process.argv[2],'Productions');
+const root=fs.realpathSync(path.resolve(process.argv[2],'Productions'));
 async function launch(script,data){
- const raw=execFileSync('python3',[path.join(R,'engine/scripts',script+'.py')],{cwd:root,input:JSON.stringify(data),encoding:'utf8',maxBuffer:50000000});
+ const raw=execFileSync(process.env.SIZLECUT_TEST_PYTHON||'python3',[path.join(R,'engine/scripts',script+'.py')],{cwd:root,input:JSON.stringify(data),encoding:'utf8',maxBuffer:50000000});
  return JSON.parse(raw.trim().split('\n').pop());
 }
 (async()=>{

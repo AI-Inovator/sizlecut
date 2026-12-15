@@ -1,4 +1,5 @@
 """Offline CLI acceptance fixtures. No owner or license decisions are real."""
+from narration import narration
 import json, sys, subprocess, tempfile, os, hashlib, wave, shutil
 from pathlib import Path
 import numpy as np
@@ -43,7 +44,7 @@ def start():
     run("production","intake","--seconds",12,"--owner-turn","12 seconds please")
     print("Run",load("project_state.json")["run_id"])
     subprocess.run(["ffmpeg","-y","-v","error","-f","lavfi","-i","testsrc2=size=320x180:rate=10:duration=8",
-        "-f","lavfi","-i","flite=text=We travel around the world looking for good stories. This week we met an amazing family who changed our minds. Join us today to hear their story.",
+        "-i",narration(Path("voice.wav")),
         "-af","volume=0.75,apad","-t","8","-ar","48000","-ac","2","episode.mp4"],check=True)
     run("analyze_video","episode.mp4")
     save('edit_manifest.json' ,{'clips':[dict(source="episode.mp4",transcript="transcript.json",start=i,end=i+4,timeline_start=i) for i in (0,4)]})

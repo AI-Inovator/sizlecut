@@ -1,3 +1,7 @@
+# Run 5 fixes · 15 December 2026
+
+Final ad-hoc sealing, strict Mac verification gates, independent archive checks and a local PCM narration fixture. The native workflow now exercises all 18 suites, reports failures together and keeps model data outside the signed bundle. See CHECK-REPORT.md for current evidence.
+
 # Desktop review revision · 14 December 2026
 
 Owner-confirmed intake, sequence approval, verified review and revision rounds, persistent preferences, per-version exclusions and staged recovery now run inside the desktop application. Bundled multilingual large-v3-turbo replaces the earlier speech model. The editor samples local branding and budgets speech-safe transitions. Rights checks cover additional conditional grants and measured short-track loops. The active desktop release check is round-aware. See the new check report for limits and test results. Earlier entries below are historical.

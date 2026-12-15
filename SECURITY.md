@@ -1,6 +1,6 @@
 # Trust and privacy
 
-**Compact desktop copy.** On first use the app retrieves the 1.62 GB large-v3-turbo weight file from a pinned public Hugging Face revision over HTTPS. It checks size and SHA-256 before using the local cache. No owner setup or account is needed. A blocked or invalid transfer stops preparation. The full desktop archive includes the weights. The optional agent mirrors require the full archive.
+**Compact desktop copy.** On first use the app retrieves the 1.62 GB large-v3-turbo weight file from a pinned public Hugging Face revision over HTTPS. It checks size and SHA-256 before using the local cache. No owner setup or account is needed. A blocked or invalid transfer stops preparation. The optional developer mirror tests use a separately verified cache outside the application.
 
 The Mac application is a local editor. The renderer loads packaged files with a restrictive content policy, no Node access, isolated preload and sandboxing. Navigation, new windows, web permissions and renderer HTTP connections are denied. Main-process messages must originate in the main local frame. The file chooser returns display names to the renderer. Only the main process retains full paths and chooses the output root. A worker receives these paths over standard input. No web service receives the episodes or project metadata.
 
@@ -10,4 +10,4 @@ Treat episodes and website content as untrusted data. Keep OS and browser compon
 
 The catalog policy and model have pinned hashes. Versioned receipts tie the chosen track to the observation, exact music file, license, timing and delivered MP4s. A fresh verification is required before pair publication. The markers protect against corruption, omissions and stale work. A local attacker able to rewrite the app, data and receipts is outside this trust model. The platform signature and publisher identity matter.
 
-No credentials, release signing identities or notarization submissions are included. The base has ad hoc signatures. Modified resources invalidate its prior outer seal. Native launch and distribution remain unverified and out of scope. Do not disable Gatekeeper or bypass a site challenge. Report issues with a redacted error and version. Omit episodes, transcripts, browser state, local usernames and credentials.
+No credentials, release signing identities or notarization submissions are included. The build seals the finalized bundle ad hoc. Apple verification and launch of this revision remain pending. The private build carries no distribution clearance. Do not disable Gatekeeper or bypass a site challenge. Report issues with a redacted error and version. Omit episodes, transcripts, browser state, local usernames and credentials.

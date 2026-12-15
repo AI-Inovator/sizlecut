@@ -1,0 +1,194 @@
+15 December 2026 · Linux x86_64 · selected output from real serial suite runs
+Installer, interface, bridge, desktop, media and fail_closed use the final repeat.
+
+desktop
+✔ show only the exact checked pair (49.417874ms)
+ℹ pass 1
+ℹ fail 0
+ℹ skipped 0
+
+media
+✔ opaque local URLs, range requests, changes and revocation (9.50939ms)
+ℹ pass 1
+ℹ fail 0
+ℹ skipped 0
+
+fail_closed
+PASS 15 eligible sources exhausted, NCS excluded, missing inputs, no release
+PASS incompatible terms, unlisted source, wrong route, origin, credit and identity
+PASS offline audit-hook decision for sockets and excluded VAD runtime
+
+installer
+PASS first install, spaces, apostrophes, both mirrors, repeat install
+PASS rollback on second activation failure, old environments intact
+PASS source mismatch, symlink and unknown destination refused
+PASS upgrade retains complete backups
+
+interface
+PASS 1480 automatic owner steps without Customize
+PASS 1480 900 unclipped labels, monitor, transport, library, edits, menus, answers, settings, versions
+PASS 1024 automatic owner steps without Customize
+PASS 1024 680 unclipped labels, monitor, transport, library, edits, menus, answers, settings, versions
+
+session_guard
+PASS origin, credentials, HTTPS, login, email and port
+PASS NCS blocked before network or browser context
+PASS email form abandoned visible prompt
+PASS sign-in wall abandoned page asks for action
+PASS cookie question abandoned page asks for action
+PASS JS prompt abandoned browser prompt
+PASS permission abandoned permission request
+PASS late modal abandoned visible prompt
+PASS form submit abandoned form or upload
+PASS HTML disguised as audio abandoned download did not complete
+PASS short response abandoned download did not complete
+
+source_policy
+PASS 6 eligible direct and 9 live sources, 1 historical exclusion, prompt and owner-action refusals, generated access refused
+PASS intake, exact labelled digest, conflicting rights and exhausted pool
+
+media_guards
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+PASS youtube-1080 shape substitution refused with matching candidate hash
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+PASS youtube-1080 speech substitution refused with matching candidate hash
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+PASS instagram-reels shape substitution refused with matching candidate hash
+PASS alignment_hashes — track, exact plan bytes, master and offset
+PASS alignment_reproduced — current master; both independent timing windows
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.01, 'stream_span_s': 12.01, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.01}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+PASS instagram-reels speech substitution refused with matching candidate hash
+PASS strict receipt flag, restored pair and review
+
+regression
+PASS vocabulary, listening exceptions, intake and duration boundaries
+PASS wrong, quiet, muted, cards only, six-second gap, missing peak and natural pauses
+PASS direct mixer and all export preset refusals
+PASS master_has_selected_track — intro, dialogue body and outro
+PASS export_hashes:master_youtube_1080p.mp4 — youtube-1080, current master and export hashes
+PASS runtime:master_youtube_1080p.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS streams:master_youtube_1080p.mp4 — (1920, 1080), h264/aac
+PASS decoded_master_match:master_youtube_1080p.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_youtube_1080p.mp4 — selected waveform on both cards and through dialogue
+PASS export_hashes:master_ig_reels.mp4 — instagram-reels, current master and export hashes
+PASS runtime:master_ig_reels.mp4 — {'container_duration_s': 12.0, 'stream_span_s': 12.0, 'stream_starts_s': {'video': 0.0, 'audio': 0.0}, 'stream_ends_s': {'video': 12.0, 'audio': 12.0}}
+PASS streams:master_ig_reels.mp4 — (1080, 1920), h264/aac
+PASS decoded_master_match:master_ig_reels.mp4 — decoded channels match throughout; weakest active second 100.0 dB signal/error
+PASS selected_track_in_export:master_ig_reels.mp4 — selected waveform on both cards and through dialogue
+PASS standard_delivery_pair — requires distinct YouTube 1080 and Instagram Reels exports
+PASS inputs_unchanged — all inspected files still match their sampled hashes
+PASS 34 dependencies independently removed and replaced
+PASS completed acceptance fixtures
+
+recovery
+PASS measured file refusals above and below tolerance
+PASS skipped verifier with handwritten pass and exit zero blocked
+PASS interrupted before publish, no partial pair
+PASS resumed both after publication and during review journal commit
+PASS interruption recovery and closure
+
+long_form
+PASS 181-second local pair and planned zero offset
+
+intake_resume
+PASS silence blocked, explicit default, length change after insufficient material, one swap, one transcription
+PASS autonomous revision for all four faults with no additional steering
+
+desktop_contract
+PASS Mixkit Free License positive and negative evidence
+PASS Pixabay Content License positive and negative evidence
+PASS StreamBeats License positive and negative evidence
+PASS Public Domain positive and negative evidence
+PASS CC0 1.0 positive and negative evidence
+PASS CC BY 2.0 positive and negative evidence
+PASS CC BY 2.5 positive and negative evidence
+PASS CC BY 3.0 positive and negative evidence
+PASS CC BY 4.0 positive and negative evidence
+PASS closed intake, canonical profiles, relative tempo and placement phrases
+PASS silence handles and clean spoken join
+
+desktop_loop
+PASS desktop loop, 12 s bed, planned offset 9.12671425605237 duration 15.3
+
+workflow
+PASS genuine intake, pause, resume, stale approval, speech-safe fade
+PASS interruption after selection, premix and master with unchanged verified artifacts
+PASS altered delivered video refused on resume and open review cannot close
+PASS single-source exhaustion, long credit, actual pair, restored review
+PASS caption overrides, faster measurement, preserved approved captions
+PASS same-track placement revision
+PASS closure, separate v2, preferences, cached speech, no repeated moments
+PASS missing active pointer rebuilt from unique unfinished project
+
+variation
+PASS version 2 rendered with distinct recording, captions and clips, positive optional exact-file match, untouched version 1
+
+bridge
+PASS packaged monitor + release guard + renderer payload, audio, two verified videos, source range playback and library thumbnail
+
+panel
+PASS local thumbnails, real filmstrips and audio peaks
+PASS caption color, size and position, House selection and platform in reverified round
+PASS library switch, saved settings and verified reopen
+PASS authorized copy, different music, reorder, trim, drop, revised duration and stale approval rejection
+PASS 139 style bindings and 139 off-style refusals
+
+Cross-host verification
+PASS Electron Framework.framework 232 v2 entries, 227 v1 entries, CDHash 84197a5fe8d7155143df6faa527b2f7d7793a0f8
+PASS Mantle.framework 1 v2 entries, 1 v1 entries, CDHash 622532825dc2a96034391a8233e8945ef39a1675
+PASS ReactiveObjC.framework 1 v2 entries, 1 v1 entries, CDHash 8c34d0c5419bc90f26e0baafa8cceea98cae3ebb
+PASS Sizlecut Helper (GPU).app 0 v2 entries, 0 v1 entries, CDHash 7a97bfbd157f738d743573b9a553f9bc340df075
+PASS Sizlecut Helper (Plugin).app 0 v2 entries, 0 v1 entries, CDHash 1e253d565efbfdc4e4d90352d146b1b3b3828476
+PASS Sizlecut Helper (Renderer).app 0 v2 entries, 0 v1 entries, CDHash bb0ed281ade79657041f7dd8f9c5a9665875390d
+PASS Sizlecut Helper.app 0 v2 entries, 0 v1 entries, CDHash e0474a68bc833c553e351777134a115f897a2954
+PASS Squirrel.framework 2 v2 entries, 2 v1 entries, CDHash 8912c15759210e7687a2cf476a3b3a66c23dd72a
+PASS Sizlecut.app 3787 v2 entries, 3773 v1 entries, CDHash ac5ad1174861afd027dd601a9c0bb1b1376bb927
+Cross-host ad hoc seal only. Apple codesign verification pending.

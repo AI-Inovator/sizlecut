@@ -1,6 +1,6 @@
 """Package source plus one built app, preserving Mac symlinks and executable bits."""
 from pathlib import Path
-import os,stat,sys,zipfile,hashlib,unicodedata
+import subprocess,os,stat,sys,zipfile,hashlib,unicodedata
 SRC=Path(__file__).resolve().parents[1]
 def walk(src,omit=()):
     for p in sorted(src.iterdir()):
@@ -33,6 +33,11 @@ def inventory(app):
 def package(app,dest):
     app=app.resolve(strict=True)
     if app.name!='Sizlecut.app' or not (app/'Contents/MacOS/Sizlecut').is_file():raise ValueError(app)
+    if app in dest.resolve().parents:raise ValueError('Archive must be outside the application')
+    if sys.platform=='darwin':
+        subprocess.run(['/usr/bin/codesign','--verify','--deep','--strict','--verbose=4',str(app)],check=True)
+    else:
+        subprocess.run([sys.executable,'-B',str(SRC/'tools/seal_check.py'),str(app)],check=True)
     (SRC/'APP-FILES.tsv').write_text(inventory(app),encoding='utf-8')
     srcfiles=list(walk(SRC,('.git','Sizlecut.app','dist','node_modules','.venv')))
     srcfiles=[f for f in srcfiles if f!=SRC/'SHA256SUMS' and f.suffix.lower()!='.zip']

@@ -93,10 +93,34 @@ def bundle(where,cache):
               r/'media/bin/ffmpeg',r/'media/bin/ffprobe',app/'Contents/MacOS/Sizlecut']:f.chmod(0o755)
     resources(r,cache)
     return app
+def seal(app, signer=None):
+    # The last writes to the staged bundle are signatures, inside out.
+    if sys.platform == 'darwin':
+        fw=app/'Contents/Frameworks'
+        def sign(item):
+            run('/usr/bin/codesign','--force','--sign','-','--timestamp=none',item)
+        for framework in sorted(fw.glob('*.framework')):
+            root=framework/'Versions/Current'
+            for path in ('Helpers/*','Libraries/*.dylib','Resources/ShipIt'):
+                for item in sorted(root.glob(path)):
+                    if item.is_file() and not item.is_symlink():sign(item)
+            sign(framework)
+        for helper in sorted(fw.glob('*.app')):sign(helper)
+        sign(app)
+        run('/usr/bin/codesign','--verify','--deep','--strict','--verbose=4',app)
+    else:
+        # Reproducible staging on Linux. Never substitute it for Apple verification.
+        if not signer or digest(signer)!='dab9a7465f96aba3c81e793775510f745b91a46b6418e89f7317b5d8fc7bcea2':
+            raise ValueError('Expected pinned rcodesign 0.29.0 Linux x86_64')
+        run(signer.resolve(),'sign',app)
+        run(sys.executable,'-B',SRC/'tools/seal_check.py',app)
+        print('Cross-host ad hoc seal only. Apple codesign verification pending.')
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',type=Path,default=Path.home()/'Library/Caches/SizlecutBuild')
     p.add_argument('--output',type=Path,default=SRC/'dist/Sizlecut.app')
+    p.add_argument('--rcodesign',type=Path,help='Pinned Linux staging tool only')
     a=p.parse_args()
     target=a.output.absolute()
     if target.exists() or target.name!='Sizlecut.app':p.error('Choose a new output folder ending in Sizlecut.app')
@@ -105,6 +129,7 @@ def main():
         app=bundle(Path(work),a.cache.resolve())
         run(sys.executable,'-B',SRC/'tools/audit.py',app)
 
+        seal(app,a.rcodesign)
         app.rename(target)
     print('Built',target)
 if __name__=='__main__':main()
