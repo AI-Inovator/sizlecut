@@ -1,1 +1,45 @@
-IiIiMTgxLXNlY29uZCBsb2NhbCBwYWlyIGFuZCBzeW50aGV0aWMgc291cmNlZC1yaWdodHMgZml4dHVyZS4gTm8gcmVhbCBsaWNlbnNlIGluZmVycmVkLiIiIgpmcm9tIHJlZ3Jlc3Npb24gaW1wb3J0ICoKCmRlZiBleGVyY2lzZV9sb25nKCk6CiAgICBQYXRoKCJ3b3JrIikubWtkaXIoKQogICAgcnVuKCJwcm9kdWN0aW9uIiwiaW50YWtlIiwiLS1zZWNvbmRzIiwxODEsIi0tb3duZXItdHVybiIsIjE4MSBzZWNvbmRzIikKICAgIHN1YnByb2Nlc3MucnVuKFsiZmZtcGVnIiwiLWxvZ2xldmVsIiwiZXJyb3IiLCItZiIsImxhdmZpIiwiLWkiLCJjb2xvcj1jPXRlYWw6cz0zMjB4MTgwOnI9MjpkPTE3NyIsCiAgICAgICAgICAgICItZiIsImxhdmZpIiwiLWkiLCJmbGl0ZT10ZXh0PVdlIHRyYXZlbCBhcm91bmQgdGhlIHdvcmxkIGxvb2tpbmcgZm9yIGdvb2Qgc3Rvcmllcy4gVGhpcyB3ZWVrIHdlIG1ldCBhbiBhbWF6aW5nIGZhbWlseSB3aG8gY2hhbmdlZCBvdXIgbWluZHMuIEpvaW4gdXMgdG9kYXkgdG8gaGVhciB0aGVpciBzdG9yeS4iLAogICAgICAgICAgICAiLWFmIiwiYXJlc2FtcGxlPTQ4MDAwLHZvbHVtZT0wLjY1LGFsb29wPWxvb3A9LTE6c2l6ZT0zMDAwMDAiLCItdCIsIjE3NyIsIi1hYyIsIjIiLCJlcGlzb2RlLm1wNCJdLGNoZWNrPVRydWUpCiAgICBzYXZlKCJlZGl0X21hbmlmZXN0Lmpzb24iLGRpY3QoY2xpcHM9W2RpY3Qoc3RhcnQ9MCxlbmQ9MTc3LHRpbWVsaW5lX3N0YXJ0PTAsdHJhbnNjcmlwdD0idHJhbnNjcmlwdC5qc29uIixzb3VyY2U9ImVwaXNvZGUubXA0IildKSkKICAgIHJ1bigicHJvZHVjdGlvbiIsImFwcHJvdmUiLCItLW93bmVyLXR1cm4iLCJVc2UgdGhpcyBjbGlwIikKICAgIHJ1bigiZXh0cmFjdF9jbGlwcyIsImVwaXNvZGUubXA0IiwiZWRpdF9tYW5pZmVzdC5qc29uIikKICAgIHJ1bigiYnVpbGRfcmVlbCIsImNsaXBzIiwid29yay9ib2R5Lm1wNCIpCiAgICBQYXRoKCJ3b3JrL2NhcHRpb25zLnNydCIpLndyaXRlX3RleHQoIjFcbjAwOjAwOjAwLDAwMCAtLT4gMDA6MDA6MDIsNTAwXG5XZSB0cmF2ZWwgYXJvdW5kIHRoZSB3b3JsZFxuIikKICAgIHNhdmUoIndvcmsvZmluaXNoLmpzb24iLGRpY3QoaW50cm89ZGljdCh0aXRsZT0iVHJhdmVsIixkdXJhdGlvbj0yKSxvdXRybz1kaWN0KHRpdGxlPSJUcmF2ZWwiLGR1cmF0aW9uPTIsbGluZXM9WyJKb2luIHVzIl0pLAogICAgICAgIGNhcHRpb25zX3NydD0iY2FwdGlvbnMuc3J0IixwdW5jaF9pbnM9W2RpY3Qoc3RhcnQ9MSxlbmQ9MildKSkKICAgIGZpbmlzaCgpCiAgICBhdWRpbygibG9uZy53YXYiKQogICAgcnVuKCJhbmFseXplX211c2ljIiwiYW5hbHl6ZSIsImxvbmcud2F2IiwiLS1qc29uIiwiYW5hbHlzaXMuanNvbiIpCiAgICBkPWV2aWRlbmNlKCJsb25nLndhdiIpCiAgICBkWyJzZWxlY3Rpb24iXVsiYXBwbGllZF9wcm9maWxlIl09ImRlZmF1bHQiCiAgICBzYXZlKCJkcmFmdC5qc29uIixkKQogICAgcmVjb3JkPVBhdGgoIk1VU0lDX0xJQ0VOU0UubWQiKS5yZWFkX3RleHQoKQogICAgUGF0aCgiTVVTSUNfTElDRU5TRS5tZCIpLndyaXRlX3RleHQocmVjb3JkLnJlcGxhY2UoIkluc3RhZ3JhbTogcGVybWl0dGVkIiwiSW5zdGFncmFtOiBkZW5pZWQiKSkKICAgIHJ1bigicHJvZHVjdGlvbiIsInNlbGVjdCIsIi0tZHJhZnQiLCJkcmFmdC5qc29uIixmYWlsPVRydWUpCiAgICBQYXRoKCJNVVNJQ19MSUNFTlNFLm1kIikud3JpdGVfdGV4dChyZWNvcmQpCiAgICBydW4oInByb2R1Y3Rpb24iLCJzZWxlY3QiLCItLWRyYWZ0IiwiZHJhZnQuanNvbiIpCiAgICBwbGFuKCJsb25nLndhdiIsIi0tbXVzaWMtc3RhcnQiLDApCiAgICBydW4oIm1peF9hdWRpbyIsIndvcmsvcHJlLm1wNCIsImxvbmcud2F2Iiwid29yay9tYXN0ZXIubXA0IiwiLS1tdXNpYy1zdGFydCIsMCwiLS1iZy12b2x1bWUiLC41MiwiLS1kdWNrLXJhdGlvIiwyLCItLWR1Y2stdGhyZXNob2xkIiwuMDYpCiAgICBmb3Iga2V5IGluIHNvcnRlZChwcm9kLlNUQU5EQVJEKToKICAgICAgICBydW4oImV4cG9ydF9wbGF0Zm9ybXMiLCJ3b3JrL21hc3Rlci5tcDQiLGtleSwiLS1jYW5kaWRhdGVzIikKICAgIHNhdmUoImluc3BlY3Rpb24uanNvbiIse2s6ZGljdChpbnRybz0iVHJhdmVsIixib3VuZGFyaWVzPSJzaW5nbGUgY2xpcCBmaXh0dXJlIixwdW5jaD0iZmxhdCB0ZWFsIHRlc3QgYXQgM3MiLAogICAgICAgICAgY2FwdGlvbnM9IldlIHRyYXZlbCBhcm91bmQgdGhlIHdvcmxkIixvdXRybz0iSm9pbiB1cyIsc3BlZWNoPSJsb29wZWQgc3ludGhldGljIHZvaWNlIGNvbnRyb2wiKSBmb3IgayBpbiBwcm9kLlNUQU5EQVJEfSkKICAgIHJ1bigicHJvZHVjdGlvbiIsImluc3BlY3QiLCItLW5vdGVzIiwiaW5zcGVjdGlvbi5qc29uIiwiLS1leHBvcnQiLCJ3b3JrL2NhbmRpZGF0ZXMvbWFzdGVyX3lvdXR1YmVfMTA4MHAubXA0IiwKICAgICAgICAiLS1leHBvcnQiLCJ3b3JrL2NhbmRpZGF0ZXMvbWFzdGVyX2lnX3JlZWxzLm1wNCIpCiAgICBkZWxpdmVyKCkKICAgIGZvciBlIGluIGxvYWQoIk1VU0lDX1ZFUklGSUNBVElPTi5qc29uIilbImV4cG9ydHMiXToKICAgICAgICBhc3NlcnQgZVsidGltZWxpbmUiXVsiY29udGFpbmVyX2R1cmF0aW9uX3MiXT4xODAKICAgIGZlZWRiYWNrKFtdLCJIYXBweSB3aXRoIGV2ZXJ5dGhpbmciKQogICAgcHJpbnQoIlBBU1MgMTgxLXNlY29uZCBsb2NhbCBwYWlyIGFuZCBwbGFubmVkIHplcm8gb2Zmc2V0IikKCmlmIF9fbmFtZV9fPT0iX19tYWluX18iOgogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6CiAgICAgICAgb3MuY2hkaXIodG1wKQogICAgICAgIGV4ZXJjaXNlX2xvbmcoKQo=
+"""181-second local pair and synthetic sourced-rights fixture. No real license inferred."""
+from regression import *
+
+def exercise_long():
+    Path("work").mkdir()
+    run("production","intake","--seconds",181,"--owner-turn","181 seconds")
+    subprocess.run(["ffmpeg","-loglevel","error","-f","lavfi","-i","color=c=teal:s=320x180:r=2:d=177",
+            "-f","lavfi","-i","flite=text=We travel around the world looking for good stories. This week we met an amazing family who changed our minds. Join us today to hear their story.",
+            "-af","aresample=48000,volume=0.65,aloop=loop=-1:size=300000","-t","177","-ac","2","episode.mp4"],check=True)
+    save("edit_manifest.json",dict(clips=[dict(start=0,end=177,timeline_start=0,transcript="transcript.json",source="episode.mp4")]))
+    run("production","approve","--owner-turn","Use this clip")
+    run("extract_clips","episode.mp4","edit_manifest.json")
+    run("build_reel","clips","work/body.mp4")
+    Path("work/captions.srt").write_text("1\n00:00:00,000 --> 00:00:02,500\nWe travel around the world\n")
+    save("work/finish.json",dict(intro=dict(title="Travel",duration=2),outro=dict(title="Travel",duration=2,lines=["Join us"]),
+        captions_srt="captions.srt",punch_ins=[dict(start=1,end=2)]))
+    finish()
+    audio("long.wav")
+    run("analyze_music","analyze","long.wav","--json","analysis.json")
+    d=evidence("long.wav")
+    d["selection"]["applied_profile"]="default"
+    save("draft.json",d)
+    record=Path("MUSIC_LICENSE.md").read_text()
+    Path("MUSIC_LICENSE.md").write_text(record.replace("Instagram: permitted","Instagram: denied"))
+    run("production","select","--draft","draft.json",fail=True)
+    Path("MUSIC_LICENSE.md").write_text(record)
+    run("production","select","--draft","draft.json")
+    plan("long.wav","--music-start",0)
+    run("mix_audio","work/pre.mp4","long.wav","work/master.mp4","--music-start",0,"--bg-volume",.52,"--duck-ratio",2,"--duck-threshold",.06)
+    for key in sorted(prod.STANDARD):
+        run("export_platforms","work/master.mp4",key,"--candidates")
+    save("inspection.json",{k:dict(intro="Travel",boundaries="single clip fixture",punch="flat teal test at 3s",
+          captions="We travel around the world",outro="Join us",speech="looped synthetic voice control") for k in prod.STANDARD})
+    run("production","inspect","--notes","inspection.json","--export","work/candidates/master_youtube_1080p.mp4",
+        "--export","work/candidates/master_ig_reels.mp4")
+    deliver()
+    for e in load("MUSIC_VERIFICATION.json")["exports"]:
+        assert e["timeline"]["container_duration_s"]>180
+    feedback([],"Happy with everything")
+    print("PASS 181-second local pair and planned zero offset")
+
+if __name__=="__main__":
+    with tempfile.TemporaryDirectory() as tmp:
+        os.chdir(tmp)
+        exercise_long()

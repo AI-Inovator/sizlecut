@@ -1,1 +1,53 @@
-IiIiTG9jYWwgYnJhbmRpbmcuIE5ldmVyIHNlbmQgc2hvdyBtZXRhZGF0YSB0byBhIHdlYiBzZWFyY2guIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUsc3VicHJvY2VzcwppbXBvcnQgbnVtcHkgYXMgbnAKZnJvbSBwcm9kdWN0aW9uIGltcG9ydCBzaGEsd3JpdGUscmVhZCxyZXF1aXJlCgpkZWYgY2FwdHVyZShzcmMsKmFyZ3MpOgogICAgcmV0dXJuIHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZmZtcGVnJywnLXYnLCdlcnJvcicsJy1ub3N0ZGluJywnLXByb3RvY29sX3doaXRlbGlzdCcsJ2ZpbGUnLAogICAgICAgICctZm9ybWF0X3doaXRlbGlzdCcsJ21vdixtYXRyb3NrYSx3ZWJtLGF2aSxtcGVnLG1wZWd0cyxpbWFnZTIscG5nX3BpcGUsanBlZ19waXBlLHdlYnBfcGlwZScsCiAgICAgICAgJy1pJyxzdHIoc3JjKSwqYXJnc10sdGltZW91dD0yNSxzdGRlcnI9c3VicHJvY2Vzcy5ERVZOVUxMKQoKZGVmIGRpc2NvdmVyKHJvd3MsdGl0bGUpOgogICAga2V5PVtyWydzaGEyNTYnXSBmb3IgciBpbiByb3dzXQogICAgbG9nbz1QYXRoKCd3b3JrL2JyYW5kLnBuZycpCiAgICBpZiBQYXRoKCdicmFuZGluZy5qc29uJykuZXhpc3RzKCk6CiAgICAgICAgb2xkPXJlYWQoJ2JyYW5kaW5nLmpzb24nKQogICAgICAgIGlmIG9sZFsnZXBpc29kZXMnXT09a2V5IGFuZCAobm90IG9sZC5nZXQoJ2xvZ28nKSBvciBsb2dvLmV4aXN0cygpIGFuZCBzaGEobG9nbyk9PW9sZFsnZGlnZXN0J10pOnJldHVybiBvbGQKICAgIHNvdXJjZXM9W10KICAgIGZvciBiYXNlIGluIGRpY3QuZnJvbWtleXMoUGF0aChyWydwYXRoJ10pLnBhcmVudCBmb3IgciBpbiByb3dzKToKICAgICAgICBmb3IgZm9sZGVyIGluIFtiYXNlLGJhc2UvJ2Fzc2V0cycsYmFzZS8nYnJhbmRpbmcnLGJhc2UvJ2FydHdvcmsnXToKICAgICAgICAgICAgaWYgbm90IGZvbGRlci5pc19kaXIoKSBvciBmb2xkZXIuaXNfc3ltbGluaygpOmNvbnRpbnVlCiAgICAgICAgICAgIGZvciBmIGluIHNvcnRlZChmb2xkZXIuaXRlcmRpcigpKToKICAgICAgICAgICAgICAgIGlmIChub3QgZi5pc19zeW1saW5rKCkgYW5kIGYuaXNfZmlsZSgpIGFuZCBmLnN1ZmZpeC5sb3dlcigpIGluICgnLnBuZycsJy5qcGcnLCcuanBlZycsJy53ZWJwJykKICAgICAgICAgICAgICAgICAgICBhbmQgcmUuc2VhcmNoKCdsb2dvfGNvdmVyfGFydHdvcmt8YnJhbmR8JytyZS5lc2NhcGUodGl0bGUpLGYuc3RlbSxyZS5JKSBhbmQgZi5zdGF0KCkuc3Rfc2l6ZTwxNjAwMDAwMCk6CiAgICAgICAgICAgICAgICAgICAgc291cmNlcy5hcHBlbmQoKGYsJzA6djowJykpCiAgICBzb3VyY2VzLmV4dGVuZCgoclsncGF0aCddLCcwOicrc3RyKHJbJ2NvdmVyJ10pKSBmb3IgciBpbiByb3dzIGlmIHIuZ2V0KCdjb3ZlcicpIGlzIG5vdCBOb25lKQogICAgYnJhbmQ9ZGljdChlcGlzb2Rlcz1rZXksdGl0bGU9dGl0bGUpCiAgICBmb3Igc291cmNlLHN0cmVhbSBpbiBzb3VyY2VzOgogICAgICAgIHRyeToKICAgICAgICAgICAgcmF3PWNhcHR1cmUoc291cmNlLCctbWFwJyxzdHJlYW0sJy1mcmFtZXM6dicsJzEnLCctdmYnLCdzY2FsZT04MDA6NTQwOmZvcmNlX29yaWdpbmFsX2FzcGVjdF9yYXRpbz1kZWNyZWFzZScsCiAgICAgICAgICAgICAgICAgICAnLWM6dicsJ3BuZycsJy1mJywnaW1hZ2UycGlwZScsJy0nKQogICAgICAgICAgICBpZiByYXcuc3RhcnRzd2l0aChiJ1x4ODlQTkcnKToKICAgICAgICAgICAgICAgIGxvZ28ud3JpdGVfYnl0ZXMocmF3KQogICAgICAgICAgICAgICAgYnJhbmQudXBkYXRlKGxvZ289bG9nby5uYW1lLGRpZ2VzdD1zaGEobG9nbyksb3JpZ2luPXN0cihzb3VyY2UpKQogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICBleGNlcHQgKHN1YnByb2Nlc3MuU3VicHJvY2Vzc0Vycm9yLE9TRXJyb3IpOmNvbnRpbnVlCiAgICBzd2F0Y2hlcz1bXQogICAgZm9yIHNyYyBpbiAoW2xvZ29dIGlmIGJyYW5kLmdldCgnbG9nbycpIGVsc2UgW3JbJ3BhdGgnXSBmb3IgciBpbiByb3dzXSk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBwaXhlbHM9Y2FwdHVyZShzcmMsJy1tYXAnLCcwOlY6MCcsJy1mcmFtZXM6dicsJzEnLCctdmYnLCdzY2FsZT00ODozMicsJy1waXhfZm10JywncmdiMjQnLCctZicsJ3Jhd3ZpZGVvJywnLScpCiAgICAgICAgICAgIGlmIHBpeGVsczpzd2F0Y2hlcy5leHRlbmQobnAuZnJvbWJ1ZmZlcihwaXhlbHMsbnAudWludDgpLnJlc2hhcGUoLTEsMykpCiAgICAgICAgZXhjZXB0IChzdWJwcm9jZXNzLlN1YnByb2Nlc3NFcnJvcixPU0Vycm9yKTpjb250aW51ZQogICAgaWYgbm90IHN3YXRjaGVzIGFuZCBicmFuZC5nZXQoJ2xvZ28nKToKICAgICAgICByYXc9Y2FwdHVyZShyb3dzWzBdWydwYXRoJ10sJy1tYXAnLCcwOlY6MCcsJy1mcmFtZXM6dicsJzEnLCctdmYnLCdzY2FsZT00ODozMicsJy1waXhfZm10JywncmdiMjQnLCctZicsJ3Jhd3ZpZGVvJywnLScpCiAgICAgICAgc3dhdGNoZXM9bnAuZnJvbWJ1ZmZlcihyYXcsbnAudWludDgpLnJlc2hhcGUoLTEsMykudG9saXN0KCkKICAgIHJlcXVpcmUobGVuKHN3YXRjaGVzKT4wLCdjb3VsZCBub3Qgc2FtcGxlIGJyYW5kIGNvbG9ycycpCiAgICBjb2xvcnMsY291bnRzPW5wLnVuaXF1ZShucC5hcnJheShzd2F0Y2hlcyxkdHlwZT1pbnQpLy8yNCoyNCsxMixheGlzPTAscmV0dXJuX2NvdW50cz1UcnVlKQogICAgY29sb3I9Y29sb3JzW25wLmFyZ21heChjb3VudHMqKDErbnAucHRwKGNvbG9ycyxheGlzPTEpLzE4KSldCiAgICAjIFByZXNlcnZlIGh1ZSB3aGlsZSBrZWVwaW5nIHdoaXRlIHRpdGxlcyByZWFkYWJsZS4KICAgIHJnYj1ucC5jbGlwKGNvbG9yKm1pbigxLiw3Ni9tYXgoMSxucC5kb3QoY29sb3IsWy4yMSwuNzIsLjA3XSkpKSwxMiwxNjApLmFzdHlwZShpbnQpCiAgICBicmFuZFsnY29sb3InXT0nMHglMDJYJTAyWCUwMlgnJXR1cGxlKHJnYikKICAgIHdyaXRlKCdicmFuZGluZy5qc29uJyxicmFuZCkKICAgIHJldHVybiBicmFuZAo=
+"""Local branding. Never send show metadata to a web search."""
+from pathlib import Path
+import re,subprocess
+import numpy as np
+from production import sha,write,read,require
+
+def capture(src,*args):
+    return subprocess.check_output(['ffmpeg','-v','error','-nostdin','-protocol_whitelist','file',
+        '-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,image2,png_pipe,jpeg_pipe,webp_pipe',
+        '-i',str(src),*args],timeout=25,stderr=subprocess.DEVNULL)
+
+def discover(rows,title):
+    key=[r['sha256'] for r in rows]
+    logo=Path('work/brand.png')
+    if Path('branding.json').exists():
+        old=read('branding.json')
+        if old['episodes']==key and (not old.get('logo') or logo.exists() and sha(logo)==old['digest']):return old
+    sources=[]
+    for base in dict.fromkeys(Path(r['path']).parent for r in rows):
+        for folder in [base,base/'assets',base/'branding',base/'artwork']:
+            if not folder.is_dir() or folder.is_symlink():continue
+            for f in sorted(folder.iterdir()):
+                if (not f.is_symlink() and f.is_file() and f.suffix.lower() in ('.png','.jpg','.jpeg','.webp')
+                    and re.search('logo|cover|artwork|brand|'+re.escape(title),f.stem,re.I) and f.stat().st_size<16000000):
+                    sources.append((f,'0:v:0'))
+    sources.extend((r['path'],'0:'+str(r['cover'])) for r in rows if r.get('cover') is not None)
+    brand=dict(episodes=key,title=title)
+    for source,stream in sources:
+        try:
+            raw=capture(source,'-map',stream,'-frames:v','1','-vf','scale=800:540:force_original_aspect_ratio=decrease',
+                   '-c:v','png','-f','image2pipe','-')
+            if raw.startswith(b'\x89PNG'):
+                logo.write_bytes(raw)
+                brand.update(logo=logo.name,digest=sha(logo),origin=str(source))
+                break
+        except (subprocess.SubprocessError,OSError):continue
+    swatches=[]
+    for src in ([logo] if brand.get('logo') else [r['path'] for r in rows]):
+        try:
+            pixels=capture(src,'-map','0:V:0','-frames:v','1','-vf','scale=48:32','-pix_fmt','rgb24','-f','rawvideo','-')
+            if pixels:swatches.extend(np.frombuffer(pixels,np.uint8).reshape(-1,3))
+        except (subprocess.SubprocessError,OSError):continue
+    if not swatches and brand.get('logo'):
+        raw=capture(rows[0]['path'],'-map','0:V:0','-frames:v','1','-vf','scale=48:32','-pix_fmt','rgb24','-f','rawvideo','-')
+        swatches=np.frombuffer(raw,np.uint8).reshape(-1,3).tolist()
+    require(len(swatches)>0,'could not sample brand colors')
+    colors,counts=np.unique(np.array(swatches,dtype=int)//24*24+12,axis=0,return_counts=True)
+    color=colors[np.argmax(counts*(1+np.ptp(colors,axis=1)/18))]
+    # Preserve hue while keeping white titles readable.
+    rgb=np.clip(color*min(1.,76/max(1,np.dot(color,[.21,.72,.07]))),12,160).astype(int)
+    brand['color']='0x%02X%02X%02X'%tuple(rgb)
+    write('branding.json',brand)
+    return brand

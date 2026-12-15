@@ -1,1 +1,21 @@
-IyBWaXN1YWwgcGxhbm5pbmcgbm90ZXMKClRoZXNlIGRlc2lnbiBpZGVhcyBtYXkgaW5mb3JtIHRoZSBidWlsdC1pbiBmaW5pc2guIEFuIGV4dGVybmFsIHRpbWVsaW5lCmNhbm5vdCByZXBsYWNlIHRoZSByZWNvcmRlZCBhc3NlbWJseSwgY2FwdGlvbmVkIHByZW1peCwgbXVzaWMgbWl4IG9yCnBhaXJlZCBkZWxpdmVyeSBpbiAzLjAuIFVzZSBmaW5pc2hfcmVlbC5weSBhbmQgdGhlIHByb2plY3QgbWFuaWZlc3Qgd2l0aAp0aGUgcmVjb3JkZWQgdGFyZ2V0IGR1cmF0aW9uLiBObyBleHRyYSByZW5kZXJlciBpcyBuZWVkZWQuCgotICoqSW50cm8gY2FyZCAoMuKAkzNzKSoqOiB0aGUgcG9kY2FzdCdzIG5hbWUgYW5kIGxvZ28gb3ZlciBpdHMgYnJhbmQgY29sb3JzLCB3aXRoIHRoZSBlcGlzb2RlLXJ1biB0YWdsaW5lICgiQmVzdCBtb21lbnRzIGZyb20gU2Vhc29uIDEiKS4gQnVpbHQgZnJvbSB2YXJpYWJsZXMsIHNvIHRoZSBzYW1lIGNvbXBvc2l0aW9uIHJlLWJyYW5kcyBwZXIgcG9kY2FzdC4KLSAqKk91dHJvIGNhcmQgKDPigJM0cykqKjogcG9kY2FzdCBuYW1lLCB3aGVyZSB0byBsaXN0ZW4vd2F0Y2gsIGFuZCBhIHN1YnNjcmliZS9mb2xsb3cgY2FsbCB0byBhY3Rpb24uCi0gKipQdW5jaC1pbnMqKjogb24gdGhlIHN0cm9uZ2VzdCBiZWF0cyAodGhlIGxhdWdoIGxpbmUsIHRoZSBnYXNwLCB0aGUgcXVvdGFibGUgc2VudGVuY2UpLCB0aGUgY2xpcCBzY2FsZXMgaW4gYnJpZWZseSDigJQgYSBzdWJ0bGUgem9vbSB0aGF0IGFkZHMgZW5lcmd5IHdpdGhvdXQgY3V0dGluZyBhd2F5LgotICoqU3R5bGVkIGNhcHRpb24gdHJhY2sqKjogY2FwdGlvbnMgZ2VuZXJhdGVkIGZyb20gdGhlIFNpemxlY3V0IHRyYW5zY3JpcHQncyB3b3JkIHRpbWVzdGFtcHMsIHN0eWxlZCB0byB0aGUgcG9kY2FzdCdzIGJyYW5kaW5nLCBrZXB0IGluc2lkZSB0aGUgdGl0bGUtc2FmZSBhcmVhLgoKS2VlcCB0aGUgcHJlbWl4IGZyZWUgb2YgbXVzaWMuIFN0YWdlIDcgb3ducyBhbGwgc291cmNpbmcgYW5kIHJpZ2h0cwpjaGVja3MuIFN0YWdlIDEyIHBsYWNlcyB0aGUgc2VsZWN0ZWQgdHJhY2sgYW5kIHZlcmlmaWVzIGFsaWdubWVudC4KTmV2ZXIgc2VuZCBhIHByZXZpZXcgb3IgZGVsaXZlciBvdXRzaWRlIHRoZSB2ZXJpZmllZCBwYWlyIHdvcmtmbG93LgoKIyMgUnVsZXMKCi0gU2hvdyB0aGUgcG9kY2FzdCdzIHJlYWwgYnJhbmRpbmcg4oCUIGl0cyBhY3R1YWwgbG9nbyBmaWxlIGFuZCBjb2xvcnMsIG5ldmVyIGEgcmVkcmF3biBhcHByb3hpbWF0aW9uLgotIENhcHRpb25zIGFuZCBrZXkgdGV4dCBzdGF5IGluc2lkZSB0aGUgdGl0bGUtc2FmZSBhcmVhOyBub3RoaW5nIGltcG9ydGFudCBhdCB0aGUgZnJhbWUgZWRnZXMuCi0gTm8gdm9pY2VvdmVyIG9yIGV4dHJhIGdyYXBoaWNzIHVubGVzcyB0aGUgdXNlciBhc2tlZCBmb3IgdGhlbS4K
+# Visual planning notes
+
+These design ideas may inform the built-in finish. An external timeline
+cannot replace the recorded assembly, captioned premix, music mix or
+paired delivery in 3.0. Use finish_reel.py and the project manifest with
+the recorded target duration. No extra renderer is needed.
+
+- **Intro card (2–3s)**: the podcast's name and logo over its brand colors, with the episode-run tagline ("Best moments from Season 1"). Built from variables, so the same composition re-brands per podcast.
+- **Outro card (3–4s)**: podcast name, where to listen/watch, and a subscribe/follow call to action.
+- **Punch-ins**: on the strongest beats (the laugh line, the gasp, the quotable sentence), the clip scales in briefly — a subtle zoom that adds energy without cutting away.
+- **Styled caption track**: captions generated from the Sizlecut transcript's word timestamps, styled to the podcast's branding, kept inside the title-safe area.
+
+Keep the premix free of music. Stage 7 owns all sourcing and rights
+checks. Stage 12 places the selected track and verifies alignment.
+Never send a preview or deliver outside the verified pair workflow.
+
+## Rules
+
+- Show the podcast's real branding — its actual logo file and colors, never a redrawn approximation.
+- Captions and key text stay inside the title-safe area; nothing important at the frame edges.
+- No voiceover or extra graphics unless the user asked for them.

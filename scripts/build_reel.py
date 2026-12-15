@@ -1,1 +1,183 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJBc3NlbWJsZSBhbiBvcmRlcmVkIGNsaXAgbWFuaWZlc3Qgb3IgZGlyZWN0b3J5IHdpdGggY3Jvc3NmYWRlcyBhbmQgY2xlYW4gY3V0cy4KClVzYWdlOiBidWlsZF9yZWVsLnB5IDxjbGlwc19kaXJfb3JfbWFuaWZlc3Q+IDxvdXRwdXQ+IFstLWNyb3NzZmFkZSAwLjVdCiAgICAgICBbLS10cmFuc2l0aW9uIGZhZGVdIFstLWF1ZGlvLWN1cnZlIHRyaV0gWy0tc2NhbGUgMTkyMDoxMDgwXQogICAgICAgWy0tY2xlYW4tY3V0cyAyLDRdClRyYW5zaXRpb24gMSBpcyB0aGUgam9pbiBiZXR3ZWVuIGNsaXBzIDEgYW5kIDIuIEEgZGlyZWN0b3J5IGNvbnRhaW5pbmcKY2xpcHNfbWFuaWZlc3QuanNvbiB1c2VzIHRoYXQgb3JkZXI7IGEgZGlyZWN0b3J5IHdpdGhvdXQgb25lIHVzZXMgZmlsZW5hbWUgb3JkZXIuCiIiIgoKaW1wb3J0IGFyZ3BhcnNlCmZyb20gZnJhY3Rpb25zIGltcG9ydCBGcmFjdGlvbgppbXBvcnQganNvbgppbXBvcnQgbWF0aAppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB0ZW1wZmlsZQoKCmRlZiB2aWRlb19pbmZvKHBhdGgpOgogICAgY21kID0gWyJmZnByb2JlIiwgIi12IiwgImVycm9yIiwgIi1zaG93X3N0cmVhbXMiLAogICAgICAgICAgICItc2hvd19mb3JtYXQiLCAiLW9mIiwgImpzb24iLCBzdHIocGF0aCldCiAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bihjbWQsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkKICAgIGlmIHJlc3VsdC5yZXR1cm5jb2RlOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJDYW5ub3QgcHJvYmUge3BhdGh9OiB7cmVzdWx0LnN0ZGVyci5zdHJpcCgpfSIpCiAgICBkYXRhID0ganNvbi5sb2FkcyhyZXN1bHQuc3Rkb3V0KQogICAgc3RyZWFtcyA9IGRhdGEuZ2V0KCJzdHJlYW1zIiwgW10pCiAgICB2aWRlbyA9IG5leHQoKHMgZm9yIHMgaW4gc3RyZWFtcyBpZiBzWyJjb2RlY190eXBlIl0gPT0gInZpZGVvIiksIE5vbmUpCiAgICBpZiB2aWRlbyBpcyBOb25lOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJObyB2aWRlbyBpbiB7cGF0aH0iKQogICAgZHVyYXRpb24gPSBmbG9hdCh2aWRlby5nZXQoImR1cmF0aW9uIiwgZGF0YVsiZm9ybWF0Il0uZ2V0KCJkdXJhdGlvbiIsIDApKSkKICAgIHJhdGUgPSBGcmFjdGlvbih2aWRlby5nZXQoInJfZnJhbWVfcmF0ZSIsICIwLzEiKSkKICAgIGlmIGR1cmF0aW9uIDw9IDAgb3Igbm90IG1hdGguaXNmaW5pdGUoZHVyYXRpb24pIG9yIHJhdGUgPD0gMDoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiTm8gdXNhYmxlIHZpZGVvIGR1cmF0aW9uIG9yIGZyYW1lIHJhdGUgaW4ge3BhdGh9IikKICAgIHJldHVybiB7InBhdGgiOiBwYXRoLCAiZHVyYXRpb24iOiBkdXJhdGlvbiwgInJhdGUiOiByYXRlLAogICAgICAgICAgICAiaGFzX2F1ZGlvIjogYW55KHNbImNvZGVjX3R5cGUiXSA9PSAiYXVkaW8iIGZvciBzIGluIHN0cmVhbXMpfQoKCmRlZiByZXNvbHZlX2NsaXAocGF0aCwgbWFuaWZlc3QpOgogICAgdGFyZ2V0ID0gUGF0aChwYXRoKQogICAgaWYgdGFyZ2V0LmlzX2Fic29sdXRlKCk6CiAgICAgICAgcmV0dXJuIHRhcmdldAogICAgbG9jYWwgPSBtYW5pZmVzdC5wYXJlbnQgLyB0YXJnZXQKICAgIGlmIGxvY2FsLmlzX2ZpbGUoKToKICAgICAgICByZXR1cm4gbG9jYWwKICAgICMgT2xkZXIgZXh0cmFjdG9ycyBpbmNsdWRlZCB0aGUgb3V0cHV0IGRpcmVjdG9yeSBpbiBlYWNoIHBhdGgsIHJlbGF0aXZlIHRvIHRoZQogICAgIyBpbnZvY2F0aW9uJ3Mgd29ya2luZyBkaXJlY3RvcnkuIFJlc29sdmUgdGhhdCBmb3JtIHdoZW4gdGhlIGRpcmVjdG9yeSBtb3ZlZC4KICAgIGlmIHRhcmdldC5wYXJlbnQubmFtZSA9PSBtYW5pZmVzdC5wYXJlbnQubmFtZToKICAgICAgICBsZWdhY3kgPSBtYW5pZmVzdC5wYXJlbnQgLyB0YXJnZXQubmFtZQogICAgICAgIGlmIGxlZ2FjeS5pc19maWxlKCk6CiAgICAgICAgICAgIHJldHVybiBsZWdhY3kKICAgIHJldHVybiB0YXJnZXQgaWYgdGFyZ2V0LmlzX2ZpbGUoKSBlbHNlIGxvY2FsCgoKZGVmIGxvYWRfY2xpcHMoc291cmNlKToKICAgIHNvdXJjZSA9IFBhdGgoc291cmNlKS5yZXNvbHZlKCkKICAgIGlmIHNvdXJjZS5pc19kaXIoKToKICAgICAgICBtYW5pZmVzdCA9IHNvdXJjZSAvICJjbGlwc19tYW5pZmVzdC5qc29uIgogICAgICAgIGlmIG1hbmlmZXN0LmlzX2ZpbGUoKToKICAgICAgICAgICAgc291cmNlID0gbWFuaWZlc3QKICAgICAgICBlbHNlOgogICAgICAgICAgICBwYXRocyA9IHNvcnRlZChzb3VyY2UuZ2xvYigiY2xpcF8qLm1wNCIpKQogICAgICAgICAgICBpZiBub3QgcGF0aHM6CiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiTm8gY2xpcHMgaW4ge3NvdXJjZX0iKQogICAgICAgICAgICByZXR1cm4gW3ZpZGVvX2luZm8ocGF0aCkgZm9yIHBhdGggaW4gcGF0aHNdCiAgICBpZiBub3Qgc291cmNlLmlzX2ZpbGUoKSBvciBzb3VyY2Uuc3VmZml4Lmxvd2VyKCkgIT0gIi5qc29uIjoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiRXhwZWN0ZWQgYW4gb3JkZXJlZCBtYW5pZmVzdCBvciBjbGlwcyBkaXJlY3Rvcnk6IHtzb3VyY2V9IikKICAgIGVudHJpZXMgPSBqc29uLmxvYWRzKHNvdXJjZS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04LXNpZyIpKQogICAgaWYgbm90IGlzaW5zdGFuY2UoZW50cmllcywgbGlzdCkgb3Igbm90IGVudHJpZXM6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiVGhlIGNsaXBzIG1hbmlmZXN0IG11c3QgYmUgYSBub25lbXB0eSBsaXN0IikKICAgIHJldHVybiBbdmlkZW9faW5mbyhyZXNvbHZlX2NsaXAoZW50cnlbInBhdGgiXSwgc291cmNlKSkgZm9yIGVudHJ5IGluIGVudHJpZXNdCgoKZGVmIGJ1aWxkKGNsaXBzLCBvdXRwdXQsIGNyb3NzZmFkZSwgdHJhbnNpdGlvbiwgY3VydmUsIHNjYWxlLCBjbGVhbik6CiAgICBpbnB1dHMgPSBbXQogICAgZm9yIGNsaXAgaW4gY2xpcHM6CiAgICAgICAgaW5wdXRzLmV4dGVuZChbIi10aHJlYWRzIiwiMiIsIi1pIiwgc3RyKGNsaXBbInBhdGgiXSldKQogICAgY29tbWFuZCA9IFsiZmZtcGVnIiwgIi12IiwgImVycm9yIiwgIi14ZXJyb3IiLCAiLXkiLCAiLWZpbHRlcl9jb21wbGV4X3RocmVhZHMiLCIzIiwgKmlucHV0c10KICAgIGlmIGxlbihjbGlwcykgPT0gMToKICAgICAgICBjb21tYW5kICs9IFsiLW1hcCIsICIwOnY6MCIsICItbWFwIiwgIjA6YTowPyJdCiAgICAgICAgaWYgc2NhbGU6CiAgICAgICAgICAgIGNvbW1hbmQgKz0gWyItdmYiLCBmInNjYWxlPXtzY2FsZX06ZmxhZ3M9bGFuY3pvcyJdCiAgICBlbHNlOgogICAgICAgIGhhc19hdWRpbyA9IGNsaXBzWzBdWyJoYXNfYXVkaW8iXQogICAgICAgIGlmIGFueShjbGlwWyJoYXNfYXVkaW8iXSAhPSBoYXNfYXVkaW8gZm9yIGNsaXAgaW4gY2xpcHMpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJOb3JtYWxpemUgYXVkaW8gdHJhY2tzIGJlZm9yZSBhc3NlbWJsaW5nIGNsaXBzIHdpdGggYW5kIHdpdGhvdXQgYXVkaW8iKQogICAgICAgICMgU2V0IGVhY2ggZGVjb2RlcidzIGxvY2FsIGNsb2NrIHRvIHplcm8uIFRyaW0vcGFkIGF1ZGlvIHRvIHRoZSB2aWRlbwogICAgICAgICMgYm91bmRhcnkgc28gQUFDIHByaW1pbmcgYW5kIHBhY2tldCByb3VuZGluZyBkbyBub3Qgc2hpZnQgbGF0ZXIgam9pbnMuCiAgICAgICAgZmlsdGVycyA9IFtdCiAgICAgICAgZm9yIGksIGNsaXAgaW4gZW51bWVyYXRlKGNsaXBzKToKICAgICAgICAgICAgZCA9IGNsaXBbImR1cmF0aW9uIl0KICAgICAgICAgICAgZmlsdGVycy5hcHBlbmQoZiJbe2l9OnY6MF1zZXRwdHM9UFRTLVNUQVJUUFRTLGZwcz17Y2xpcFsncmF0ZSddfSxzZXR0Yj1BVlRCW3Z7aX1dIikKICAgICAgICAgICAgaWYgaGFzX2F1ZGlvOgogICAgICAgICAgICAgICAgZmlsdGVycy5hcHBlbmQoZiJbe2l9OmE6MF1hcmVzYW1wbGU9NDgwMDAsYXBhZCxhdHJpbT1kdXJhdGlvbj17ZDouOWZ9LGFzZXRwdHM9UFRTLVNUQVJUUFRTW2F7aX1dIikKICAgICAgICB2aWRlbywgYXVkaW8gPSAidjAiLCAiYTAiCiAgICAgICAgZHVyYXRpb24gPSBjbGlwc1swXVsiZHVyYXRpb24iXQogICAgICAgIHJhdGUgPSBjbGlwc1swXVsicmF0ZSJdCiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMSwgbGVuKGNsaXBzKSk6CiAgICAgICAgICAgIG5leHRfdmlkZW8sIG5leHRfYXVkaW8gPSBmInZqe2l9IiwgZiJhantpfSIKICAgICAgICAgICAgaWYgaSBpbiBjbGVhbiBvciBjcm9zc2ZhZGUgPT0gMDoKICAgICAgICAgICAgICAgIGlucHV0cyA9IGYiW3t2aWRlb31dW3thdWRpb31dW3Z7aX1dW2F7aX1dIiBpZiBoYXNfYXVkaW8gZWxzZSBmIlt7dmlkZW99XVt2e2l9XSIKICAgICAgICAgICAgICAgIG91dHB1dHMgPSBmIltjdXR7aX1dW3tuZXh0X2F1ZGlvfV0iIGlmIGhhc19hdWRpbyBlbHNlIGYiW2N1dHtpfV0iCiAgICAgICAgICAgICAgICBmaWx0ZXJzLmFwcGVuZChmIntpbnB1dHN9Y29uY2F0PW49Mjp2PTE6YT17aW50KGhhc19hdWRpbyl9e291dHB1dHN9IikKICAgICAgICAgICAgICAgIGZpbHRlcnMuYXBwZW5kKGYiW2N1dHtpfV1mcHM9e3JhdGV9LHNldHRiPUFWVEJbe25leHRfdmlkZW99XSIpCiAgICAgICAgICAgICAgICBkdXJhdGlvbiArPSBjbGlwc1tpXVsiZHVyYXRpb24iXQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgaWYgY3Jvc3NmYWRlID49IG1pbihjbGlwc1tpLTFdWyJkdXJhdGlvbiJdLCBjbGlwc1tpXVsiZHVyYXRpb24iXSk6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkNyb3NzZmFkZSBhdCBqb2luIHtpfSBtdXN0IGJlIHNob3J0ZXIgdGhhbiBib3RoIGFkamFjZW50IGNsaXBzIikKICAgICAgICAgICAgICAgIG9mZnNldCA9IGR1cmF0aW9uIC0gY3Jvc3NmYWRlCiAgICAgICAgICAgICAgICBmaWx0ZXJzLmFwcGVuZChmIlt7dmlkZW99XVt2e2l9XXhmYWRlPXRyYW5zaXRpb249e3RyYW5zaXRpb259OmR1cmF0aW9uPXtjcm9zc2ZhZGV9Om9mZnNldD17b2Zmc2V0Oi45Zn1be25leHRfdmlkZW99XSIpCiAgICAgICAgICAgICAgICBpZiBoYXNfYXVkaW86CiAgICAgICAgICAgICAgICAgICAgZmlsdGVycy5hcHBlbmQoZiJbe2F1ZGlvfV1bYXtpfV1hY3Jvc3NmYWRlPWQ9e2Nyb3NzZmFkZX06YzE9e2N1cnZlfTpjMj17Y3VydmV9W3tuZXh0X2F1ZGlvfV0iKQogICAgICAgICAgICAgICAgZHVyYXRpb24gKz0gY2xpcHNbaV1bImR1cmF0aW9uIl0gLSBjcm9zc2ZhZGUKICAgICAgICAgICAgdmlkZW8sIGF1ZGlvID0gbmV4dF92aWRlbywgbmV4dF9hdWRpbwogICAgICAgIGlmIHNjYWxlOgogICAgICAgICAgICBmaWx0ZXJzLmFwcGVuZChmIlt7dmlkZW99XXNjYWxlPXtzY2FsZX06ZmxhZ3M9bGFuY3pvc1t2c2NhbGVkXSIpCiAgICAgICAgICAgIHZpZGVvID0gInZzY2FsZWQiCiAgICAgICAgY29tbWFuZCArPSBbIi1maWx0ZXJfY29tcGxleCIsICI7Ii5qb2luKGZpbHRlcnMpLCAiLW1hcCIsIGYiW3t2aWRlb31dIiwgIi1yIiwgc3RyKHJhdGUpXQogICAgICAgIGlmIGhhc19hdWRpbzoKICAgICAgICAgICAgY29tbWFuZCArPSBbIi1tYXAiLCBmIlt7YXVkaW99XSJdCiAgICBjb21tYW5kICs9IFsiLWM6diIsICJsaWJ4MjY0IiwgIi1wcmVzZXQiLCAiZmFzdCIsICItY3JmIiwgIjE4IiwgIi1jOmEiLCAiYWFjIiwKICAgICAgICAgICAgICAgICItYjphIiwgIjE5MmsiLCAiLW1vdmZsYWdzIiwgIitmYXN0c3RhcnQiLCAiLXBpeF9mbXQiLCAieXV2NDIwcCIsIHN0cihvdXRwdXQpXQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oY29tbWFuZCwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgaWYgcmVzdWx0LnJldHVybmNvZGU6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkZGbXBlZyBmYWlsZWQ6IHtyZXN1bHQuc3RkZXJyWy0xMDAwOl19IikKICAgIG1ldGFkYXRhID0gdmlkZW9faW5mbyhvdXRwdXQpCiAgICBleHBlY3RlZCA9IChzdW0oY1siZHVyYXRpb24iXSBmb3IgYyBpbiBjbGlwcykKICAgICAgICAgICAgICAgIC0gc3VtKGNyb3NzZmFkZSBmb3IgaSBpbiByYW5nZSgxLCBsZW4oY2xpcHMpKSBpZiBpIG5vdCBpbiBjbGVhbikpCiAgICBpZiBhYnMobWV0YWRhdGFbImR1cmF0aW9uIl0tZXhwZWN0ZWQpID4gZmxvYXQoMSAvIG1ldGFkYXRhWyJyYXRlIl0pICsgLjAxOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJFbmNvZGVkIHZpZGVvIGlzIHttZXRhZGF0YVsnZHVyYXRpb24nXTouM2Z9cywgZXhwZWN0ZWQge2V4cGVjdGVkOi4zZn1zIikKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IkJ1aWxkIGEgcmVlbCBmcm9tIG9yZGVyZWQgY2xpcHMiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgic291cmNlIiwgaGVscD0iQ2xpcHMgZGlyZWN0b3J5IG9yIG1hbmlmZXN0IEpTT04iKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgib3V0cHV0IiwgdHlwZT1QYXRoLCBoZWxwPSJPdXRwdXQgdmlkZW8gcGF0aCIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLWNyb3NzZmFkZSIsIHR5cGU9ZmxvYXQsIGRlZmF1bHQ9MC41KQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS10cmFuc2l0aW9uIiwgZGVmYXVsdD0iZmFkZSIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLWF1ZGlvLWN1cnZlIiwgZGVmYXVsdD0idHJpIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tc2NhbGUiLCBoZWxwPSJPdXRwdXQgZGltZW5zaW9ucywgZS5nLiAxOTIwOjEwODAiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1jbGVhbi1jdXRzIiwgaGVscD0iQ29tbWEtc2VwYXJhdGVkIDEtYmFzZWQgam9pbiBudW1iZXJzIikKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICB0cnk6CiAgICAgICAgY2xpcHMgPSBsb2FkX2NsaXBzKGFyZ3Muc291cmNlKQogICAgICAgIGNsZWFuID0ge2ludCh4KSBmb3IgeCBpbiBhcmdzLmNsZWFuX2N1dHMuc3BsaXQoIiwiKX0gaWYgYXJncy5jbGVhbl9jdXRzIGVsc2Ugc2V0KCkKICAgICAgICBpZiBhbnkoaSA8IDEgb3IgaSA+PSBsZW4oY2xpcHMpIGZvciBpIGluIGNsZWFuKToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkNsZWFuLWN1dCBudW1iZXJzIG11c3QgYmUgYmV0d2VlbiAxIGFuZCB7bGVuKGNsaXBzKS0xfSIpCiAgICAgICAgaWYgbm90IG1hdGguaXNmaW5pdGUoYXJncy5jcm9zc2ZhZGUpIG9yIGFyZ3MuY3Jvc3NmYWRlIDwgMDoKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiQ3Jvc3NmYWRlIGR1cmF0aW9uIG11c3QgYmUgZmluaXRlIGFuZCBub25uZWdhdGl2ZSIpCiAgICAgICAgb3V0cHV0ID0gYXJncy5vdXRwdXQucmVzb2x2ZSgpCiAgICAgICAgaWYgYW55KG91dHB1dCA9PSBjbGlwWyJwYXRoIl0ucmVzb2x2ZSgpIGZvciBjbGlwIGluIGNsaXBzKToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiVGhlIHJlZWwgb3V0cHV0IG11c3QgZGlmZmVyIGZyb20gZXZlcnkgc291cmNlIGNsaXAiKQogICAgICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0iLnNpemxlY3V0LWJ1aWxkLSIsIGRpcj1vdXRwdXQucGFyZW50KSBhcyB0bXA6CiAgICAgICAgICAgIHN0YWdlZCA9IFBhdGgodG1wKSAvICgicmVlbCIgKyAob3V0cHV0LnN1ZmZpeCBvciAiLm1wNCIpKQogICAgICAgICAgICBidWlsZChjbGlwcywgc3RhZ2VkLCBhcmdzLmNyb3NzZmFkZSwgYXJncy50cmFuc2l0aW9uLCBhcmdzLmF1ZGlvX2N1cnZlLCBhcmdzLnNjYWxlLCBjbGVhbikKICAgICAgICAgICAgaW1wb3J0IHByb2R1Y3Rpb24gYXMgcHJvZAogICAgICAgICAgICBwcm9qZWN0ID0gbmV4dCgoZCBmb3IgZCBpbiBvdXRwdXQucGFyZW50cyBpZiAoZC8icHJvamVjdF9zdGF0ZS5qc29uIikuZXhpc3RzKCkpLCBOb25lKQogICAgICAgICAgICBpZiBwcm9qZWN0IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgcHJvZC5wcml2YXRlKHByb2plY3Qsb3V0cHV0KQogICAgICAgICAgICAgICAgcHJvZC5wcm9qZWN0KHByb2plY3QpCiAgICAgICAgICAgICAgICBtYW5pZmVzdCA9IHByb2plY3QvImVkaXRfbWFuaWZlc3QuanNvbiIKICAgICAgICAgICAgICAgIHJvd3MgPSBwcm9kLnJlYWQobWFuaWZlc3QpWyJjbGlwcyJdCiAgICAgICAgICAgICAgICBwcm9kLnJlcXVpcmUobGVuKHJvd3MpID09IGxlbihjbGlwcyksICJhc3NlbWJseSBkaWZmZXJzIGZyb20gYXBwcm92ZWQgbW9tZW50cyIpCiAgICAgICAgICAgICAgICBwb3NpdGlvbiA9IDAKICAgICAgICAgICAgICAgIGZvciBpLChjbGlwLHJvdykgaW4gZW51bWVyYXRlKHppcChjbGlwcyxyb3dzKSk6CiAgICAgICAgICAgICAgICAgICAgc2lkZSA9IHByb2QucmVhZChzdHIoY2xpcFsicGF0aCJdKSsiLm1ldGEuanNvbiIpCiAgICAgICAgICAgICAgICAgICAgcHJvZC5yZXF1aXJlKHNpZGVbImNsaXBfc2hhMjU2Il0gPT0gcHJvZC5zaGEoY2xpcFsicGF0aCJdKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kIHNpZGVbInN0YXJ0Il0gPT0gcm93WyJzdGFydCJdIGFuZCBzaWRlWyJlbmQiXSA9PSByb3dbImVuZCJdCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmQgUGF0aChzaWRlWyJzb3VyY2UiXSkgPT0gKG1hbmlmZXN0LnBhcmVudC9yb3dbInNvdXJjZSJdKS5yZXNvbHZlKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZCBhYnMocG9zaXRpb24tcm93WyJ0aW1lbGluZV9zdGFydCJdKSA8PSAuMDUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiY2xpcCBzb3VyY2UsIHJhbmdlIG9yIG9yZGVyIGRpZmZlcnMgZnJvbSBlZGl0IG1hbmlmZXN0IikKICAgICAgICAgICAgICAgICAgICBwb3NpdGlvbiArPSBjbGlwWyJkdXJhdGlvbiJdIC0gKDAgaWYgaSsxIGluIGNsZWFuIGVsc2UgYXJncy5jcm9zc2ZhZGUpCiAgICAgICAgICAgICAgICBwcm9kLndyaXRlKHN0cihvdXRwdXQpKyIuYXNzZW1ibHkuanNvbiIsIHsibWFuaWZlc3QiOnByb2Quc2hhKG1hbmlmZXN0KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgImJvZHkiOnByb2Quc2hhKHN0YWdlZCl9KQogICAgICAgICAgICBvcy5yZXBsYWNlKHN0YWdlZCwgb3V0cHV0KQogICAgICAgIHByaW50KGYiW2RvbmVdIHtvdXRwdXR9ICh7bGVuKGNsaXBzKX0gY2xpcHMpIikKICAgIGV4Y2VwdCAoT1NFcnJvciwgVmFsdWVFcnJvciwgVHlwZUVycm9yLCBLZXlFcnJvciwgWmVyb0RpdmlzaW9uRXJyb3IpIGFzIGV4YzoKICAgICAgICBwYXJzZXIuZXhpdCgxLCBmIltFUlJPUl0ge2V4Y31cbiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Assemble an ordered clip manifest or directory with crossfades and clean cuts.
+
+Usage: build_reel.py <clips_dir_or_manifest> <output> [--crossfade 0.5]
+       [--transition fade] [--audio-curve tri] [--scale 1920:1080]
+       [--clean-cuts 2,4]
+Transition 1 is the join between clips 1 and 2. A directory containing
+clips_manifest.json uses that order; a directory without one uses filename order.
+"""
+
+import argparse
+from fractions import Fraction
+import json
+import math
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+
+def video_info(path):
+    cmd = ["ffprobe", "-v", "error", "-show_streams",
+           "-show_format", "-of", "json", str(path)]
+    result = subprocess.run(cmd, capture_output=True, text=True)
+    if result.returncode:
+        raise ValueError(f"Cannot probe {path}: {result.stderr.strip()}")
+    data = json.loads(result.stdout)
+    streams = data.get("streams", [])
+    video = next((s for s in streams if s["codec_type"] == "video"), None)
+    if video is None:
+        raise ValueError(f"No video in {path}")
+    duration = float(video.get("duration", data["format"].get("duration", 0)))
+    rate = Fraction(video.get("r_frame_rate", "0/1"))
+    if duration <= 0 or not math.isfinite(duration) or rate <= 0:
+        raise ValueError(f"No usable video duration or frame rate in {path}")
+    return {"path": path, "duration": duration, "rate": rate,
+            "has_audio": any(s["codec_type"] == "audio" for s in streams)}
+
+
+def resolve_clip(path, manifest):
+    target = Path(path)
+    if target.is_absolute():
+        return target
+    local = manifest.parent / target
+    if local.is_file():
+        return local
+    # Older extractors included the output directory in each path, relative to the
+    # invocation's working directory. Resolve that form when the directory moved.
+    if target.parent.name == manifest.parent.name:
+        legacy = manifest.parent / target.name
+        if legacy.is_file():
+            return legacy
+    return target if target.is_file() else local
+
+
+def load_clips(source):
+    source = Path(source).resolve()
+    if source.is_dir():
+        manifest = source / "clips_manifest.json"
+        if manifest.is_file():
+            source = manifest
+        else:
+            paths = sorted(source.glob("clip_*.mp4"))
+            if not paths:
+                raise ValueError(f"No clips in {source}")
+            return [video_info(path) for path in paths]
+    if not source.is_file() or source.suffix.lower() != ".json":
+        raise ValueError(f"Expected an ordered manifest or clips directory: {source}")
+    entries = json.loads(source.read_text(encoding="utf-8-sig"))
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("The clips manifest must be a nonempty list")
+    return [video_info(resolve_clip(entry["path"], source)) for entry in entries]
+
+
+def build(clips, output, crossfade, transition, curve, scale, clean):
+    inputs = []
+    for clip in clips:
+        inputs.extend(["-threads","2","-i", str(clip["path"])])
+    command = ["ffmpeg", "-v", "error", "-xerror", "-y", "-filter_complex_threads","3", *inputs]
+    if len(clips) == 1:
+        command += ["-map", "0:v:0", "-map", "0:a:0?"]
+        if scale:
+            command += ["-vf", f"scale={scale}:flags=lanczos"]
+    else:
+        has_audio = clips[0]["has_audio"]
+        if any(clip["has_audio"] != has_audio for clip in clips):
+            raise ValueError("Normalize audio tracks before assembling clips with and without audio")
+        # Set each decoder's local clock to zero. Trim/pad audio to the video
+        # boundary so AAC priming and packet rounding do not shift later joins.
+        filters = []
+        for i, clip in enumerate(clips):
+            d = clip["duration"]
+            filters.append(f"[{i}:v:0]setpts=PTS-STARTPTS,fps={clip['rate']},settb=AVTB[v{i}]")
+            if has_audio:
+                filters.append(f"[{i}:a:0]aresample=48000,apad,atrim=duration={d:.9f},asetpts=PTS-STARTPTS[a{i}]")
+        video, audio = "v0", "a0"
+        duration = clips[0]["duration"]
+        rate = clips[0]["rate"]
+        for i in range(1, len(clips)):
+            next_video, next_audio = f"vj{i}", f"aj{i}"
+            if i in clean or crossfade == 0:
+                inputs = f"[{video}][{audio}][v{i}][a{i}]" if has_audio else f"[{video}][v{i}]"
+                outputs = f"[cut{i}][{next_audio}]" if has_audio else f"[cut{i}]"
+                filters.append(f"{inputs}concat=n=2:v=1:a={int(has_audio)}{outputs}")
+                filters.append(f"[cut{i}]fps={rate},settb=AVTB[{next_video}]")
+                duration += clips[i]["duration"]
+            else:
+                if crossfade >= min(clips[i-1]["duration"], clips[i]["duration"]):
+                    raise ValueError(f"Crossfade at join {i} must be shorter than both adjacent clips")
+                offset = duration - crossfade
+                filters.append(f"[{video}][v{i}]xfade=transition={transition}:duration={crossfade}:offset={offset:.9f}[{next_video}]")
+                if has_audio:
+                    filters.append(f"[{audio}][a{i}]acrossfade=d={crossfade}:c1={curve}:c2={curve}[{next_audio}]")
+                duration += clips[i]["duration"] - crossfade
+            video, audio = next_video, next_audio
+        if scale:
+            filters.append(f"[{video}]scale={scale}:flags=lanczos[vscaled]")
+            video = "vscaled"
+        command += ["-filter_complex", ";".join(filters), "-map", f"[{video}]", "-r", str(rate)]
+        if has_audio:
+            command += ["-map", f"[{audio}]"]
+    command += ["-c:v", "libx264", "-preset", "fast", "-crf", "18", "-c:a", "aac",
+                "-b:a", "192k", "-movflags", "+faststart", "-pix_fmt", "yuv420p", str(output)]
+    result = subprocess.run(command, capture_output=True, text=True)
+    if result.returncode:
+        raise ValueError(f"FFmpeg failed: {result.stderr[-1000:]}")
+    metadata = video_info(output)
+    expected = (sum(c["duration"] for c in clips)
+                - sum(crossfade for i in range(1, len(clips)) if i not in clean))
+    if abs(metadata["duration"]-expected) > float(1 / metadata["rate"]) + .01:
+        raise ValueError(f"Encoded video is {metadata['duration']:.3f}s, expected {expected:.3f}s")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Build a reel from ordered clips")
+    parser.add_argument("source", help="Clips directory or manifest JSON")
+    parser.add_argument("output", type=Path, help="Output video path")
+    parser.add_argument("--crossfade", type=float, default=0.5)
+    parser.add_argument("--transition", default="fade")
+    parser.add_argument("--audio-curve", default="tri")
+    parser.add_argument("--scale", help="Output dimensions, e.g. 1920:1080")
+    parser.add_argument("--clean-cuts", help="Comma-separated 1-based join numbers")
+    args = parser.parse_args()
+    try:
+        clips = load_clips(args.source)
+        clean = {int(x) for x in args.clean_cuts.split(",")} if args.clean_cuts else set()
+        if any(i < 1 or i >= len(clips) for i in clean):
+            raise ValueError(f"Clean-cut numbers must be between 1 and {len(clips)-1}")
+        if not math.isfinite(args.crossfade) or args.crossfade < 0:
+            raise ValueError("Crossfade duration must be finite and nonnegative")
+        output = args.output.resolve()
+        if any(output == clip["path"].resolve() for clip in clips):
+            raise ValueError("The reel output must differ from every source clip")
+        with tempfile.TemporaryDirectory(prefix=".sizlecut-build-", dir=output.parent) as tmp:
+            staged = Path(tmp) / ("reel" + (output.suffix or ".mp4"))
+            build(clips, staged, args.crossfade, args.transition, args.audio_curve, args.scale, clean)
+            import production as prod
+            project = next((d for d in output.parents if (d/"project_state.json").exists()), None)
+            if project is not None:
+                prod.private(project,output)
+                prod.project(project)
+                manifest = project/"edit_manifest.json"
+                rows = prod.read(manifest)["clips"]
+                prod.require(len(rows) == len(clips), "assembly differs from approved moments")
+                position = 0
+                for i,(clip,row) in enumerate(zip(clips,rows)):
+                    side = prod.read(str(clip["path"])+".meta.json")
+                    prod.require(side["clip_sha256"] == prod.sha(clip["path"])
+                            and side["start"] == row["start"] and side["end"] == row["end"]
+                            and Path(side["source"]) == (manifest.parent/row["source"]).resolve()
+                            and abs(position-row["timeline_start"]) <= .05,
+                            "clip source, range or order differs from edit manifest")
+                    position += clip["duration"] - (0 if i+1 in clean else args.crossfade)
+                prod.write(str(output)+".assembly.json", {"manifest":prod.sha(manifest),
+                                                         "body":prod.sha(staged)})
+            os.replace(staged, output)
+        print(f"[done] {output} ({len(clips)} clips)")
+    except (OSError, ValueError, TypeError, KeyError, ZeroDivisionError) as exc:
+        parser.exit(1, f"[ERROR] {exc}\n")
+
+
+if __name__ == "__main__":
+    main()

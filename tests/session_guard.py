@@ -1,1 +1,55 @@
-IiIiTmV0d29yay1mcmVlIGJyb3dzZXIgdGVzdHMuIEZha2UgdHJhY2sgcGFnZXMgYXJlIHNlcnZlZCBvbmx5IGJ5IGludGVyY2VwdGlvbi4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzeXMsYXN5bmNpbyx0ZW1wZmlsZSxzdWJwcm9jZXNzCnN5cy5wYXRoLmluc2VydCgwLHN0cihQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXS8nc2NyaXB0cycpKQpmcm9tIHNlc3Npb24gaW1wb3J0IFZpc2l0LFNraXAsbGF1bmNoLGFzeW5jX3BsYXl3cmlnaHQscGVybWl0dGVkCmltcG9ydCBjYXRhbG9nCkRPTUFJTj0nbXVzaWMtc2Vzc2lvbi5pbnZhbGlkJwpQQUdFPSdodHRwczovLycrRE9NQUlOKycvdHJhY2snCmFzeW5jIGRlZiBtYWluKCk6CiAgICBhc3NlcnQgbm90IGFueShwZXJtaXR0ZWQocywnbWl4a2l0LmNvJykgZm9yIHMgaW4gKCdodHRwczovL2FsaWNlQG1peGtpdC5jby90ZXN0JywKICAgICAgICdodHRwOi8vbWl4a2l0LmNvLycsICdodHRwczovL21peGtpdC5jby5ldmlsLmludmFsaWQnLCdodHRwczovL21peGtpdC5jby8lNmNvZ2luJywKICAgICAgICdodHRwczovL21peGtpdC5jby9maWxlP2VtYWlsPWZvbycsJ2h0dHBzOi8vbWl4a2l0LmNvOjQ0MzAvJykpCiAgICBwcmludCgnUEFTUyBvcmlnaW4sIGNyZWRlbnRpYWxzLCBIVFRQUywgbG9naW4sIGVtYWlsIGFuZCBwb3J0JykKICAgIGFzc2VydCAnTkNTJyBub3QgaW4gY2F0YWxvZy5TVEFSVAogICAgYXNzZXJ0IG5vdCBwZXJtaXR0ZWQoJ2h0dHBzOi8vbmNzLmlvLycsJ25jcy5pbycpCiAgICBhc3NlcnQgbm90IHBlcm1pdHRlZCgnaHR0cHM6Ly93d3cubmNzLmlvLycsJ25jcy5pbycpCiAgICB0cnk6YXdhaXQgY2F0YWxvZy5mZXRjaChOb25lLCdOQ1MnLE5vbmUpCiAgICBleGNlcHQgU2tpcCBhcyBlOmFzc2VydCBzdHIoZSk9PWNhdGFsb2cuTkNTX0hPTEQKICAgIGVsc2U6cmFpc2UgQXNzZXJ0aW9uRXJyb3IoJ2xpdmUgTkNTIHJlcXVlc3QgcG9zc2libGUnKQogICAgcHJpbnQoJ1BBU1MgTkNTIGJsb2NrZWQgYmVmb3JlIG5ldHdvcmsgb3IgYnJvd3NlciBjb250ZXh0JykKICAgIGRhdGE9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydmZm1wZWcnLCctdicsJ2Vycm9yJywnLWYnLCdsYXZmaScsJy1pJywnc2luZT1mcmVxdWVuY3k9MjgzOmR1cmF0aW9uPTMnLAogICAgICAgICctYzphJywnbGlibXAzbGFtZScsJy1iOmEnLCcxNjBrJywnLWYnLCdtcDMnLCctJ10pCiAgICBhc3luYyB3aXRoIGFzeW5jX3BsYXl3cmlnaHQoKSBhcyBwdzoKICAgICAgICBicm93c2VyPWF3YWl0IGxhdW5jaChwdykKICAgICAgICBhc3luYyBkZWYgc2NlbmFyaW8obGFiZWwsaHRtbCxhZnRlcj0nJyxyZXNwb25zZT1kYXRhKToKICAgICAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0ZDoKICAgICAgICAgICAgICAgIHBhdGg9UGF0aCh0ZCkvJ3RyYWNrLmF1ZGlvJwogICAgICAgICAgICAgICAgYXN5bmMgZGVmIGZha2Uocik6CiAgICAgICAgICAgICAgICAgICAgaWYgci5yZXF1ZXN0LnVybD09UEFHRToKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGF3YWl0IHIuZnVsZmlsbChjb250ZW50X3R5cGU9J3RleHQvaHRtbCcsYm9keT1odG1sK2YnPGEgaWQ9ImRvd25sb2FkIiBocmVmPSIvZml4dHVyZS5tcDMiIG9uY2xpY2s9InthZnRlcn0iPkZyZWUgRG93bmxvYWQ8L2E+JykKICAgICAgICAgICAgICAgICAgICBpZiByLnJlcXVlc3QudXJsPT0naHR0cHM6Ly8nK0RPTUFJTisnL2ZpeHR1cmUubXAzJzoKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGF3YWl0IHIuZnVsZmlsbChoZWFkZXJzPXsnQ29udGVudC1EaXNwb3NpdGlvbic6J2F0dGFjaG1lbnQ7IGZpbGVuYW1lPSJmaXh0dXJlLm1wMyInfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRfdHlwZT0nYXVkaW8vbXBlZycsYm9keT1yZXNwb25zZSkKICAgICAgICAgICAgICAgICAgICBhd2FpdCByLmFib3J0KCkKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBhc3luYyB3aXRoIFZpc2l0KGJyb3dzZXIsRE9NQUlOKSBhcyB2OgogICAgICAgICAgICAgICAgICAgICAgICBhd2FpdCB2LmNvbnRleHQucm91dGUoJyoqLyonLGZha2UpCiAgICAgICAgICAgICAgICAgICAgICAgIGF3YWl0IHYub3BlbihQQUdFKQogICAgICAgICAgICAgICAgICAgICAgICBhd2FpdCB2LmNsaWNrKHYucGFnZS5sb2NhdG9yKCcjZG93bmxvYWQnKSxwYXRoKQogICAgICAgICAgICAgICAgICAgIHJhaXNlIEFzc2VydGlvbkVycm9yKCd1bmV4cGVjdGVkIHN1Y2Nlc3MgJytsYWJlbCkKICAgICAgICAgICAgICAgIGV4Y2VwdCBTa2lwIGFzIGU6CiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0IG5vdCBwYXRoLmV4aXN0cygpLChsYWJlbCxlKQogICAgICAgICAgICAgICAgICAgIHByaW50KCdQQVNTJyxsYWJlbCwnYWJhbmRvbmVkJyxzdHIoZSlbOjU1XSkKICAgICAgICB0cnk6CiAgICAgICAgICAgIGF3YWl0IHNjZW5hcmlvKCdlbWFpbCBmb3JtJywnPGZvcm0+PGlucHV0IHR5cGU9ZW1haWw+PC9mb3JtPicpCiAgICAgICAgICAgIGF3YWl0IHNjZW5hcmlvKCdzaWduLWluIHdhbGwnLCdMb2cgaW4gdG8gZG93bmxvYWQnKQogICAgICAgICAgICBhd2FpdCBzY2VuYXJpbygnY29va2llIHF1ZXN0aW9uJywnPGJ1dHRvbj5BY2NlcHQgYWxsIGNvb2tpZXM8L2J1dHRvbj4nKQogICAgICAgICAgICBhd2FpdCBzY2VuYXJpbygnSlMgcHJvbXB0JywnJywicHJvbXB0KCdDb250aW51ZT8nKTtyZXR1cm4gZmFsc2UiKQogICAgICAgICAgICBhd2FpdCBzY2VuYXJpbygncGVybWlzc2lvbicsJycsIk5vdGlmaWNhdGlvbi5yZXF1ZXN0UGVybWlzc2lvbigpO3JldHVybiBmYWxzZSIpCiAgICAgICAgICAgIGF3YWl0IHNjZW5hcmlvKCdsYXRlIG1vZGFsJywnJywic2V0VGltZW91dCgoKT0+ZG9jdW1lbnQuYm9keS5pbm5lckhUTUw9XCc8ZGlhbG9nIG9wZW4+Q2hvaWNlPC9kaWFsb2c+XCcsNTApIikKICAgICAgICAgICAgYXdhaXQgc2NlbmFyaW8oJ2Zvcm0gc3VibWl0JywnPGZvcm0gaWQ9ImdhdGUiPjxidXR0b24+Q29udGludWU8L2J1dHRvbj48L2Zvcm0+JywiZG9jdW1lbnQuZm9ybXNbMF0ucmVxdWVzdFN1Ym1pdCgpO3JldHVybiBmYWxzZSIpCiAgICAgICAgICAgIGF3YWl0IHNjZW5hcmlvKCdIVE1MIGRpc2d1aXNlZCBhcyBhdWRpbycsJycscmVzcG9uc2U9Yic8aHRtbD53cm9uZzwvaHRtbD4nK2RhdGEpCiAgICAgICAgICAgIGF3YWl0IHNjZW5hcmlvKCdzaG9ydCByZXNwb25zZScsJycscmVzcG9uc2U9ZGF0YVs6MTIwXSkKICAgICAgICBmaW5hbGx5OmF3YWl0IGJyb3dzZXIuY2xvc2UoKQppZiBfX25hbWVfXz09J19fbWFpbl9fJzphc3luY2lvLnJ1bihtYWluKCkpCg==
+"""Network-free browser tests. Fake track pages are served only by interception."""
+from pathlib import Path
+import sys,asyncio,tempfile,subprocess
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+from session import Visit,Skip,launch,async_playwright,permitted
+import catalog
+DOMAIN='music-session.invalid'
+PAGE='https://'+DOMAIN+'/track'
+async def main():
+    assert not any(permitted(s,'mixkit.co') for s in ('https://alice@mixkit.co/test',
+       'http://mixkit.co/', 'https://mixkit.co.evil.invalid','https://mixkit.co/%6cogin',
+       'https://mixkit.co/file?email=foo','https://mixkit.co:4430/'))
+    print('PASS origin, credentials, HTTPS, login, email and port')
+    assert 'NCS' not in catalog.START
+    assert not permitted('https://ncs.io/','ncs.io')
+    assert not permitted('https://www.ncs.io/','ncs.io')
+    try:await catalog.fetch(None,'NCS',None)
+    except Skip as e:assert str(e)==catalog.NCS_HOLD
+    else:raise AssertionError('live NCS request possible')
+    print('PASS NCS blocked before network or browser context')
+    data=subprocess.check_output(['ffmpeg','-v','error','-f','lavfi','-i','sine=frequency=283:duration=3',
+        '-c:a','libmp3lame','-b:a','160k','-f','mp3','-'])
+    async with async_playwright() as pw:
+        browser=await launch(pw)
+        async def scenario(label,html,after='',response=data):
+            with tempfile.TemporaryDirectory() as td:
+                path=Path(td)/'track.audio'
+                async def fake(r):
+                    if r.request.url==PAGE:
+                        return await r.fulfill(content_type='text/html',body=html+f'<a id="download" href="/fixture.mp3" onclick="{after}">Free Download</a>')
+                    if r.request.url=='https://'+DOMAIN+'/fixture.mp3':
+                        return await r.fulfill(headers={'Content-Disposition':'attachment; filename="fixture.mp3"'},
+                            content_type='audio/mpeg',body=response)
+                    await r.abort()
+                try:
+                    async with Visit(browser,DOMAIN) as v:
+                        await v.context.route('**/*',fake)
+                        await v.open(PAGE)
+                        await v.click(v.page.locator('#download'),path)
+                    raise AssertionError('unexpected success '+label)
+                except Skip as e:
+                    assert not path.exists(),(label,e)
+                    print('PASS',label,'abandoned',str(e)[:55])
+        try:
+            await scenario('email form','<form><input type=email></form>')
+            await scenario('sign-in wall','Log in to download')
+            await scenario('cookie question','<button>Accept all cookies</button>')
+            await scenario('JS prompt','',"prompt('Continue?');return false")
+            await scenario('permission','',"Notification.requestPermission();return false")
+            await scenario('late modal','',"setTimeout(()=>document.body.innerHTML=\'<dialog open>Choice</dialog>\',50)")
+            await scenario('form submit','<form id="gate"><button>Continue</button></form>',"document.forms[0].requestSubmit();return false")
+            await scenario('HTML disguised as audio','',response=b'<html>wrong</html>'+data)
+            await scenario('short response','',response=data[:120])
+        finally:await browser.close()
+if __name__=='__main__':asyncio.run(main())

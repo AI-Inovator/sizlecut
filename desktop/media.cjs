@@ -1,1 +1,50 @@
-J3VzZSBzdHJpY3QnOwpjb25zdCBmcz1yZXF1aXJlKCdub2RlOmZzJykscGF0aD1yZXF1aXJlKCdub2RlOnBhdGgnKSxjcnlwdG89cmVxdWlyZSgnbm9kZTpjcnlwdG8nKTsKY29uc3Qge1JlYWRhYmxlfT1yZXF1aXJlKCdub2RlOnN0cmVhbScpOwpjb25zdCB7ZGlnZXN0fT1yZXF1aXJlKCcuL2NoZWNrLmNqcycpOwpjb25zdCBpZHM9bmV3IE1hcCgpOwpmdW5jdGlvbiBncmFudChmaWxlLGtpbmQ9J3ZpZGVvL21wNCcpewogY29uc3QgaWQ9Y3J5cHRvLnJhbmRvbVVVSUQoKTtpZHMuc2V0KGlkLHtmaWxlLGtpbmQsaW5mbzpmcy5zdGF0U3luYyhmaWxlKX0pO3JldHVybiAnc2l6bGU6Ly9sb2NhbC8nK2lkOwp9CmZ1bmN0aW9uIHJldm9rZSgpe2lkcy5jbGVhcigpO30KZnVuY3Rpb24gc3RyZWFtKHJlcSl7CiBjb25zdCByZWM9aWRzLmdldChyZXEudXJsLnJlcGxhY2UoL15zaXpsZTpcL1wvbG9jYWxcLy8sJycpKTsKIGlmKCFyZWMpcmV0dXJuIG5ldyBSZXNwb25zZShudWxsLHtzdGF0dXM6NDA0fSk7CiBjb25zdCB7ZmlsZSxpbmZvLGtpbmR9PXJlYzsKIGxldCBzdGF0OwogdHJ5e3N0YXQ9ZnMubHN0YXRTeW5jKGZpbGUpO31jYXRjaHtyZXR1cm4gbmV3IFJlc3BvbnNlKG51bGwse3N0YXR1czo0MTB9KTt9CiBpZighc3RhdC5pc0ZpbGUoKXx8c3RhdC5pbm8hPT1pbmZvLmlub3x8c3RhdC5tdGltZU1zIT09aW5mby5tdGltZU1zfHxzdGF0LmN0aW1lTXMhPT1pbmZvLmN0aW1lTXN8fHN0YXQuc2l6ZSE9PWluZm8uc2l6ZSlyZXR1cm4gbmV3IFJlc3BvbnNlKG51bGwse3N0YXR1czo0MTB9KTsKIGNvbnN0IHJhbmdlPXJlcS5oZWFkZXJzLmdldCgncmFuZ2UnKSxzaXplPWluZm8uc2l6ZSxtPXJhbmdlPy5tYXRjaCgvXmJ5dGVzPShcZCopLShcZCopJC8pOwogY29uc3Qgc3RhcnQ9bT8obVsxXT9OdW1iZXIobVsxXSk6TWF0aC5tYXgoMCxzaXplLU51bWJlcihtWzJdKSkpOjA7CiBjb25zdCBlbmQ9bSYmbVsxXSYmbVsyXT9NYXRoLm1pbihzaXplLTEsTnVtYmVyKG1bMl0pKTpzaXplLTE7CiBpZihzdGFydD5lbmR8fChyYW5nZSYmIW0pKXJldHVybiBuZXcgUmVzcG9uc2UobnVsbCx7c3RhdHVzOjQxNn0pOwogY29uc3QgaGVhZGVycz17J0NvbnRlbnQtVHlwZSc6a2luZCwnQWNjZXB0LVJhbmdlcyc6J2J5dGVzJywnQ2FjaGUtQ29udHJvbCc6J25vLXN0b3JlJywnQ29udGVudC1MZW5ndGgnOlN0cmluZyhlbmQtc3RhcnQrMSl9OwogaWYobSloZWFkZXJzWydDb250ZW50LVJhbmdlJ109J2J5dGVzICcrc3RhcnQrJy0nK2VuZCsnLycrc2l6ZTsKIHJldHVybiBuZXcgUmVzcG9uc2UocmVxLm1ldGhvZD09PSdIRUFEJz9udWxsOlJlYWRhYmxlLnRvV2ViKGZzLmNyZWF0ZVJlYWRTdHJlYW0oZmlsZSx7c3RhcnQsZW5kfSkpLHtzdGF0dXM6bT8yMDY6MjAwLGhlYWRlcnN9KTsKfQpmdW5jdGlvbiByZWFkKGYpe3JldHVybiBKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhmLCd1dGY4JykpO30KZnVuY3Rpb24gc291cmNlcyhtZWRpYSxwYXRocyl7CiByZXR1cm4gbWVkaWEubWFwKChyb3csaSk9Pih7Li4ucm93LHVybDpncmFudChwYXRoc1tpXSwoeycubW92JzondmlkZW8vcXVpY2t0aW1lJywnLndlYm0nOid2aWRlby93ZWJtJywnLm1rdic6J3ZpZGVvL3gtbWF0cm9za2EnfSlbcGF0aC5leHRuYW1lKHBhdGhzW2ldKS50b0xvd2VyQ2FzZSgpXSl9KSk7Cn0KYXN5bmMgZnVuY3Rpb24gZGVjb3JhdGUocm9vdCxldmVudCxkZWxpdmVyZWQsbGF1bmNoKXsKIGNvbnN0IHJ1bj1yZWFkKHBhdGguam9pbihyb290LCdhY3RpdmUuanNvbicpKS5wYXRoOwogY29uc3Qgc3RhdGU9cmVhZChwYXRoLmpvaW4ocnVuLCdwcm9qZWN0X3N0YXRlLmpzb24nKSk7CiBjb25zdCByb3dzPXN0YXRlLmVwaXNvZGVzLHBhdGhzPXJvd3MubWFwKHg9PngucGF0aCk7CiBjb25zdCBkYXRhPXtyb3dzLGtleTpldmVudC5rZXksY2xpcHM6ZXZlbnQuY2xpcHN9OwogaWYoZGVsaXZlcmVkKXsKICBjb25zdCBzdGF0dXM9cmVhZChwYXRoLmpvaW4ocnVuLCdNVVNJQ19TVEFUVVMuanNvbicpKSxyZWNlaXB0PXJlYWQocGF0aC5qb2luKGRlbGl2ZXJlZC5kaXIsJ0RFTElWRVJZLmpzb24nKSk7CiAgY29uc3QgdHJhY2s9cGF0aC5yZXNvbHZlKHJ1bixzdGF0dXMudHJhY2suZmlsZSk7CiAgaWYoIXRyYWNrLnN0YXJ0c1dpdGgocnVuK3BhdGguc2VwKXx8ZnMucmVhbHBhdGhTeW5jKHRyYWNrKSE9PXRyYWNrfHxhd2FpdCBkaWdlc3QodHJhY2spIT09cmVjZWlwdC50cmFja19zaGEyNTYpdGhyb3cgRXJyb3IoJ1RyYWNrIGNoYW5nZWQnKTsKICBPYmplY3QuYXNzaWduKGRhdGEse3Nvbmc6dHJhY2ssb2Zmc2V0OmV2ZW50Lm11c2ljU3RhcnQsZHVyYXRpb246ZXZlbnQuZHVyYXRpb24sb3V0cHV0OmRlbGl2ZXJlZC5maWxlc1sneW91dHViZS0xMDgwJ119KTsKICBldmVudC52aWRlb3M9e307CiAgZm9yKGNvbnN0IFtrZXksZl0gb2YgT2JqZWN0LmVudHJpZXMoZGVsaXZlcmVkLmZpbGVzKSlldmVudC52aWRlb3Nba2V5XT17dXJsOmdyYW50KGYpLGJ5dGVzOmZzLnN0YXRTeW5jKGYpLnNpemV9OwogIGNvbnN0IGZkPWZzLm9wZW5TeW5jKHRyYWNrLCdyJyksYj1CdWZmZXIuYWxsb2MoMTIpOwogIHRyeXtmcy5yZWFkU3luYyhmZCxiKTt9ZmluYWxseXtmcy5jbG9zZVN5bmMoZmQpO30KICBldmVudC5zb25nPWdyYW50KHRyYWNrLGIudG9TdHJpbmcoJ2FzY2lpJywwLDQpPT09J1JJRkYnPydhdWRpby93YXYnOmIudG9TdHJpbmcoJ2FzY2lpJyw0LDgpPT09J2Z0eXAnPydhdWRpby9tcDQnOmIudG9TdHJpbmcoJ2FzY2lpJywwLDQpPT09J09nZ1MnPydhdWRpby9vZ2cnOmIudG9TdHJpbmcoJ2FzY2lpJywwLDQpPT09J2ZMYUMnPydhdWRpby9mbGFjJzonYXVkaW8vbXBlZycpOwogfQogY29uc3QgYT1hd2FpdCBsYXVuY2goJ21vbml0b3InLGRhdGEsZmFsc2UpOwogZm9yKGNvbnN0IHIgb2YgZXZlbnQubGlicmFyeXx8W10paWYoci5pZD09PWV2ZW50LmtleSlyLnRodW1iPWEudGh1bWI7CiBPYmplY3QuYXNzaWduKGV2ZW50LHttZWRpYTpzb3VyY2VzKGEubWVkaWEscGF0aHMpLHN0cmlwczphLnN0cmlwcyx3YXZlOmEud2F2ZSxmb2xkZXI6cmVhZChwYXRoLmpvaW4ocnVuLCdyZXF1ZXN0Lmpzb24nKSkuZm9sZGVyfHxwYXRoLmJhc2VuYW1lKHBhdGguZGlybmFtZShwYXRoc1swXSkpfSk7CiByZXR1cm4gcGF0aHM7Cn0KbW9kdWxlLmV4cG9ydHM9e2RlY29yYXRlLHN0cmVhbSxzb3VyY2VzLHJldm9rZX07Cg==
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const {Readable}=require('node:stream');
+const {digest}=require('./check.cjs');
+const ids=new Map();
+function grant(file,kind='video/mp4'){
+ const id=crypto.randomUUID();ids.set(id,{file,kind,info:fs.statSync(file)});return 'sizle://local/'+id;
+}
+function revoke(){ids.clear();}
+function stream(req){
+ const rec=ids.get(req.url.replace(/^sizle:\/\/local\//,''));
+ if(!rec)return new Response(null,{status:404});
+ const {file,info,kind}=rec;
+ let stat;
+ try{stat=fs.lstatSync(file);}catch{return new Response(null,{status:410});}
+ if(!stat.isFile()||stat.ino!==info.ino||stat.mtimeMs!==info.mtimeMs||stat.ctimeMs!==info.ctimeMs||stat.size!==info.size)return new Response(null,{status:410});
+ const range=req.headers.get('range'),size=info.size,m=range?.match(/^bytes=(\d*)-(\d*)$/);
+ const start=m?(m[1]?Number(m[1]):Math.max(0,size-Number(m[2]))):0;
+ const end=m&&m[1]&&m[2]?Math.min(size-1,Number(m[2])):size-1;
+ if(start>end||(range&&!m))return new Response(null,{status:416});
+ const headers={'Content-Type':kind,'Accept-Ranges':'bytes','Cache-Control':'no-store','Content-Length':String(end-start+1)};
+ if(m)headers['Content-Range']='bytes '+start+'-'+end+'/'+size;
+ return new Response(req.method==='HEAD'?null:Readable.toWeb(fs.createReadStream(file,{start,end})),{status:m?206:200,headers});
+}
+function read(f){return JSON.parse(fs.readFileSync(f,'utf8'));}
+function sources(media,paths){
+ return media.map((row,i)=>({...row,url:grant(paths[i],({'.mov':'video/quicktime','.webm':'video/webm','.mkv':'video/x-matroska'})[path.extname(paths[i]).toLowerCase()])}));
+}
+async function decorate(root,event,delivered,launch){
+ const run=read(path.join(root,'active.json')).path;
+ const state=read(path.join(run,'project_state.json'));
+ const rows=state.episodes,paths=rows.map(x=>x.path);
+ const data={rows,key:event.key,clips:event.clips};
+ if(delivered){
+  const status=read(path.join(run,'MUSIC_STATUS.json')),receipt=read(path.join(delivered.dir,'DELIVERY.json'));
+  const track=path.resolve(run,status.track.file);
+  if(!track.startsWith(run+path.sep)||fs.realpathSync(track)!==track||await digest(track)!==receipt.track_sha256)throw Error('Track changed');
+  Object.assign(data,{song:track,offset:event.musicStart,duration:event.duration,output:delivered.files['youtube-1080']});
+  event.videos={};
+  for(const [key,f] of Object.entries(delivered.files))event.videos[key]={url:grant(f),bytes:fs.statSync(f).size};
+  const fd=fs.openSync(track,'r'),b=Buffer.alloc(12);
+  try{fs.readSync(fd,b);}finally{fs.closeSync(fd);}
+  event.song=grant(track,b.toString('ascii',0,4)==='RIFF'?'audio/wav':b.toString('ascii',4,8)==='ftyp'?'audio/mp4':b.toString('ascii',0,4)==='OggS'?'audio/ogg':b.toString('ascii',0,4)==='fLaC'?'audio/flac':'audio/mpeg');
+ }
+ const a=await launch('monitor',data,false);
+ for(const r of event.library||[])if(r.id===event.key)r.thumb=a.thumb;
+ Object.assign(event,{media:sources(a.media,paths),strips:a.strips,wave:a.wave,folder:read(path.join(run,'request.json')).folder||path.basename(path.dirname(paths[0]))});
+ return paths;
+}
+module.exports={decorate,stream,sources,revoke};

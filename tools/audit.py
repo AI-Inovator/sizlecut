@@ -1,1 +1,54 @@
-IiIiQ2hlY2sgYXJtNjQgc2xpY2VzLCBleGVjdXRhYmxlcywgcGFja2FnZSBjb250YWlubWVudCBhbmQgZXZlcnkgcnVudGltZSBhc3NldCBkaWdlc3QuIiIiCmltcG9ydCBoYXNobGliLGpzb24sb3MscGxpc3RsaWIsc3RydWN0LHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmRlZiBjaGVjayhvayx3aGF0KToKICAgIGlmIG5vdCBvazpyYWlzZSBWYWx1ZUVycm9yKHN0cih3aGF0KSkKCmRlZiBjcHUoZik6CiAgICB3aXRoIGYub3BlbigncmInKSBhcyBzdHJlYW06Yj1zdHJlYW0ucmVhZCgxMDI0KQogICAgaWYgYls6NF09PWInXHhjZlx4ZmFceGVkXHhmZSc6cmV0dXJuIFtzdHJ1Y3QudW5wYWNrX2Zyb20oJzxJJyxiLDQpWzBdXQogICAgaWYgYls6NF0gaW4gKGInXHhjYVx4ZmVceGJhXHhiZScsYidceGNhXHhmZVx4YmFceGJmJyk6CiAgICAgICAgc3RyaWRlPTIwIGlmIGJbM109PTE5MCBlbHNlIDMyCiAgICAgICAgcmV0dXJuIFtzdHJ1Y3QudW5wYWNrX2Zyb20oJz5JJyxiLDgraSpzdHJpZGUpWzBdIGZvciBpIGluIHJhbmdlKHN0cnVjdC51bnBhY2tfZnJvbSgnPkknLGIsNClbMF0pXQogICAgcmV0dXJuIFtdCmRlZiBhdWRpdChhcHApOgogICAgYXBwPWFwcC5yZXNvbHZlKHN0cmljdD1UcnVlKQogICAgY29udGVudHM9YXBwLydDb250ZW50cycKICAgIHI9Y29udGVudHMvJ1Jlc291cmNlcycKICAgIHNwPXIvJ3B5dGhvbi9saWIvcHl0aG9uMy4xMi9zaXRlLXBhY2thZ2VzJwogICAgaW5mbz1wbGlzdGxpYi5sb2FkcygoY29udGVudHMvJ0luZm8ucGxpc3QnKS5yZWFkX2J5dGVzKCkpCiAgICBjaGVjayhpbmZvWydDRkJ1bmRsZUlkZW50aWZpZXInXT09J2NvbS5hZ3kuc2l6bGVjdXQnIGFuZCBpbmZvWydDRkJ1bmRsZUV4ZWN1dGFibGUnXT09J1NpemxlY3V0JyxpbmZvKQogICAgaGVscGVycz1zb3J0ZWQoKGNvbnRlbnRzLydGcmFtZXdvcmtzJykuZ2xvYignKi5hcHAnKSkKICAgIGV4cGVjdGVkPXsnU2l6bGVjdXQgSGVscGVyJytzdWZmaXggZm9yIHN1ZmZpeCBpbiAoJycsJyAoR1BVKScsJyAoUGx1Z2luKScsJyAoUmVuZGVyZXIpJyl9CiAgICBjaGVjayh7Zi5zdGVtIGZvciBmIGluIGhlbHBlcnN9PT1leHBlY3RlZCwndW5leHBlY3RlZCBoZWxwZXIgYnVuZGxlcycpCiAgICBpZHM9c2V0KCkKICAgIGZvciBoZWxwZXIgaW4gaGVscGVyczoKICAgICAgICBkYXRhPXBsaXN0bGliLmxvYWRzKChoZWxwZXIvJ0NvbnRlbnRzL0luZm8ucGxpc3QnKS5yZWFkX2J5dGVzKCkpCiAgICAgICAgY2hlY2soYWxsKGRhdGFba2V5XT09aGVscGVyLnN0ZW0gZm9yIGtleSBpbiAoJ0NGQnVuZGxlTmFtZScsJ0NGQnVuZGxlRXhlY3V0YWJsZScsJ0NGQnVuZGxlRGlzcGxheU5hbWUnKSksaGVscGVyKQogICAgICAgIGlkZW50aWZpZXI9ZGF0YVsnQ0ZCdW5kbGVJZGVudGlmaWVyJ10KICAgICAgICBjaGVjayhpZGVudGlmaWVyLnN0YXJ0c3dpdGgoJ2NvbS5hZ3kuc2l6bGVjdXQuaGVscGVyJykgYW5kIGlkZW50aWZpZXIgbm90IGluIGlkcyxpZGVudGlmaWVyKQogICAgICAgIGlkcy5hZGQoaWRlbnRpZmllcikKICAgICAgICBleGVjdXRhYmxlPWhlbHBlci8nQ29udGVudHMvTWFjT1MnL2hlbHBlci5zdGVtCiAgICAgICAgY2hlY2sob3MuYWNjZXNzKGV4ZWN1dGFibGUsb3MuWF9PSykgYW5kIDB4MDEwMDAwMGMgaW4gY3B1KGV4ZWN1dGFibGUpLGV4ZWN1dGFibGUpCiAgICAgICAgcHJpbnQoJ1BBU1MnLGhlbHBlci5uYW1lLGlkZW50aWZpZXIsJ2FuZCBtYXRjaGluZyBleGVjdXRhYmxlJykKICAgIGZvciBleGUgaW4gW2NvbnRlbnRzLydNYWNPUy9TaXpsZWN1dCcgLHIvJ3B5dGhvbi9iaW4vcHl0aG9uMy4xMicsci8nYnJvd3Nlci9jaHJvbWUtaGVhZGxlc3Mtc2hlbGwnLAogICAgICAgICAgICAgICAgc3AvJ3BsYXl3cmlnaHQvZHJpdmVyL25vZGUnLHIvJ21lZGlhL2Jpbi9mZm1wZWcnLHIvJ21lZGlhL2Jpbi9mZnByb2JlJ106CiAgICAgICAgY2hlY2sob3MuYWNjZXNzKGV4ZSxvcy5YX09LKSBhbmQgMHgwMTAwMDAwYyBpbiBjcHUoZXhlKSxleGUpCiAgICBmb3IgbmFtZSBpbiAoJ2N0cmFuc2xhdGUyJywnZmFzdGVyX3doaXNwZXInLCdhdicsJ251bXB5JywndG9rZW5pemVycycsJ2JzNCcsJ3BsYXl3cmlnaHQnKToKICAgICAgICBjaGVjaygoc3AvbmFtZS8nX19pbml0X18ucHknKS5pc19maWxlKCksbmFtZSkKICAgIGNoZWNrKG5vdCAoc3AvJ29ubnhydW50aW1lJykuZXhpc3RzKCksJ3VuZXhwZWN0ZWQgdGVsZW1ldHJ5IHJ1bnRpbWUnKQogICAgZW50cmllcz1qc29uLmxvYWRzKChyLydydW50aW1lLmpzb24nKS5yZWFkX3RleHQoKSkKICAgIGNoZWNrKHNldChlbnRyaWVzKT09e3N0cihmLnJlbGF0aXZlX3RvKHIpKSBmb3IgZCBpbiAoJ2FwcCcsJ2VuZ2luZScsJ21vZGVsJykgZm9yIGYgaW4gKHIvZCkucmdsb2IoJyonKSBpZiBmLmlzX2ZpbGUoKX0sJ2luY29tcGxldGUgbWFuaWZlc3QnKQogICAgZm9yIG5hbWUsaCBpbiBlbnRyaWVzLml0ZW1zKCk6Y2hlY2soaGFzaGxpYi5zaGEyNTYoKHIvbmFtZSkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKT09aCxuYW1lKQogICAgdG90YWw9MAogICAgZm9yIGYgaW4gYXBwLnJnbG9iKCcqJyk6CiAgICAgICAgaWYgZi5pc19zeW1saW5rKCk6CiAgICAgICAgICAgIGNoZWNrKG5vdCBmLnJlYWRsaW5rKCkuaXNfYWJzb2x1dGUoKSBhbmQgYXBwIGluIGYucmVzb2x2ZShzdHJpY3Q9VHJ1ZSkucGFyZW50cyxmKQogICAgICAgIGVsaWYgZi5pc19maWxlKCkgYW5kIChmLnN1ZmZpeCBpbiAoJy5zbycsJy5keWxpYicsJy5ub2RlJykgb3Igb3MuYWNjZXNzKGYsb3MuWF9PSykpOgogICAgICAgICAgICBhcmNoZXM9Y3B1KGYpCiAgICAgICAgICAgIGlmIG5vdCBhcmNoZXMgYW5kIGYuc3VmZml4IG5vdCBpbiAoJy5zbycsJy5keWxpYicsJy5ub2RlJyk6Y29udGludWUKICAgICAgICAgICAgY2hlY2soMHgwMTAwMDAwYyBpbiBhcmNoZXMsZikKICAgICAgICAgICAgdG90YWwrPTEKICAgIHByaW50KCdDaGVja2VkJyxsZW4oZW50cmllcyksJ2Fzc2V0cyBhbmQnLHRvdGFsLCdhcm02NCBuYXRpdmUgY29tcG9uZW50cy4gU3ltbGlua3MgY29udGFpbmVkLicpCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOmF1ZGl0KFBhdGgoc3lzLmFyZ3ZbMV0pKQo=
+"""Check arm64 slices, executables, package containment and every runtime asset digest."""
+import hashlib,json,os,plistlib,struct,sys
+from pathlib import Path
+
+def check(ok,what):
+    if not ok:raise ValueError(str(what))
+
+def cpu(f):
+    with f.open('rb') as stream:b=stream.read(1024)
+    if b[:4]==b'\xcf\xfa\xed\xfe':return [struct.unpack_from('<I',b,4)[0]]
+    if b[:4] in (b'\xca\xfe\xba\xbe',b'\xca\xfe\xba\xbf'):
+        stride=20 if b[3]==190 else 32
+        return [struct.unpack_from('>I',b,8+i*stride)[0] for i in range(struct.unpack_from('>I',b,4)[0])]
+    return []
+def audit(app):
+    app=app.resolve(strict=True)
+    contents=app/'Contents'
+    r=contents/'Resources'
+    sp=r/'python/lib/python3.12/site-packages'
+    info=plistlib.loads((contents/'Info.plist').read_bytes())
+    check(info['CFBundleIdentifier']=='com.agy.sizlecut' and info['CFBundleExecutable']=='Sizlecut',info)
+    helpers=sorted((contents/'Frameworks').glob('*.app'))
+    expected={'Sizlecut Helper'+suffix for suffix in ('',' (GPU)',' (Plugin)',' (Renderer)')}
+    check({f.stem for f in helpers}==expected,'unexpected helper bundles')
+    ids=set()
+    for helper in helpers:
+        data=plistlib.loads((helper/'Contents/Info.plist').read_bytes())
+        check(all(data[key]==helper.stem for key in ('CFBundleName','CFBundleExecutable','CFBundleDisplayName')),helper)
+        identifier=data['CFBundleIdentifier']
+        check(identifier.startswith('com.agy.sizlecut.helper') and identifier not in ids,identifier)
+        ids.add(identifier)
+        executable=helper/'Contents/MacOS'/helper.stem
+        check(os.access(executable,os.X_OK) and 0x0100000c in cpu(executable),executable)
+        print('PASS',helper.name,identifier,'and matching executable')
+    for exe in [contents/'MacOS/Sizlecut' ,r/'python/bin/python3.12',r/'browser/chrome-headless-shell',
+                sp/'playwright/driver/node',r/'media/bin/ffmpeg',r/'media/bin/ffprobe']:
+        check(os.access(exe,os.X_OK) and 0x0100000c in cpu(exe),exe)
+    for name in ('ctranslate2','faster_whisper','av','numpy','tokenizers','bs4','playwright'):
+        check((sp/name/'__init__.py').is_file(),name)
+    check(not (sp/'onnxruntime').exists(),'unexpected telemetry runtime')
+    entries=json.loads((r/'runtime.json').read_text())
+    check(set(entries)=={str(f.relative_to(r)) for d in ('app','engine','model') for f in (r/d).rglob('*') if f.is_file()},'incomplete manifest')
+    for name,h in entries.items():check(hashlib.sha256((r/name).read_bytes()).hexdigest()==h,name)
+    total=0
+    for f in app.rglob('*'):
+        if f.is_symlink():
+            check(not f.readlink().is_absolute() and app in f.resolve(strict=True).parents,f)
+        elif f.is_file() and (f.suffix in ('.so','.dylib','.node') or os.access(f,os.X_OK)):
+            arches=cpu(f)
+            if not arches and f.suffix not in ('.so','.dylib','.node'):continue
+            check(0x0100000c in arches,f)
+            total+=1
+    print('Checked',len(entries),'assets and',total,'arm64 native components. Symlinks contained.')
+if __name__=='__main__':audit(Path(sys.argv[1]))

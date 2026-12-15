@@ -1,1 +1,96 @@
-IiIiUGFja2FnZWQgZGFzaGJvYXJkLCByZWFsIGxvY2FsIG1lZGlhIGFuZCBhIHNtYWxsIHN1YnN0aXR1dGUgZm9yIHRoZSBFbGVjdHJvbiBicmlkZ2UuIiIiCmZyb20gd29ya2Zsb3cgaW1wb3J0ICoKaW1wb3J0IGRhc2hib2FyZCxtb25pdG9yLGJhc2U2NApmcm9tIHBsYXl3cmlnaHQuc3luY19hcGkgaW1wb3J0IHN5bmNfcGxheXdyaWdodApkZWYgY2hlY2soaG9tZSk6CiAgICByb290LHNyYz1maXh0dXJlKGhvbWUpCiAgICB3aXRoIHBhdGNoLm9iamVjdChlbmdpbmUudHJhbnNjcmliZSwnbG9hZF9tb2RlbCcscmV0dXJuX3ZhbHVlPW9iamVjdCgpKSxwYXRjaC5vYmplY3QoZW5naW5lLnRyYW5zY3JpYmUsJ3RyYW5zY3JpYmUnLHNpZGVfZWZmZWN0PXNwZWVjaCksY29udGV4dGxpYi5jaGRpcihyb290KToKICAgICAgICBtb21lbnRzPWVuZ2luZS5wcm9jZXNzKHJvb3QsZGljdChhY3Rpb249J3N0YXJ0JyxlcGlzb2Rlcz1bc3RyKHNyYyldLGxlbmd0aD0nMTUuMyBzZWNvbmRzJykpCiAgICBncmFwaD1tb25pdG9yLmdlbmVyYXRlKHJvb3QsZGljdChwYXRocz1bc3RyKHNyYyldLGNsaXBzPW1vbWVudHNbJ2NsaXBzJ10pKQogICAgZ3JhcGgucG9wKCd0eXBlJykKICAgIGdyYXBoWydmb2xkZXInXT0nTXkgZXBpc29kZXMnCiAgICBkZWYgdXJsKHApOnJldHVybiAnZGF0YTp2aWRlby9tcDQ7YmFzZTY0LCcrYmFzZTY0LmI2NGVuY29kZShwLnJlYWRfYnl0ZXMoKSkuZGVjb2RlKCkKICAgIGdyYXBoWydtZWRpYSddWzBdWyd1cmwnXT11cmwoc3JjKQogICAgdj17azpkaWN0KGJ5dGVzPXNyYy5zdGF0KCkuc3Rfc2l6ZSx1cmw9dXJsKHNyYykpIGZvciBrIGluICgnaW5zdGFncmFtLXJlZWxzJywneW91dHViZS0xMDgwJyl9CiAgICByZXZpZXc9ZGljdChtb21lbnRzLHR5cGU9J3Jldmlldycscm91bmQ9OCxkZWxpdmVyeV9pZD0nZWlnaHQnLHRyYWNrPSdUZXN0JyxhcnRpc3Q9J0FydGlzdCcsbGljZW5zZT0nQ0MgQlknLGNyZWRpdD0neCcqODAwLAogICAgICAgZHVyYXRpb249MTUuMyxicG09MTIwLHBlYWs9MTEsdG9uZT0ncmVmbGVjdGl2ZScsdGltaW5nPVsuMiwuMV0scXVlc3Rpb25zPXJldmlld19tb2R1bGUuUVVFU1RJT05TLAogICAgICAgY3Vlcz1bZGljdCh0ZXh0PSdPbGQnLHRpbWU9MixlbmQ9NildLGNob3Nlbj0nSW5zdHJ1bWVudGFsJyxtdXNpY1N0YXJ0PTApCiAgICBsaWJyYXJ5PVtkaWN0KGlkPSdzYW1wbGUnLHRodW1iPWdyYXBoWydtZWRpYSddWzBdWyd0aHVtYiddLHZlcnNpb249MSxuYW1lPSdSZWVsJyxsZW5ndGg9MTUuMyxjaGFuZ2VzPSdBdXRvbWF0aWMgZWRpdCcsc3RhdHVzPSdSZWFkeScsZGF0ZT0xNzk3Mjk2MDQwMDAwKV0KICAgIGVudHJ5PShzY3JpcHRzLnBhcmVudC8nU2l6bGVjdXQuYXBwL0NvbnRlbnRzL1Jlc291cmNlcy9hcHAvaW5kZXguaHRtbCcpLmFzX3VyaSgpCiAgICB3aXRoIHN5bmNfcGxheXdyaWdodCgpIGFzIHB3OgogICAgICAgIGJyb3dzZXI9cHcuY2hyb21pdW0ubGF1bmNoKGV4ZWN1dGFibGVfcGF0aD1vcy5lbnZpcm9uWydTSVpMRUNVVF9CUk9XU0VSJ10saGVhZGxlc3M9VHJ1ZSkKICAgICAgICBmb3IgdyxoIGluIFsoMTQ4MCw5MDApLCgxMDI0LDY4MCldOgogICAgICAgICAgICBwPWJyb3dzZXIubmV3X3BhZ2Uodmlld3BvcnQ9eyd3aWR0aCc6dywnaGVpZ2h0JzpofSk7cC5zZXRfZGVmYXVsdF90aW1lb3V0KDQ1MDApCiAgICAgICAgICAgIGVycm9ycz1bXTtwLm9uKCdwYWdlZXJyb3InLGxhbWJkYSB4OmVycm9ycy5hcHBlbmQoc3RyKHgpKSkKICAgICAgICAgICAgcC5hZGRfaW5pdF9zY3JpcHQoIiIid2luZG93LnNpemxlY3V0PXtvYnNlcnZlOmZuPT53aW5kb3cuc2VuZD1mbixhY3Q6ZD0+d2luZG93LnJlcXVlc3Q9ZCxnZW5yZXM6YXN5bmMoKT0+KCIiIitqc29uLmR1bXBzKGRhc2hib2FyZC5GQU1JTElFUykrIiIiKSxhdWRpbzphc3luYygpPT4gJ215IHRyYWNrLm1wMycsIHBpY2s6YXN5bmMoKT0+d2luZG93LmFzc2V0cyxzaG93OmtleT0+d2luZG93Lm9wZW5lZD1rZXl9IiIiKQogICAgICAgICAgICBwLmdvdG8oZW50cnkpCiAgICAgICAgICAgIHAuZXZhbHVhdGUoJyhbYSx2LGxdKT0+e3dpbmRvdy5hc3NldHM9YTt3aW5kb3cuZmlsZXM9djt3aW5kb3cucmVlbHM9bH0nLFtncmFwaCx2LGxpYnJhcnldKQogICAgICAgICAgICBkZWYgc2VuZChldmVudCk6CiAgICAgICAgICAgICAgICBwLmV2YWx1YXRlKCdlPT5zZW5kKHsuLi5hc3NldHMsLi4uZSx2aWRlb3M6ZmlsZXMsbGlicmFyeTpyZWVsc30pJyxldmVudCkKICAgICAgICAgICAgICAgIGFzc2VydCBwLmV2YWx1YXRlKCdkb2N1bWVudC5ib2R5LnNjcm9sbFdpZHRoPD1pbm5lcldpZHRoJykKICAgICAgICAgICAgICAgIGFzc2VydCBwLmV2YWx1YXRlKCIiIlsuLi5kb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcjdGFicyBidXR0b24nKV0uZXZlcnkoeD0+eC5zY3JvbGxXaWR0aDw9eC5jbGllbnRXaWR0aCAmJiB4LnNjcm9sbEhlaWdodDw9eC5jbGllbnRIZWlnaHQgJiYgeC5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKS5yaWdodDw9aW5uZXJXaWR0aCkiIiIpCiAgICAgICAgICAgIGRlZiBjbGljayh0LHNlbD0nYm9keScpOnAubG9jYXRvcihzZWwpLmdldF9ieV90ZXh0KHQsZXhhY3Q9VHJ1ZSkuZmlyc3QuY2xpY2soKQogICAgICAgICAgICBkZWYgdGFiKHQpOmNsaWNrKHQsJyN0YWJzJykKICAgICAgICAgICAgZGVmIGJ1dHRvbih0KTpjbGljayh0LCcjYWN0aW9ucycpCiAgICAgICAgICAgIGRlZiBtZW51KCk6CiAgICAgICAgICAgICAgICBzPXAuZ2V0X2J5X2xhYmVsKCdNdXNpYyBzdHlsZScsZXhhY3Q9VHJ1ZSkKICAgICAgICAgICAgICAgIGFzc2VydCBzLmlucHV0X3ZhbHVlKCk9PSdBdXRvJyBhbmQgcy5sb2NhdG9yKCdvcHRncm91cCcpLmNvdW50KCk9PTE0IGFuZCBzLmxvY2F0b3IoJ29wdGlvbicpLmNvdW50KCk9PTE0MAogICAgICAgICAgICAgICAgYXNzZXJ0IHMubG9jYXRvcignb3B0aW9uJykuYWxsX3RleHRfY29udGVudHMoKT09WydBdXRvJywqZGFzaGJvYXJkLkZBTUlMWV0KICAgICAgICAgICAgICAgIHJldHVybiBzCiAgICAgICAgICAgIGFzc2VydCBwLmxvY2F0b3IoJyNwcmltYXJ5JykuaXNfZGlzYWJsZWQoKQogICAgICAgICAgICBwLmxvY2F0b3IoJyNjaG9vc2UnKS5jbGljaygpCiAgICAgICAgICAgIGFzc2VydCBwLmxvY2F0b3IoJyNmb2xkZXInKS5pbm5lcl90ZXh0KCk9PSdNeSBlcGlzb2RlcycgYW5kIHAubG9jYXRvcignI3ByaW1hcnknKS5pc19kaXNhYmxlZCgpCiAgICAgICAgICAgIGFzc2VydCBwLmxvY2F0b3IoJyNjb250cm9scyAuYWN0aXZlJykuZmlyc3QuaW5uZXJfdGV4dCgpPT0nQm90aCcKICAgICAgICAgICAgY2xpY2soJ1VzZSB0aGUgdHdvLW1pbnV0ZSBkZWZhdWx0Jyk7YXNzZXJ0IHAubG9jYXRvcignI3ByaW1hcnknKS5pc19lbmFibGVkKCkKICAgICAgICAgICAgY2xpY2soJzE6MDAnKTthc3NlcnQgcC5nZXRfYnlfbGFiZWwoJ1JlZWwgbGVuZ3RoJyxleGFjdD1UcnVlKS5pbnB1dF92YWx1ZSgpPT0nMTowMCcKICAgICAgICAgICAgcC5nZXRfYnlfbGFiZWwoJ1JlZWwgbGVuZ3RoJyxleGFjdD1UcnVlKS5maWxsKCcxNS4zIHNlY29uZHMnKQogICAgICAgICAgICBwLmxvY2F0b3IoJyNwcmltYXJ5JykuY2xpY2soKQogICAgICAgICAgICByZXE9cC5ldmFsdWF0ZSgncmVxdWVzdCcpCiAgICAgICAgICAgIGFzc2VydCByZXFbJ2xlbmd0aCddPT0nMTUuMyBzZWNvbmRzJyBhbmQgcmVxWydzZXR0aW5ncyddWydnZW5yZSddPT0nQXV0bycgYW5kIHJlcVsnc2V0dGluZ3MnXVsncGxhdGZvcm0nXT09J2JvdGgnCiAgICAgICAgICAgIHNlbmQobW9tZW50cyk7Y2xpY2soJ0FwcHJvdmUgdGhlc2UgbW9tZW50cycpCiAgICAgICAgICAgIGFzc2VydCBwLmV2YWx1YXRlKCdyZXF1ZXN0Lm1hbmlmZXN0Jyk9PW1vbWVudHNbJ21hbmlmZXN0J10KICAgICAgICAgICAgc2VuZChyZXZpZXcpCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKDQpOnAuZ2V0X2J5X3RleHQoJ0hhcHB5JyxleGFjdD1UcnVlKS5udGgoaSkuY2xpY2soKQogICAgICAgICAgICBjbGljaygnSGFwcHkgd2l0aCBldmVyeXRoaW5nJykKICAgICAgICAgICAgYXNzZXJ0IHAuZXZhbHVhdGUoJ3JlcXVlc3Qucm91bmQ9PT04ICYmIE9iamVjdC52YWx1ZXMocmVxdWVzdC5hbnN3ZXJzKS5ldmVyeSh4PT54LmhhcHB5KScpCiAgICAgICAgICAgIHByaW50KCdQQVNTJyx3LCdhdXRvbWF0aWMgb3duZXIgc3RlcHMgd2l0aG91dCBDdXN0b21pemUnLGZsdXNoPVRydWUpCiAgICAgICAgICAgIHNlbmQobW9tZW50cyk7YnV0dG9uKCdDdXN0b21pemUgaXQgbXlzZWxmJykKICAgICAgICAgICAgY2xpY2soJ1RyaW0gc3RhcnQnKTtwLmxvY2F0b3IoJyNjb21taXQgYnV0dG9uJykuZmlyc3QuY2xpY2soKTthc3NlcnQgcC5ldmFsdWF0ZSgncmVxdWVzdC5jbGlwc1swXS5sZWZ0PT09MycpCiAgICAgICAgICAgIHNlbmQobW9tZW50cyk7Y2xpY2soJ+KGkicsJyN0b29scycpO3AubG9jYXRvcignI2NvbW1pdCBidXR0b24nKS5maXJzdC5jbGljaygpO2Fzc2VydCBwLmV2YWx1YXRlKCdyZXF1ZXN0LmNsaXBzWzBdLmlkPT09MScpCiAgICAgICAgICAgIHNlbmQobW9tZW50cyk7Y2xpY2soJ0Ryb3AnLCcjdG9vbHMnKTtwLmxvY2F0b3IoJyNjb21taXQgYnV0dG9uJykuZmlyc3QuY2xpY2soKTthc3NlcnQgcC5ldmFsdWF0ZSgncmVxdWVzdC5jbGlwcy5sZW5ndGg9PT0xJykKICAgICAgICAgICAgc2VuZChtb21lbnRzKTt0YWIoJ011c2ljJyk7bWVudSgpLnNlbGVjdF9vcHRpb24oJ1Ntb290aCBqYXp6Jyk7Y2xpY2soJ++8iyBBZGQgeW91ciBvd24gdHJhY2snKQogICAgICAgICAgICBjbGljaygnQXBwcm92ZSB0aGVzZSBtb21lbnRzJyk7YXNzZXJ0IHAuZXZhbHVhdGUoInJlcXVlc3Quc2V0dGluZ3MuZ2VucmU9PT0nU21vb3RoIGphenonIikKICAgICAgICAgICAgc2VuZChyZXZpZXcpO3RhYignTXVzaWMnKTttZW51KCkKICAgICAgICAgICAgcC53YWl0X2Zvcl9mdW5jdGlvbigiZG9jdW1lbnQucXVlcnlTZWxlY3RvcignI3BsYXllcicpLnJlYWR5U3RhdGU+MSIpCiAgICAgICAgICAgIHAubG9jYXRvcignI3BsYXknKS5jbGljaygpO3Aud2FpdF9mb3JfZnVuY3Rpb24oJyFkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCJ2aWRlbyIpLnBhdXNlZCcpCiAgICAgICAgICAgIHAubG9jYXRvcignI3BsYXknKS5jbGljaygpO3AubG9jYXRvcignI25leHQnKS5jbGljaygpCiAgICAgICAgICAgIGFzc2VydCBwLmxvY2F0b3IoJyNwaWN0dXJlIC5jbGlwIGltZycpLmNvdW50KCk9PTIKICAgICAgICAgICAgYXNzZXJ0IHAuZXZhbHVhdGUoImRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJyN3YXZlIGNhbnZhcycpLmdldENvbnRleHQoJzJkJykuZ2V0SW1hZ2VEYXRhKDAsMCw1MDAsMTUwKS5kYXRhLnNvbWUoeD0+eD4wKSIpCiAgICAgICAgICAgIGZvciBrLG4gaW4gWygnMTY6OScsMTYvOSksKCc5OjE2Jyw5LzE2KV06CiAgICAgICAgICAgICAgICBjbGljayhrKTtib3g9cC5sb2NhdG9yKCcjZnJhbWUnKS5ib3VuZGluZ19ib3goKQogICAgICAgICAgICAgICAgYXNzZXJ0IGFicyhib3hbJ3dpZHRoJ10vYm94WydoZWlnaHQnXS1uKTwuMDEsYm94CiAgICAgICAgICAgIGlmIG9zLmdldGVudignU0NSRUVOJyk6cC5zY3JlZW5zaG90KHBhdGg9b3MuZ2V0ZW52KCdTQ1JFRU4nKStzdHIodykrJy5wbmcnKQogICAgICAgICAgICB0YWIoJ1JldmlldycpCiAgICAgICAgICAgIGNsaWNrKCdIYXBweScsJyNjb250cm9scycpCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKDEsNCk6cC5nZXRfYnlfdGV4dCgnQ2hhbmdlIGl0JyxleGFjdD1UcnVlKS5udGgoaSkuY2xpY2soKQogICAgICAgICAgICBtZW51KCkuc2VsZWN0X29wdGlvbignSG91c2UnKTtjbGljaygnRmFzdGVyJykKICAgICAgICAgICAgY2xpY2soJ0NoYW5nZSBleGFjdCB3b3JkcycpO2NsaWNrKCdMYXJnZScpO2NsaWNrKCdNaWRkbGUnKQogICAgICAgICAgICBwLmdldF9ieV9yb2xlKCdidXR0b24nLG5hbWU9J01pbnQnKS5jbGljaygpCiAgICAgICAgICAgIHAubG9jYXRvcigndGV4dGFyZWEnKS5maXJzdC5maWxsKCdNeSBleGFjdCB3b3JkcyEnKQogICAgICAgICAgICBjbGljaygnQ29udGludWUgcmV2aWV3Jyk7Y2xpY2soJ0FwcGx5IG15IGNoYW5nZXMnKQogICAgICAgICAgICBvcHRpb25zPXAuZXZhbHVhdGUoJ3JlcXVlc3Qub3B0aW9ucycpCiAgICAgICAgICAgIGFzc2VydCBvcHRpb25zWyd0ZW1wbyddPT0nZmFzdGVyJyBhbmQgb3B0aW9uc1snZ2VucmUnXT09J0hvdXNlJyBhbmQgb3B0aW9uc1snY3VlcyddWycxJ109PSdNeSBleGFjdCB3b3JkcyEnIGFuZCBvcHRpb25zWydoaWdobGlnaHQnXT09JyM3MEZGRDUnIGFuZCBvcHRpb25zWydmb250X3NpemUnXT09MjIgYW5kIG9wdGlvbnNbJ3BsYWNlbWVudCddPT0nY2VudGVyJwogICAgICAgICAgICBzZW5kKGRpY3QocmV2aWV3LHR5cGU9J2FjY2VwdGVkJykpO2J1dHRvbignRGlmZmVyZW50IHZhcmlhdGlvbicpCiAgICAgICAgICAgIGFzc2VydCBwLmxvY2F0b3IoJyNwcmltYXJ5JykuaXNfZGlzYWJsZWQoKQogICAgICAgICAgICBjbGljaygnMzowMCcpO3AubG9jYXRvcignI3ByaW1hcnknKS5jbGljaygpO2Fzc2VydCBwLmV2YWx1YXRlKCJyZXF1ZXN0LmtpbmQ9PT0ndmFyaWF0aW9uJyYmcmVxdWVzdC5sZW5ndGg9PT0nMzowMCciKQogICAgICAgICAgICBzZW5kKGRpY3QocmV2aWV3LHR5cGU9J2FjY2VwdGVkJykpO2J1dHRvbignQ3VzdG9taXplIGl0IG15c2VsZicpO2NsaWNrKCdLZWVwIDE1LjMgc2Vjb25kcycpO2Fzc2VydCBwLmV2YWx1YXRlKCJyZXF1ZXN0LmtpbmQ9PT0nY29weSciKQogICAgICAgICAgICBzZW5kKGRpY3QocmV2aWV3LHR5cGU9J2FjY2VwdGVkJykpO2J1dHRvbignUnVuIGl0IGFnYWluJyk7Y2xpY2soJzU6MDAnKTtwLmxvY2F0b3IoJyNwcmltYXJ5JykuY2xpY2soKQogICAgICAgICAgICBhc3NlcnQgcC5ldmFsdWF0ZSgicmVxdWVzdC5raW5kPT09J2FnYWluJyIpCiAgICAgICAgICAgIHNlbmQobW9tZW50cyk7cC5sb2NhdG9yKCcjaXRlbXMnKS5nZXRfYnlfdGV4dCgnUGxheScsZXhhY3Q9VHJ1ZSkuY2xpY2soKTthc3NlcnQgcC5ldmFsdWF0ZSgicmVxdWVzdC5hY3Rpb249PT0nb3BlbiciKQogICAgICAgICAgICBzZW5kKGRpY3QodHlwZT0nYmxvY2tlZCcsbWVzc2FnZT0nSG9sZCcpKTtjbGljaygnUmVzdW1lJykKICAgICAgICAgICAgYXNzZXJ0IHAuZXZhbHVhdGUoInJlcXVlc3QuYWN0aW9uPT09J3Jlc3VtZSciKSBhbmQgbm90IGVycm9ycyxlcnJvcnMKICAgICAgICAgICAgcHJpbnQoJ1BBU1MnLHcsaCwndW5jbGlwcGVkIGxhYmVscywgbW9uaXRvciwgdHJhbnNwb3J0LCBsaWJyYXJ5LCBlZGl0cywgbWVudXMsIGFuc3dlcnMsIHNldHRpbmdzLCB2ZXJzaW9ucycpCiAgICAgICAgICAgIHAuY2xvc2UoKQogICAgICAgIGJyb3dzZXIuY2xvc2UoKQppZiBfX25hbWVfXz09J19fbWFpbl9fJzoKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdDpjaGVjayhQYXRoKHQpLnJlc29sdmUoKSkK
+"""Packaged dashboard, real local media and a small substitute for the Electron bridge."""
+from workflow import *
+import dashboard,monitor,base64
+from playwright.sync_api import sync_playwright
+def check(home):
+    root,src=fixture(home)
+    with patch.object(engine.transcribe,'load_model',return_value=object()),patch.object(engine.transcribe,'transcribe',side_effect=speech),contextlib.chdir(root):
+        moments=engine.process(root,dict(action='start',episodes=[str(src)],length='15.3 seconds'))
+    graph=monitor.generate(root,dict(paths=[str(src)],clips=moments['clips']))
+    graph.pop('type')
+    graph['folder']='My episodes'
+    def url(p):return 'data:video/mp4;base64,'+base64.b64encode(p.read_bytes()).decode()
+    graph['media'][0]['url']=url(src)
+    v={k:dict(bytes=src.stat().st_size,url=url(src)) for k in ('instagram-reels','youtube-1080')}
+    review=dict(moments,type='review',round=8,delivery_id='eight',track='Test',artist='Artist',license='CC BY',credit='x'*800,
+       duration=15.3,bpm=120,peak=11,tone='reflective',timing=[.2,.1],questions=review_module.QUESTIONS,
+       cues=[dict(text='Old',time=2,end=6)],chosen='Instrumental',musicStart=0)
+    library=[dict(id='sample',thumb=graph['media'][0]['thumb'],version=1,name='Reel',length=15.3,changes='Automatic edit',status='Ready',date=1797296040000)]
+    entry=(scripts.parent/'Sizlecut.app/Contents/Resources/app/index.html').as_uri()
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(executable_path=os.environ['SIZLECUT_BROWSER'],headless=True)
+        for w,h in [(1480,900),(1024,680)]:
+            p=browser.new_page(viewport={'width':w,'height':h});p.set_default_timeout(4500)
+            errors=[];p.on('pageerror',lambda x:errors.append(str(x)))
+            p.add_init_script("""window.sizlecut={observe:fn=>window.send=fn,act:d=>window.request=d,genres:async()=>("""+json.dumps(dashboard.FAMILIES)+"""),audio:async()=> 'my track.mp3', pick:async()=>window.assets,show:key=>window.opened=key}""")
+            p.goto(entry)
+            p.evaluate('([a,v,l])=>{window.assets=a;window.files=v;window.reels=l}',[graph,v,library])
+            def send(event):
+                p.evaluate('e=>send({...assets,...e,videos:files,library:reels})',event)
+                assert p.evaluate('document.body.scrollWidth<=innerWidth')
+                assert p.evaluate("""[...document.querySelectorAll('#tabs button')].every(x=>x.scrollWidth<=x.clientWidth && x.scrollHeight<=x.clientHeight && x.getBoundingClientRect().right<=innerWidth)""")
+            def click(t,sel='body'):p.locator(sel).get_by_text(t,exact=True).first.click()
+            def tab(t):click(t,'#tabs')
+            def button(t):click(t,'#actions')
+            def menu():
+                s=p.get_by_label('Music style',exact=True)
+                assert s.input_value()=='Auto' and s.locator('optgroup').count()==14 and s.locator('option').count()==140
+                assert s.locator('option').all_text_contents()==['Auto',*dashboard.FAMILY]
+                return s
+            assert p.locator('#primary').is_disabled()
+            p.locator('#choose').click()
+            assert p.locator('#folder').inner_text()=='My episodes' and p.locator('#primary').is_disabled()
+            assert p.locator('#controls .active').first.inner_text()=='Both'
+            click('Use the two-minute default');assert p.locator('#primary').is_enabled()
+            click('1:00');assert p.get_by_label('Reel length',exact=True).input_value()=='1:00'
+            p.get_by_label('Reel length',exact=True).fill('15.3 seconds')
+            p.locator('#primary').click()
+            req=p.evaluate('request')
+            assert req['length']=='15.3 seconds' and req['settings']['genre']=='Auto' and req['settings']['platform']=='both'
+            send(moments);click('Approve these moments')
+            assert p.evaluate('request.manifest')==moments['manifest']
+            send(review)
+            for i in range(4):p.get_by_text('Happy',exact=True).nth(i).click()
+            click('Happy with everything')
+            assert p.evaluate('request.round===8 && Object.values(request.answers).every(x=>x.happy)')
+            print('PASS',w,'automatic owner steps without Customize',flush=True)
+            send(moments);button('Customize it myself')
+            click('Trim start');p.locator('#commit button').first.click();assert p.evaluate('request.clips[0].left===3')
+            send(moments);click('→','#tools');p.locator('#commit button').first.click();assert p.evaluate('request.clips[0].id===1')
+            send(moments);click('Drop','#tools');p.locator('#commit button').first.click();assert p.evaluate('request.clips.length===1')
+            send(moments);tab('Music');menu().select_option('Smooth jazz');click('＋ Add your own track')
+            click('Approve these moments');assert p.evaluate("request.settings.genre==='Smooth jazz'")
+            send(review);tab('Music');menu()
+            p.wait_for_function("document.querySelector('#player').readyState>1")
+            p.locator('#play').click();p.wait_for_function('!document.querySelector("video").paused')
+            p.locator('#play').click();p.locator('#next').click()
+            assert p.locator('#picture .clip img').count()==2
+            assert p.evaluate("document.querySelector('#wave canvas').getContext('2d').getImageData(0,0,500,150).data.some(x=>x>0)")
+            for k,n in [('16:9',16/9),('9:16',9/16)]:
+                click(k);box=p.locator('#frame').bounding_box()
+                assert abs(box['width']/box['height']-n)<.01,box
+            if os.getenv('SCREEN'):p.screenshot(path=os.getenv('SCREEN')+str(w)+'.png')
+            tab('Review')
+            click('Happy','#controls')
+            for i in range(1,4):p.get_by_text('Change it',exact=True).nth(i).click()
+            menu().select_option('House');click('Faster')
+            click('Change exact words');click('Large');click('Middle')
+            p.get_by_role('button',name='Mint').click()
+            p.locator('textarea').first.fill('My exact words!')
+            click('Continue review');click('Apply my changes')
+            options=p.evaluate('request.options')
+            assert options['tempo']=='faster' and options['genre']=='House' and options['cues']['1']=='My exact words!' and options['highlight']=='#70FFD5' and options['font_size']==22 and options['placement']=='center'
+            send(dict(review,type='accepted'));button('Different variation')
+            assert p.locator('#primary').is_disabled()
+            click('3:00');p.locator('#primary').click();assert p.evaluate("request.kind==='variation'&&request.length==='3:00'")
+            send(dict(review,type='accepted'));button('Customize it myself');click('Keep 15.3 seconds');assert p.evaluate("request.kind==='copy'")
+            send(dict(review,type='accepted'));button('Run it again');click('5:00');p.locator('#primary').click()
+            assert p.evaluate("request.kind==='again'")
+            send(moments);p.locator('#items').get_by_text('Play',exact=True).click();assert p.evaluate("request.action==='open'")
+            send(dict(type='blocked',message='Hold'));click('Resume')
+            assert p.evaluate("request.action==='resume'") and not errors,errors
+            print('PASS',w,h,'unclipped labels, monitor, transport, library, edits, menus, answers, settings, versions')
+            p.close()
+        browser.close()
+if __name__=='__main__':
+    with tempfile.TemporaryDirectory() as t:check(Path(t).resolve())

@@ -1,1 +1,58 @@
-IiIiTG9jYWwgV2hpc3Blci4gTm8gc2VydmljZSBBUEksIG1vZGVsIGh1YiwgVkFEIHJ1bnRpbWUgb3IgbmV0d29yayBmYWxsYmFjay4iIiIKaW1wb3J0IG9zLHN5cyxqc29uLGFyZ3BhcnNlLHRlbXBmaWxlLHN1YnByb2Nlc3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gcHJvZHVjdGlvbiBpbXBvcnQgcmVxdWlyZSwgd3JpdGUsIHByb2plY3QsIHNoYSwgcmVhZAppbXBvcnQgbnVtcHkgYXMgbnAKCmRlZiBvZmZsaW5lKGV2ZW50LGFyZ3MpOgogICAgaWYgZXZlbnQgaW4gKCdzb2NrZXQuY29ubmVjdCcsJ3NvY2tldC5nZXRhZGRyaW5mbycsJ3NvY2tldC5zZW5kdG8nLCdzb2NrZXQuYmluZCcpOgogICAgICAgIHJhaXNlIFBlcm1pc3Npb25FcnJvcignTmV0d29yayBhY2Nlc3MgaXMgZGlzYWJsZWQgaW4gdGhlIHRyYW5zY3JpcHRpb24gd29ya2VyJykKICAgIGlmIGV2ZW50PT0naW1wb3J0JyBhbmQgYXJnc1swXS5zcGxpdCgnLicpWzBdPT0nb25ueHJ1bnRpbWUnOgogICAgICAgIHJhaXNlIEltcG9ydEVycm9yKCdUaGlzIGJ1aWxkIGV4Y2x1ZGVzIE9OTlggUnVudGltZScpCgpkZWYgbG9hZF9tb2RlbCgpOgogICAgc3lzLmFkZGF1ZGl0aG9vayhvZmZsaW5lKQogICAgb3MuZW52aXJvbi51cGRhdGUoSEZfSFVCX09GRkxJTkU9JzEnLEhGX0hVQl9ESVNBQkxFX1RFTEVNRVRSWT0nMScsSEZfSFVCX0RJU0FCTEVfSU1QTElDSVRfVE9LRU49JzEnLAogICAgICAgICAgICAgICAgICAgICAgRE9fTk9UX1RSQUNLPScxJyxUT0tFTklaRVJTX1BBUkFMTEVMSVNNPSdmYWxzZScpCiAgICBmcm9tIGZhc3Rlcl93aGlzcGVyIGltcG9ydCBXaGlzcGVyTW9kZWwKICAgIGZvbGRlcj1QYXRoKG9zLmVudmlyb24uZ2V0KCdTSVpMRUNVVF9NT0RFTCcsUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0vJ21vZGVsJykpCiAgICBmb3IgbmFtZSxkaWdlc3QgaW4gcmVhZChQYXRoKF9fZmlsZV9fKS53aXRoX25hbWUoJ21vZGVsLmpzb24nKSkuaXRlbXMoKToKICAgICAgICByZXF1aXJlKHNoYShmb2xkZXIvbmFtZSk9PWRpZ2VzdCwnVGhlIGxvY2FsIHNwZWVjaCBtb2RlbCBpcyBpbmNvbXBsZXRlJykKICAgIHJldHVybiBXaGlzcGVyTW9kZWwoc3RyKGZvbGRlci5yZXNvbHZlKCkpLGRldmljZT0nY3B1Jyxjb21wdXRlX3R5cGU9J2RlZmF1bHQnLGxvY2FsX2ZpbGVzX29ubHk9VHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgY3B1X3RocmVhZHM9bWluKDYsb3MuY3B1X2NvdW50KCkgb3IgMikpCgpkZWYgdHJhbnNjcmliZShtb2RlbCxwYXRoKToKICAgICMgRGVjb2RlIG9ubHkgYSBsb2NhbCBjb250YWluZXIuIE5ldmVyIGxldCBhIHBsYXlsaXN0IHN0YXJ0IGEgbmV0d29yayByZXF1ZXN0LgogICAgcGNtPXN1YnByb2Nlc3MucnVuKFsnZmZtcGVnJywnLXYnLCdlcnJvcicsJy1ub3N0ZGluJywnLXhlcnJvcicsJy1wcm90b2NvbF93aGl0ZWxpc3QnLCdmaWxlJywKICAgICAgICAgJy1mb3JtYXRfd2hpdGVsaXN0JywnbW92LG1hdHJvc2thLHdlYm0sYXZpLG1wZWcsbXBlZ3RzLGFzZixmbHYsb2dnJywnLWknLHN0cihwYXRoKSwKICAgICAgICAgJy1tYXAnLCcwOmE6MCcsJy12bicsJy1hcicsJzE2MDAwJywnLWFjJywnMScsJy1mJywnczE2bGUnLCctJ10sCiAgICAgICAgIHN0ZG91dD1zdWJwcm9jZXNzLlBJUEUsY2hlY2s9VHJ1ZSkuc3Rkb3V0CiAgICBhdWRpbz1ucC5mcm9tYnVmZmVyKHBjbSxkdHlwZT0nPGkyJykuYXN0eXBlKG5wLmZsb2F0MzIpLzMyNzY4CiAgICByZXF1aXJlKGF1ZGlvLnNpemUgYW5kIG5wLm1heChucC5hYnMoYXVkaW8pKT4uMDAwMSwnRXBpc29kZSBhdWRpbyBpcyBzaWxlbnQnKQogICAgcGFydHMsaW5mbz1tb2RlbC50cmFuc2NyaWJlKGF1ZGlvLGJlYW1fc2l6ZT01LHdvcmRfdGltZXN0YW1wcz1UcnVlLGNvbmRpdGlvbl9vbl9wcmV2aW91c190ZXh0PUZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhbmd1YWdlPU5vbmUsdmFkX2ZpbHRlcj1GYWxzZSkKICAgIHNlZ21lbnRzPVtdCiAgICBmb3IgcyBpbiBwYXJ0czoKICAgICAgICB3b3Jkcz1bZGljdChzdGFydD13LnN0YXJ0LGVuZD13LmVuZCx3b3JkPXcud29yZCxwcm9iYWJpbGl0eT13LnByb2JhYmlsaXR5KSBmb3IgdyBpbiBzLndvcmRzIG9yIFtdXQogICAgICAgIGlmIHdvcmRzOgogICAgICAgICAgICBzZWdtZW50cy5hcHBlbmQoZGljdChzdGFydD1zLnN0YXJ0LGVuZD1zLmVuZCx0ZXh0PXMudGV4dCx3b3Jkcz13b3Jkcyxub19zcGVlY2hfcHJvYj1zLm5vX3NwZWVjaF9wcm9iKSkKICAgIHJlcXVpcmUoc2VnbWVudHMsJ05vIHRpbWVkIHNwZWVjaCB3YXMgZm91bmQnKQogICAgcmV0dXJuIGRpY3Qoc2VnbWVudHM9c2VnbWVudHMsbGFuZ3VhZ2U9aW5mby5sYW5ndWFnZSxkdXJhdGlvbj1sZW4oYXVkaW8pLzE2MDAwKQoKZGVmIHNhdmVfcmVzdWx0cyhyZXN1bHQsb3V0cHV0KToKICAgIG91dHB1dD1QYXRoKG91dHB1dCkKICAgIG91dHB1dC5ta2RpcihwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKICAgIHdyaXRlKG91dHB1dC8ndHJhbnNjcmlwdC5qc29uJyxyZXN1bHQpCiAgICAob3V0cHV0Lyd0cmFuc2NyaXB0LnR4dCcpLndyaXRlX3RleHQoJycuam9pbigKICAgICAgICBmIlt7c1snc3RhcnQnXTouMmZ94oCTe3NbJ2VuZCddOi4yZn1dIHtzWyd0ZXh0J10uc3RyaXAoKX1cbiIgZm9yIHMgaW4gcmVzdWx0WydzZWdtZW50cyddKSxlbmNvZGluZz0ndXRmOCcpCgppZiBfX25hbWVfXz09J19fbWFpbl9fJzoKICAgIGFwPWFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pCiAgICBhcC5hZGRfYXJndW1lbnQoJ3ZpZGVvJyx0eXBlPVBhdGgpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tcHJvamVjdC1kaXInLHR5cGU9UGF0aCxkZWZhdWx0PVBhdGguY3dkKCkpCiAgICBhcC5hZGRfYXJndW1lbnQoJy0tb3V0cHV0LWRpcicsdHlwZT1QYXRoLGRlZmF1bHQ9UGF0aC5jd2QoKSkKICAgIGE9YXAucGFyc2VfYXJncygpCiAgICB0cnk6CiAgICAgICAgcHJvamVjdChhLnByb2plY3RfZGlyLnJlc29sdmUoKSxGYWxzZSkKICAgICAgICBzYXZlX3Jlc3VsdHModHJhbnNjcmliZShsb2FkX21vZGVsKCksYS52aWRlby5yZXNvbHZlKHN0cmljdD1UcnVlKSksYS5vdXRwdXRfZGlyKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOmFwLmV4aXQoMSwnQmxvY2tlZC4gQ2hlY2sgaW50YWtlLCBsb2NhbCBzcGVlY2ggbW9kZWwgYW5kIGVwaXNvZGUgYXVkaW8uICcrc3RyKGUpKydcbicpCg==
+"""Local Whisper. No service API, model hub, VAD runtime or network fallback."""
+import os,sys,json,argparse,tempfile,subprocess
+from pathlib import Path
+from production import require, write, project, sha, read
+import numpy as np
+
+def offline(event,args):
+    if event in ('socket.connect','socket.getaddrinfo','socket.sendto','socket.bind'):
+        raise PermissionError('Network access is disabled in the transcription worker')
+    if event=='import' and args[0].split('.')[0]=='onnxruntime':
+        raise ImportError('This build excludes ONNX Runtime')
+
+def load_model():
+    sys.addaudithook(offline)
+    os.environ.update(HF_HUB_OFFLINE='1',HF_HUB_DISABLE_TELEMETRY='1',HF_HUB_DISABLE_IMPLICIT_TOKEN='1',
+                      DO_NOT_TRACK='1',TOKENIZERS_PARALLELISM='false')
+    from faster_whisper import WhisperModel
+    folder=Path(os.environ.get('SIZLECUT_MODEL',Path(__file__).resolve().parents[1]/'model'))
+    for name,digest in read(Path(__file__).with_name('model.json')).items():
+        require(sha(folder/name)==digest,'The local speech model is incomplete')
+    return WhisperModel(str(folder.resolve()),device='cpu',compute_type='default',local_files_only=True,
+                        cpu_threads=min(6,os.cpu_count() or 2))
+
+def transcribe(model,path):
+    # Decode only a local container. Never let a playlist start a network request.
+    pcm=subprocess.run(['ffmpeg','-v','error','-nostdin','-xerror','-protocol_whitelist','file',
+         '-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg','-i',str(path),
+         '-map','0:a:0','-vn','-ar','16000','-ac','1','-f','s16le','-'],
+         stdout=subprocess.PIPE,check=True).stdout
+    audio=np.frombuffer(pcm,dtype='<i2').astype(np.float32)/32768
+    require(audio.size and np.max(np.abs(audio))>.0001,'Episode audio is silent')
+    parts,info=model.transcribe(audio,beam_size=5,word_timestamps=True,condition_on_previous_text=False,
+                                language=None,vad_filter=False)
+    segments=[]
+    for s in parts:
+        words=[dict(start=w.start,end=w.end,word=w.word,probability=w.probability) for w in s.words or []]
+        if words:
+            segments.append(dict(start=s.start,end=s.end,text=s.text,words=words,no_speech_prob=s.no_speech_prob))
+    require(segments,'No timed speech was found')
+    return dict(segments=segments,language=info.language,duration=len(audio)/16000)
+
+def save_results(result,output):
+    output=Path(output)
+    output.mkdir(parents=True,exist_ok=True)
+    write(output/'transcript.json',result)
+    (output/'transcript.txt').write_text(''.join(
+        f"[{s['start']:.2f}–{s['end']:.2f}] {s['text'].strip()}\n" for s in result['segments']),encoding='utf8')
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('video',type=Path)
+    ap.add_argument('--project-dir',type=Path,default=Path.cwd())
+    ap.add_argument('--output-dir',type=Path,default=Path.cwd())
+    a=ap.parse_args()
+    try:
+        project(a.project_dir.resolve(),False)
+        save_results(transcribe(load_model(),a.video.resolve(strict=True)),a.output_dir)
+    except Exception as e:ap.exit(1,'Blocked. Check intake, local speech model and episode audio. '+str(e)+'\n')

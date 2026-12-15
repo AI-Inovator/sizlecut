@@ -1,1 +1,8 @@
-Y29uc3Qge2NvbnRleHRCcmlkZ2UsaXBjUmVuZGVyZXJ9PXJlcXVpcmUoJ2VsZWN0cm9uJyk7CmNvbnRleHRCcmlkZ2UuZXhwb3NlSW5NYWluV29ybGQoJ3NpemxlY3V0Jyx7CiAgcGljazooKT0+aXBjUmVuZGVyZXIuaW52b2tlKCdwaWNrJyksCiAgZ2VucmVzOigpPT5pcGNSZW5kZXJlci5pbnZva2UoImdlbnJlcyIpLGF1ZGlvOmNsZWFyPT5pcGNSZW5kZXJlci5pbnZva2UoImF1ZGlvIixjbGVhciksCiAgYWN0OmRhdGE9PmlwY1JlbmRlcmVyLnNlbmQoJ2FjdGlvbicsZGF0YSksCiAgc2hvdzprZXk9PmlwY1JlbmRlcmVyLnNlbmQoJ3Nob3cnLGtleSksCiAgb2JzZXJ2ZTpmbj0+e2lwY1JlbmRlcmVyLm9uKCdzdGF0ZScsKF9lLHN0YXRlKT0+Zm4oc3RhdGUpKTt9Cn0pOwo=
+const {contextBridge,ipcRenderer}=require('electron');
+contextBridge.exposeInMainWorld('sizlecut',{
+  pick:()=>ipcRenderer.invoke('pick'),
+  genres:()=>ipcRenderer.invoke("genres"),audio:clear=>ipcRenderer.invoke("audio",clear),
+  act:data=>ipcRenderer.send('action',data),
+  show:key=>ipcRenderer.send('show',key),
+  observe:fn=>{ipcRenderer.on('state',(_e,state)=>fn(state));}
+});

@@ -1,1 +1,68 @@
-IiIiQ29tcGFjdCBkZXZlbG9wZXIgY29weSBvbmx5LiBQcmVwYXJlIG9uZSBwdWJsaWMsIGRpZ2VzdC1waW5uZWQgbW9kZWwgd2l0aG91dCBhbnkgdXNlciBkYXRhLiIiIgppbXBvcnQgaGFzaGxpYixqc29uLG9zLHNodXRpbCxzc2wsc3lzLHRlbXBmaWxlLHRpbWUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdXJsbGliLnJlcXVlc3QgaW1wb3J0IFByb3h5SGFuZGxlcixIVFRQU0hhbmRsZXIsSFRUUFJlZGlyZWN0SGFuZGxlcixidWlsZF9vcGVuZXIKZnJvbSB1cmxsaWIucGFyc2UgaW1wb3J0IHVybHNwbGl0CgpQSU49J2h0dHBzOi8vaHVnZ2luZ2ZhY2UuY28vZGVlcGRtbC9mYXN0ZXItd2hpc3Blci1sYXJnZS12My10dXJiby1jdDIvcmVzb2x2ZS80ZGY5MGY3NTMyMTE0OGMzYTI5YTllMjM1MWI3ZGRmOGY1YjExNWE4L21vZGVsLmJpbicKU0laRT0xNjE3ODg0OTI5CkFMTE9XRUQ9eyd1cy5hd3MuY2RuLmhmLmNvJywnaHVnZ2luZ2ZhY2UuY28nLCdjYXMtYnJpZGdlLnhldGh1Yi5oZi5jbycsJ2Nkbi1sZnMuaHVnZ2luZ2ZhY2UuY28nLCdjZG4tbGZzLmhmLmNvJywnY2RuLWxmcy11cy0xLmhmLmNvJ30KZGVmIHNhZmUodXJsKToKICAgIHU9dXJsc3BsaXQodXJsKQogICAgaWYgdS5zY2hlbWUhPSdodHRwcycgb3IgdS5ob3N0bmFtZSBub3QgaW4gQUxMT1dFRCBvciB1LnVzZXJuYW1lIGlzIG5vdCBOb25lIG9yIHUucGFzc3dvcmQgaXMgbm90IE5vbmUgb3IgdS5wb3J0IG5vdCBpbiAoNDQzLE5vbmUpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoJ3VucmVjb2duaXplZCBtb2RlbCBob3N0JykKICAgIGlmIGFueShrIGluIHUucGF0aC5sb3dlcigpIGZvciBrIGluICgnbG9naW4nLCdhdXRoLycsJ3NpZ24taW4nLCdyZWdpc3RlcicpKTpyYWlzZSBWYWx1ZUVycm9yKCdpbnRlcmFjdGl2ZSBhY2Nlc3MnKQpjbGFzcyBQdWJsaWMoSFRUUFJlZGlyZWN0SGFuZGxlcik6CiAgICBkZWYgcmVkaXJlY3RfcmVxdWVzdChzZWxmLHJlcSxmcCxjb2RlLG1zZyxoZWFkZXJzLG5ld3VybCk6CiAgICAgICAgc2FmZShuZXd1cmwpCiAgICAgICAgcmV0dXJuIHN1cGVyKCkucmVkaXJlY3RfcmVxdWVzdChyZXEsZnAsY29kZSxtc2csaGVhZGVycyxuZXd1cmwpCmRlZiBkaWdlc3QocGF0aCk6CiAgICB3aXRoIHBhdGgub3BlbigncmInKSBhcyBmOnJldHVybiBoYXNobGliLmZpbGVfZGlnZXN0KGYsJ3NoYTI1NicpLmhleGRpZ2VzdCgpCmRlZiBwcm9ncmVzcyh0ZXh0KToKICAgIHByaW50KGpzb24uZHVtcHMoZGljdCh0eXBlPSdwcm9ncmVzcycsbWVzc2FnZT10ZXh0LG11c2ljPSdNdXNpYyBzZWxlY3Rpb24gcGVuZGluZy4nKSksZmx1c2g9VHJ1ZSkKZGVmIGZldGNoKHBhdGgsZXhwZWN0ZWQpOgogICAgc2FmZShQSU4pCiAgICAjIE5vIHByb2ZpbGUsIGJyb3dzZXIsIGNyZWRlbnRpYWxzLCBjb29raWVzLCBwYWdlIHNjcmlwdHMsIGZvcm1zIG9yIGF1dGhvcml6YXRpb24gaGFuZGxlcnMuCiAgICBwcm94eT1vcy5lbnZpcm9uLmdldCgnSFRUUFNfUFJPWFknLCcnKSBpZiBzeXMucGxhdGZvcm0hPSdkYXJ3aW4nIGVsc2UgJycKICAgIHByb3hpZXM9eydodHRwcyc6cHJveHl9IGlmIHByb3h5IGFuZCB1cmxzcGxpdChwcm94eSkudXNlcm5hbWUgaXMgTm9uZSBlbHNlIHt9CiAgICBvcD1idWlsZF9vcGVuZXIoUHJveHlIYW5kbGVyKHByb3hpZXMpLFB1YmxpYyxIVFRQU0hhbmRsZXIoY29udGV4dD1zc2wuY3JlYXRlX2RlZmF1bHRfY29udGV4dCgpKSkKICAgIHRvdGFsPTAKICAgIHN0YXJ0ZWQ9dGltZS5tb25vdG9uaWMoKQogICAgd2l0aCBvcC5vcGVuKFBJTix0aW1lb3V0PTkwKSBhcyBzcmMscGF0aC5vcGVuKCd4YicpIGFzIG91dDoKICAgICAgICBzYWZlKHNyYy51cmwpCiAgICAgICAgaWYgc3JjLnN0YXR1cyE9MjAwIG9yIHNyYy5oZWFkZXJzLmdldF9jb250ZW50X3R5cGUoKSBub3QgaW4gKCdhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nLCdhcHBsaWNhdGlvbi94LWJpbmFyeScsJ2JpbmFyeS9vY3RldC1zdHJlYW0nKToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcignbm90IGEgbW9kZWwnKQogICAgICAgIGlmIGludChzcmMuaGVhZGVycy5nZXQoJ0NvbnRlbnQtTGVuZ3RoJyxTSVpFKSkhPVNJWkU6cmFpc2UgVmFsdWVFcnJvcignd3Jvbmcgc2l6ZScpCiAgICAgICAgd2hpbGUgVHJ1ZToKICAgICAgICAgICAgYmxvY2s9c3JjLnJlYWQoNCoxMDI0KjEwMjQpCiAgICAgICAgICAgIGlmIG5vdCBibG9jazpicmVhawogICAgICAgICAgICB0b3RhbCs9bGVuKGJsb2NrKQogICAgICAgICAgICBpZiB0b3RhbD5TSVpFIG9yIHRpbWUubW9ub3RvbmljKCktc3RhcnRlZD4zNjAwOnJhaXNlIFZhbHVlRXJyb3IoJ3RyYW5zZmVyIGxpbWl0JykKICAgICAgICAgICAgb3V0LndyaXRlKGJsb2NrKQogICAgICAgICAgICBwcm9ncmVzcygnUHJlcGFyaW5nIG9uLWRldmljZSBzcGVlY2ggwrcgJytzdHIoMTAwKnRvdGFsLy9TSVpFKSsnJScpCiAgICBpZiB0b3RhbCE9U0laRSBvciBkaWdlc3QocGF0aCkhPWV4cGVjdGVkOnJhaXNlIFZhbHVlRXJyb3IoJ2luY29tcGxldGUgbW9kZWwnKQpkZWYgcHJlcGFyZShmb2xkZXIsc291cmNlKToKICAgIG1hbmlmZXN0PWpzb24ubG9hZHMoUGF0aChfX2ZpbGVfXykud2l0aF9uYW1lKCdtb2RlbC5qc29uJykucmVhZF90ZXh0KCkpCiAgICBmb2xkZXIubWtkaXIobW9kZT0wbzcwMCxwYXJlbnRzPVRydWUsZXhpc3Rfb2s9VHJ1ZSkKICAgIGlmIGZvbGRlci5pc19zeW1saW5rKCk6cmFpc2UgVmFsdWVFcnJvcigndW5zYWZlIHN0b3JhZ2UnKQogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoZGlyPWZvbGRlcikgYXMgdG1wOgogICAgICAgIGZvciBuYW1lLGV4cGVjdGVkIGluIG1hbmlmZXN0Lml0ZW1zKCk6CiAgICAgICAgICAgIGRzdD1mb2xkZXIvbmFtZQogICAgICAgICAgICBpZiBkc3QuaXNfc3ltbGluaygpOnJhaXNlIFZhbHVlRXJyb3IoJ3Vuc2FmZSBjYWNoZScpCiAgICAgICAgICAgIGlmIGRzdC5pc19maWxlKCkgYW5kIGRpZ2VzdChkc3QpPT1leHBlY3RlZDpjb250aW51ZQogICAgICAgICAgICB0ZW1wPVBhdGgodG1wKS9uYW1lCiAgICAgICAgICAgIGlmIG5hbWU9PSdtb2RlbC5iaW4nOgogICAgICAgICAgICAgICAgcHJvZ3Jlc3MoJ1ByZXBhcmluZyBvbi1kZXZpY2Ugc3BlZWNoIMK3IDEuNjIgR0Igb24gZmlyc3QgdXNlJykKICAgICAgICAgICAgICAgIGZldGNoKHRlbXAsZXhwZWN0ZWQpCiAgICAgICAgICAgIGVsc2U6c2h1dGlsLmNvcHlmaWxlKHNvdXJjZS9uYW1lLHRlbXApCiAgICAgICAgICAgIGlmIGRpZ2VzdCh0ZW1wKSE9ZXhwZWN0ZWQ6cmFpc2UgVmFsdWVFcnJvcignaW5jb3JyZWN0IG1vZGVsIGZpbGUnKQogICAgICAgICAgICBvcy5yZXBsYWNlKHRlbXAsZHN0KQpkZWYgbWFpbigpOgogICAgdHJ5OgogICAgICAgIG9zLnVtYXNrKDBvMDc3KQogICAgICAgIHByZXBhcmUoUGF0aChvcy5lbnZpcm9uWydTSVpMRUNVVF9NT0RFTCddKSxQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1syXS8nbW9kZWwnKQogICAgICAgIHByaW50KGpzb24uZHVtcHMoZGljdCh0eXBlPSdoZWFsdGh5JykpLGZsdXNoPVRydWUpCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHByaW50KGpzb24uZHVtcHMoZGljdCh0eXBlPSdibG9ja2VkJyxtZXNzYWdlPSdUaGUgbG9jYWwgc3BlZWNoIG1vZGVsIGNvdWxkIG5vdCBiZSB2ZXJpZmllZC4gTm8gZXBpc29kZSBkYXRhIHdhcyBzZW50LicpKSxmbHVzaD1UcnVlKQogICAgICAgIHJldHVybiAxCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOnN5cy5leGl0KG1haW4oKSkK
+"""Compact developer copy only. Prepare one public, digest-pinned model without any user data."""
+import hashlib,json,os,shutil,ssl,sys,tempfile,time
+from pathlib import Path
+from urllib.request import ProxyHandler,HTTPSHandler,HTTPRedirectHandler,build_opener
+from urllib.parse import urlsplit
+
+PIN='https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/model.bin'
+SIZE=1617884929
+ALLOWED={'us.aws.cdn.hf.co','huggingface.co','cas-bridge.xethub.hf.co','cdn-lfs.huggingface.co','cdn-lfs.hf.co','cdn-lfs-us-1.hf.co'}
+def safe(url):
+    u=urlsplit(url)
+    if u.scheme!='https' or u.hostname not in ALLOWED or u.username is not None or u.password is not None or u.port not in (443,None):
+        raise ValueError('unrecognized model host')
+    if any(k in u.path.lower() for k in ('login','auth/','sign-in','register')):raise ValueError('interactive access')
+class Public(HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        safe(newurl)
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+def digest(path):
+    with path.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+def progress(text):
+    print(json.dumps(dict(type='progress',message=text,music='Music selection pending.')),flush=True)
+def fetch(path,expected):
+    safe(PIN)
+    # No profile, browser, credentials, cookies, page scripts, forms or authorization handlers.
+    proxy=os.environ.get('HTTPS_PROXY','') if sys.platform!='darwin' else ''
+    proxies={'https':proxy} if proxy and urlsplit(proxy).username is None else {}
+    op=build_opener(ProxyHandler(proxies),Public,HTTPSHandler(context=ssl.create_default_context()))
+    total=0
+    started=time.monotonic()
+    with op.open(PIN,timeout=90) as src,path.open('xb') as out:
+        safe(src.url)
+        if src.status!=200 or src.headers.get_content_type() not in ('application/octet-stream','application/x-binary','binary/octet-stream'):
+            raise ValueError('not a model')
+        if int(src.headers.get('Content-Length',SIZE))!=SIZE:raise ValueError('wrong size')
+        while True:
+            block=src.read(4*1024*1024)
+            if not block:break
+            total+=len(block)
+            if total>SIZE or time.monotonic()-started>3600:raise ValueError('transfer limit')
+            out.write(block)
+            progress('Preparing on-device speech · '+str(100*total//SIZE)+'%')
+    if total!=SIZE or digest(path)!=expected:raise ValueError('incomplete model')
+def prepare(folder,source):
+    manifest=json.loads(Path(__file__).with_name('model.json').read_text())
+    folder.mkdir(mode=0o700,parents=True,exist_ok=True)
+    if folder.is_symlink():raise ValueError('unsafe storage')
+    with tempfile.TemporaryDirectory(dir=folder) as tmp:
+        for name,expected in manifest.items():
+            dst=folder/name
+            if dst.is_symlink():raise ValueError('unsafe cache')
+            if dst.is_file() and digest(dst)==expected:continue
+            temp=Path(tmp)/name
+            if name=='model.bin':
+                progress('Preparing on-device speech · 1.62 GB on first use')
+                fetch(temp,expected)
+            else:shutil.copyfile(source/name,temp)
+            if digest(temp)!=expected:raise ValueError('incorrect model file')
+            os.replace(temp,dst)
+def main():
+    try:
+        os.umask(0o077)
+        prepare(Path(os.environ['SIZLECUT_MODEL']),Path(__file__).resolve().parents[2]/'model')
+        print(json.dumps(dict(type='healthy')),flush=True)
+    except Exception:
+        print(json.dumps(dict(type='blocked',message='The local speech model could not be verified. No episode data was sent.')),flush=True)
+        return 1
+if __name__=='__main__':sys.exit(main())

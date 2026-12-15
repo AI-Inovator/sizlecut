@@ -1,1 +1,12 @@
-ewogICJuYW1lIjogInNpemxlY3V0IiwKICAidmVyc2lvbiI6ICIzLjAuMCIsCiAgInByb2R1Y3ROYW1lIjogIlNpemxlY3V0IiwKICAicHJpdmF0ZSI6IHRydWUsCiAgImRlc2NyaXB0aW9uIjogIk9uLWRldmljZSBoaWdobGlnaHQgcmVlbHMgZm9yIE1hYyIsCiAgIm1haW4iOiAibWFpbi5janMiLAogICJzY3JpcHRzIjogewogICAgImJ1aWxkIjogInB5dGhvbjMgLi4vdG9vbHMvYnVpbGQucHkiLAogICAgInRlc3QiOiAibm9kZSAtLXRlc3QgLi4vdGVzdHMvZGVza3RvcC5janMiCiAgfQp9Cg==
+{
+  "name": "sizlecut",
+  "version": "3.0.0",
+  "productName": "Sizlecut",
+  "private": true,
+  "description": "On-device highlight reels for Mac",
+  "main": "main.cjs",
+  "scripts": {
+    "build": "python3 ../tools/build.py",
+    "test": "node --test ../tests/desktop.cjs"
+  }
+}

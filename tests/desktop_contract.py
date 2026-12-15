@@ -1,1 +1,48 @@
-IiIiUG9zaXRpdmUgYW5kIGFkdmVyc2FyaWFsIGZpeHR1cmVzIGZvciB0aGUgZGVza3RvcCBjb250cmFjdC4gTm8gbGl2ZSByaWdodHMgZGVjaXNpb25zLiIiIgpmcm9tIHJlZ3Jlc3Npb24gaW1wb3J0ICoKaW1wb3J0IGZlZWRiYWNrLHJpZ2h0cyxlbmdpbmUsZWRpdG9yCmRlZiBncmFudHMoKToKICAgIGNhc2VzPVsKICAgICgnTWl4a2l0JywnTWl4a2l0IEZyZWUgTGljZW5zZScsJ1N0b2NrIE11c2ljIEZyZWUgTGljZW5zZS4gRWRpdCBmb3IgY29tbWVyY2lhbCBwcm9qZWN0cywgWW91VHViZSBhbmQgc29jaWFsIG1lZGlhLiBObyBhdHRyaWJ1dGlvbiByZXF1aXJlZC4nLCcvbGljZW5zZS8nKSwKICAgICgnUGl4YWJheSBNdXNpYycsJ1BpeGFiYXkgQ29udGVudCBMaWNlbnNlJywnQ29udGVudCBMaWNlbnNlIHdvcmxkd2lkZSByb3lhbHR5LWZyZWUgcmlnaHQgdG8gZG93bmxvYWQsIHVzZSwgY29weSwgbW9kaWZ5IG9yIGFkYXB0IHRoZSBDb250ZW50IGZvciBjb21tZXJjaWFsIG9yIG5vbi1jb21tZXJjaWFsIHB1cnBvc2VzLiBDYW5ub3Qgc2VsbCBvciBkaXN0cmlidXRlIGFsb25lLiBDb21iaW5hdGlvbiBvZiBpbWFnZXMsIHZpZGVvcywgYXVkaW8gaXMgbm90IFN0YW5kYWxvbmUuJywnL3NlcnZpY2UvdGVybXMvJyksCiAgICAoJ1N0cmVhbUJlYXRzJywnU3RyZWFtQmVhdHMgTGljZW5zZScsJ1N0cmVhbUJlYXRzIHBlcnBldHVhbCBjb21tZXJjaWFsIHZpZGVvIGxpY2Vuc2UuIEVkaXQgYW5kIG1vbmV0aXplIHZpZGVvcyBvbiBZb3VUdWJlIGFuZCBJbnN0YWdyYW0uIE5vIGF0dHJpYnV0aW9uIHJlcXVpcmVkLicsJy9saWNlbnNpbmcvJyksCiAgICAoJ09wZW4gTXVzaWMgQXJjaGl2ZScsJ1B1YmxpYyBEb21haW4nLCdSZWNvcmRpbmcgYW5kIGNvbXBvc2l0aW9uIGluIHB1YmxpYyBkb21haW4gd29ybGR3aWRlLicsJy9vbmUnKSwKICAgICgnRnJlZSBNdXNpYyBBcmNoaXZlJywnQ0MwIDEuMCcsJ0NDMCAxLjAnLCcvb25lJyksCiAgICAqWygnRnJlZSBTdG9jayBNdXNpYycsJ0NDIEJZICcrdiwnQ0MgQlkgJyt2LCcvb25lJykgZm9yIHYgaW4gKCcyLjAnLCcyLjUnLCczLjAnLCc0LjAnKV1dCiAgICBmb3Igc291cmNlLGtpbmQsdGVybXMsdXJsIGluIGNhc2VzOgogICAgICAgIHJvdz1nYXRlLnVzYWJsZV9jYXRhbG9nKClbc291cmNlXQogICAgICAgIGJhc2U9J2h0dHBzOi8vJytyb3dbJ2RvbWFpbiddCiAgICAgICAgdGl0bGU9J0EgdmVyeSBsb25nIHJlY29yZGluZyB0aXRsZSB0aGF0IHdpbGwgbm90IGZpdCBvbiBhIHNtYWxsIGNhcmQgYnV0IGlzIHN0aWxsIGVsaWdpYmxlJwogICAgICAgIGl0ZW09ZGljdChzb3VyY2U9c291cmNlLGxpY2Vuc2U9a2luZCx0aXRsZT10aXRsZSxhcnRpc3Q9J0FydGlzdCcsb2JzZXJ2YXRpb249dGl0bGUrJyBieSBBcnRpc3QgTGljZW5zZTogJytraW5kLAogICAgICAgICAgICB0ZXJtcz10ZXJtcyxjcmVkaXQ9dGl0bGUrJyBieSBBcnRpc3QnLHRyYW5zcG9ydD0nZGlyZWN0JyBpZiByb3dbJ3RpZXInXT09MSBlbHNlICdicm93c2VyLWRvd25sb2FkJywKICAgICAgICAgICAgcm91dGU9cm93Wydyb3V0ZSddLHBhZ2U9YmFzZSsnL3NvbmcnLGZpbGVfdXJsPWJhc2UrJy9zb25nLm1wMycsdGVybXNfdXJsPWJhc2UrdXJsLHNoYTI1Nj0nYScqNjQpCiAgICAgICAgdGV4dD1yaWdodHMubGljZW5zZV90ZXh0KGl0ZW0sJzIwMjYtMTItMTQnKQogICAgICAgIGdhdGUuZG9jdW1lbnRlZF9saWNlbnNlKHRleHQsJ2FnZW50Jyx0aXRsZSxpdGVtWydzaGEyNTYnXSkKICAgICAgICBmb3IgZGVueSBpbiAoJ0NDIEJZLU5DJywnQ0MgQlktU0EnLCdDQyBCWS1ORCcsJ25vIGVkaXRpbmcnLCdubyB0cmltbWluZycsJ0NvbnRlbnQgSUQgcmVnaXN0ZXJlZCcsJ25vIGNvbW1lcmNpYWwgdXNlJywnbm90IGZvciBjb21tZXJjaWFsIHVzZScsJ2NvbW1lcmNpYWwgdXNlIGlzIG5vdCBhbGxvd2VkJywnbm90IGxpY2Vuc2VkIGZvciBJbnN0YWdyYW0nKToKICAgICAgICAgICAgYmxvY2tlZChyaWdodHMuYXNzZXNzLGRpY3QoaXRlbSx0ZXJtcz10ZXJtcysnICcrZGVueSkpCiAgICAgICAgYmxvY2tlZChyaWdodHMuYXNzZXNzLGRpY3QoaXRlbSx0ZXJtcz0nRnJlZScpKQogICAgICAgIGJsb2NrZWQocmlnaHRzLmFzc2VzcyxkaWN0KGl0ZW0sb2JzZXJ2YXRpb249J0ZyZWUnKSkKICAgICAgICBibG9ja2VkKHJpZ2h0cy5hc3Nlc3MsZGljdChpdGVtLHRlcm1zX3VybD0naHR0cHM6Ly9leGFtcGxlLm9yZy9vdGhlcicpKQogICAgICAgIGJsb2NrZWQocmlnaHRzLmFzc2VzcyxkaWN0KGl0ZW0sY3JlZGVudGlhbHM9VHJ1ZSxyb3V0ZT0nYmxvY2tlZCcpKQogICAgICAgIHByaW50KCdQQVNTJyxraW5kLCdwb3NpdGl2ZSBhbmQgbmVnYXRpdmUgZXZpZGVuY2UnKQpkZWYgY29udHJvbHMoKToKICAgIGFzc2VydCBmZWVkYmFjay5sZW5ndGgoJ1VzZSB0aGUgdHdvLW1pbnV0ZSBkZWZhdWx0JykgaXMgTm9uZQogICAgZm9yIHQgaW4gKCcxOjMwJywnOTAgc2Vjb25kcycsJzEuNSBtaW51dGVzJywnOTAnKTphc3NlcnQgZmVlZGJhY2subGVuZ3RoKHQpPT05MAogICAgZm9yIGludmFsaWQgaW4gKCcnLCdzdXJlJywnZGVmYXVsdCcsJy0xJywnNzo2MCcpOmJsb2NrZWQoZmVlZGJhY2subGVuZ3RoLGludmFsaWQpCiAgICBmb3Igb2xkIGluICgnZGVza3RvcCcsJ2RlZmF1bHRlZCcsJ2Fza2VkJyk6CiAgICAgICAgYmxvY2tlZChwcm9kLmludGFrZSxkaWN0KG1vZGU9J2Rlc2t0b3AnLHRhcmdldF9kdXJhdGlvbl9zPTEyMCx0YXJnZXRfZHVyYXRpb25fc291cmNlPW9sZCxxdWVzdGlvbj1Ob25lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvd25lcl90dXJuPU5vbmUscnVuX2lkPSdhJyxpbnB1dF9zZXQ9J2InLGludGFrZV9hdWRpbz1bXSkpCiAgICBwcmVmcz17fQogICAgZmVlZGJhY2suc3RlZXIocHJlZnMse30sJ01vcmUgdXBiZWF0LCBmYXN0ZXIsIGxlc3MgY29ycG9yYXRlLCBlbGVjdHJvIGFuZCBjb3VudHJ5JyxkaWN0KGhhc2g9J2EnLHBhdGg9J2InLGJwbT0xMTApKQogICAgYXNzZXJ0IHByZWZzWydkaXJlY3Rpb25zJ109PVsnbW9yZSB1cGJlYXQgZGFuY2UnXSBhbmQgcHJlZnNbJ3N0eWxlcyddPT1bJ2NvdW50cnknLCdlbGVjdHJvJ10KICAgIGFzc2VydCBwcmVmc1sncmVsYXRpdmVfdGVtcG8nXVsnZGlyZWN0aW9uJ109PSdmYXN0ZXInIGFuZCAnY29ycG9yYXRlJyBpbiBwcmVmc1snYXZvaWQnXQogICAgZm9yIHQgaW4gKCdpbmNyZWFzZSB0aGUgdGVtcG8nLCdzcGVlZCBpdCB1cCcsJ3Nsb3cgaXQgZG93bicsJ3Nsb3dlcicpOgogICAgICAgIGZlZWRiYWNrLnN0ZWVyKHByZWZzLHt9LHQsZGljdChoYXNoPSdhJyxwYXRoPSdiJyxicG09MTEwKSkKICAgICAgICBhc3NlcnQgcHJlZnNbJ3JlbGF0aXZlX3RlbXBvJ11bJ2RpcmVjdGlvbiddPT0oJ3Nsb3dlcicgaWYgJ3Nsb3cnIGluIHQgZWxzZSAnZmFzdGVyJykKICAgIGFzc2VydCBmZWVkYmFjay5wbGFjZW1lbnQoe30sJ3N0YXJ0IGF0IDA6MTgsIHB1dCB0aGUgcGVhayBvbiB0aGUgcmV2ZWFsIGF0IDA6NDIsIHNraXAgMDowOCB0aHJvdWdoIDA6MTInLHt9KT09ZGljdCgKICAgICAgICBtdXNpY19zdGFydF9mb3JjZWQ9MTgsdGFyZ2V0X3BlYWtfcz00MixleGNsdWRlZF9zZWN0aW9ucz1bWzgsMTJdXSkKICAgIHByaW50KCdQQVNTIGNsb3NlZCBpbnRha2UsIGNhbm9uaWNhbCBwcm9maWxlcywgcmVsYXRpdmUgdGVtcG8gYW5kIHBsYWNlbWVudCBwaHJhc2VzJykKICAgIGM9ZGljdChzb3VyY2U9J2VwaXNvZGUnLHRyYW5zY3JpcHQ9J3QnLGxvPTAsaGk9OTAscXVvdGU9J3EnLHdoeT0nYScsbGVhZD0uMix0YWlsPS4yLHNjb3JlPTEpCiAgICBhc3NlcnQgZWRpdG9yLmxheW91dChbYyxjXSlbMV09PTE3NyBhbmQgZWRpdG9yLmxheW91dChbZGljdChjLHRhaWw9LjAyKSxjXSlbMl09PVsxXQogICAgcHJpbnQoJ1BBU1Mgc2lsZW5jZSBoYW5kbGVzIGFuZCBjbGVhbiBzcG9rZW4gam9pbicpCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOmdyYW50cygpO2NvbnRyb2xzKCkK
+"""Positive and adversarial fixtures for the desktop contract. No live rights decisions."""
+from regression import *
+import feedback,rights,engine,editor
+def grants():
+    cases=[
+    ('Mixkit','Mixkit Free License','Stock Music Free License. Edit for commercial projects, YouTube and social media. No attribution required.','/license/'),
+    ('Pixabay Music','Pixabay Content License','Content License worldwide royalty-free right to download, use, copy, modify or adapt the Content for commercial or non-commercial purposes. Cannot sell or distribute alone. Combination of images, videos, audio is not Standalone.','/service/terms/'),
+    ('StreamBeats','StreamBeats License','StreamBeats perpetual commercial video license. Edit and monetize videos on YouTube and Instagram. No attribution required.','/licensing/'),
+    ('Open Music Archive','Public Domain','Recording and composition in public domain worldwide.','/one'),
+    ('Free Music Archive','CC0 1.0','CC0 1.0','/one'),
+    *[('Free Stock Music','CC BY '+v,'CC BY '+v,'/one') for v in ('2.0','2.5','3.0','4.0')]]
+    for source,kind,terms,url in cases:
+        row=gate.usable_catalog()[source]
+        base='https://'+row['domain']
+        title='A very long recording title that will not fit on a small card but is still eligible'
+        item=dict(source=source,license=kind,title=title,artist='Artist',observation=title+' by Artist License: '+kind,
+            terms=terms,credit=title+' by Artist',transport='direct' if row['tier']==1 else 'browser-download',
+            route=row['route'],page=base+'/song',file_url=base+'/song.mp3',terms_url=base+url,sha256='a'*64)
+        text=rights.license_text(item,'2026-12-14')
+        gate.documented_license(text,'agent',title,item['sha256'])
+        for deny in ('CC BY-NC','CC BY-SA','CC BY-ND','no editing','no trimming','Content ID registered','no commercial use','not for commercial use','commercial use is not allowed','not licensed for Instagram'):
+            blocked(rights.assess,dict(item,terms=terms+' '+deny))
+        blocked(rights.assess,dict(item,terms='Free'))
+        blocked(rights.assess,dict(item,observation='Free'))
+        blocked(rights.assess,dict(item,terms_url='https://example.org/other'))
+        blocked(rights.assess,dict(item,credentials=True,route='blocked'))
+        print('PASS',kind,'positive and negative evidence')
+def controls():
+    assert feedback.length('Use the two-minute default') is None
+    for t in ('1:30','90 seconds','1.5 minutes','90'):assert feedback.length(t)==90
+    for invalid in ('','sure','default','-1','7:60'):blocked(feedback.length,invalid)
+    for old in ('desktop','defaulted','asked'):
+        blocked(prod.intake,dict(mode='desktop',target_duration_s=120,target_duration_source=old,question=None,
+                                 owner_turn=None,run_id='a',input_set='b',intake_audio=[]))
+    prefs={}
+    feedback.steer(prefs,{},'More upbeat, faster, less corporate, electro and country',dict(hash='a',path='b',bpm=110))
+    assert prefs['directions']==['more upbeat dance'] and prefs['styles']==['country','electro']
+    assert prefs['relative_tempo']['direction']=='faster' and 'corporate' in prefs['avoid']
+    for t in ('increase the tempo','speed it up','slow it down','slower'):
+        feedback.steer(prefs,{},t,dict(hash='a',path='b',bpm=110))
+        assert prefs['relative_tempo']['direction']==('slower' if 'slow' in t else 'faster')
+    assert feedback.placement({},'start at 0:18, put the peak on the reveal at 0:42, skip 0:08 through 0:12',{})==dict(
+        music_start_forced=18,target_peak_s=42,excluded_sections=[[8,12]])
+    print('PASS closed intake, canonical profiles, relative tempo and placement phrases')
+    c=dict(source='episode',transcript='t',lo=0,hi=90,quote='q',why='a',lead=.2,tail=.2,score=1)
+    assert editor.layout([c,c])[1]==177 and editor.layout([dict(c,tail=.02),c])[2]==[1]
+    print('PASS silence handles and clean spoken join')
+if __name__=='__main__':grants();controls()

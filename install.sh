@@ -1,1 +1,14 @@
-IyEvYmluL2Jhc2gKIyBPcHRpb25hbCBhZ2VudCBtaXJyb3JzIG9ubHkuIEZpbmRlciBpbnN0YWxsYXRpb24gb2YgdGhlIE1hYyBhcHAgbmV2ZXIgcnVucyB0aGlzLgpzZXQgLWV1byBwaXBlZmFpbAp1bWFzayAwNzcKWyAiJCh1bmFtZSAtcykiID0gRGFyd2luIF0gfHwgeyBlY2hvICdUaGUgb3B0aW9uYWwgYWdlbnQgaW5zdGFsbGF0aW9uIHJlcXVpcmVzIGEgTWFjLicgPiYyOyBleGl0IDE7IH0KUk9PVD0iJChjZCAiJChkaXJuYW1lICIke0JBU0hfU09VUkNFWzBdfSIpIiAmJiBwd2QgLVApIgpmb3IgYXBwIGluICIvQXBwbGljYXRpb25zL1NpemxlY3V0LmFwcCIgIiRIT01FL0FwcGxpY2F0aW9ucy9TaXpsZWN1dC5hcHAiICIkUk9PVC9TaXpsZWN1dC5hcHAiICIkUk9PVC9kaXN0L1NpemxlY3V0LmFwcCI7IGRvCiAgcmVzPSIkYXBwL0NvbnRlbnRzL1Jlc291cmNlcyIKICBpZiBbIC14ICIkcmVzL3B5dGhvbi9iaW4vcHl0aG9uMy4xMiIgXTsgdGhlbgogICAgZXhlYyAiJHJlcy9weXRob24vYmluL3B5dGhvbjMuMTIiIC1JIC1CICIkUk9PVC90b29scy9taXJyb3IucHkiICIkcmVzIgogIGZpCmRvbmUKZWNobyAiTm8gbWF0Y2hpbmcgU2l6bGVjdXQgYXBwIHJ1bnRpbWUgd2FzIGZvdW5kLiBCb3RoIGV4aXN0aW5nIGFnZW50IGNvcGllcyB3ZXJlIGxlZnQgdW5jaGFuZ2VkLiIgPiYyCmV4aXQgMQo=
+#!/bin/bash
+# Optional agent mirrors only. Finder installation of the Mac app never runs this.
+set -euo pipefail
+umask 077
+[ "$(uname -s)" = Darwin ] || { echo 'The optional agent installation requires a Mac.' >&2; exit 1; }
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+for app in "/Applications/Sizlecut.app" "$HOME/Applications/Sizlecut.app" "$ROOT/Sizlecut.app" "$ROOT/dist/Sizlecut.app"; do
+  res="$app/Contents/Resources"
+  if [ -x "$res/python/bin/python3.12" ]; then
+    exec "$res/python/bin/python3.12" -I -B "$ROOT/tools/mirror.py" "$res"
+  fi
+done
+echo "No matching Sizlecut app runtime was found. Both existing agent copies were left unchanged." >&2
+exit 1

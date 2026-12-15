@@ -1,1 +1,25 @@
-Ly8gUnVuIGFmdGVyIHRlc3RzL3ZhcmlhdGlvbi5weSBhZ2FpbnN0IGl0cyBwcml2YXRlIGZpeHR1cmUgZGlyZWN0b3J5Lgpjb25zdCBmcz1yZXF1aXJlKCdub2RlOmZzJykscGF0aD1yZXF1aXJlKCdub2RlOnBhdGgnKSxhc3NlcnQ9cmVxdWlyZSgnbm9kZTphc3NlcnQvc3RyaWN0Jyk7CmNvbnN0IHtleGVjRmlsZVN5bmN9PXJlcXVpcmUoJ25vZGU6Y2hpbGRfcHJvY2VzcycpOwpjb25zdCBSPXBhdGgucmVzb2x2ZShfX2Rpcm5hbWUsJy4uL1NpemxlY3V0LmFwcC9Db250ZW50cy9SZXNvdXJjZXMnKTsKY29uc3QgbT1yZXF1aXJlKHBhdGguam9pbihSLCdhcHAvbWVkaWEuY2pzJykpOwpjb25zdCByb290PXBhdGgucmVzb2x2ZShwcm9jZXNzLmFyZ3ZbMl0sJ1Byb2R1Y3Rpb25zJyk7CmFzeW5jIGZ1bmN0aW9uIGxhdW5jaChzY3JpcHQsZGF0YSl7CiBjb25zdCByYXc9ZXhlY0ZpbGVTeW5jKCdweXRob24zJyxbcGF0aC5qb2luKFIsJ2VuZ2luZS9zY3JpcHRzJyxzY3JpcHQrJy5weScpXSx7Y3dkOnJvb3QsaW5wdXQ6SlNPTi5zdHJpbmdpZnkoZGF0YSksZW5jb2Rpbmc6J3V0ZjgnLG1heEJ1ZmZlcjo1MDAwMDAwMH0pOwogcmV0dXJuIEpTT04ucGFyc2UocmF3LnRyaW0oKS5zcGxpdCgnXG4nKS5wb3AoKSk7Cn0KKGFzeW5jKCk9PnsKIGNvbnN0IGU9YXdhaXQgbGF1bmNoKCdlbmdpbmUnLHtyb290LGFjdGlvbjoncmVzdW1lJ30pO2Fzc2VydC5lcXVhbChlLnR5cGUsJ3JldmlldycpOwogY29uc3QgZD1hd2FpdCByZXF1aXJlKHBhdGguam9pbihSLCdhcHAvY2hlY2suY2pzJykpLnJlbGVhc2Uocm9vdCxlLmRpcmVjdG9yeSk7CiBkZWxldGUgZS5kaXJlY3Rvcnk7CiBhd2FpdCBtLmRlY29yYXRlKHJvb3QsZSxkLGxhdW5jaCk7CiBhc3NlcnQoZS5saWJyYXJ5Lmxlbmd0aD09PTIgJiYgZS5saWJyYXJ5LmZpbmQocj0+ci5pZD09PWUua2V5KS50aHVtYi5zdGFydHNXaXRoKCdkYXRhOmltYWdlL2pwZWcnKSk7CiBhc3NlcnQoZS53YXZlLmxlbmd0aD09PTQwOTYmJmUud2F2ZS5zb21lKHY9PnY+MCkpOwogYXNzZXJ0KGUuc3RyaXBzLmxlbmd0aD09PWUuY2xpcHMubGVuZ3RoJiZlLnN0cmlwcy5ldmVyeSh2PT52LnN0YXJ0c1dpdGgoJ2RhdGE6aW1hZ2UvanBlZycpKSk7CiBmb3IoY29uc3QgdXJsIG9mIFtlLnNvbmcsZS5tZWRpYVswXS51cmwsLi4uT2JqZWN0LnZhbHVlcyhlLnZpZGVvcykubWFwKHY9PnYudXJsKV0pewogICBjb25zdCByPW0uc3RyZWFtKG5ldyBSZXF1ZXN0KHVybCx7aGVhZGVyczp7UmFuZ2U6J2J5dGVzPTAtMTUnfX0pKTsKICAgYXNzZXJ0LmVxdWFsKHIuc3RhdHVzLDIwNik7YXNzZXJ0LmVxdWFsKChhd2FpdCByLmFycmF5QnVmZmVyKCkpLmJ5dGVMZW5ndGgsMTYpOwogfQogYXNzZXJ0KCFKU09OLnN0cmluZ2lmeShlKS5pbmNsdWRlcyhyb290KSk7CiBjb25zb2xlLmxvZygnUEFTUyBwYWNrYWdlZCBtb25pdG9yICsgcmVsZWFzZSBndWFyZCArIHJlbmRlcmVyIHBheWxvYWQsIGF1ZGlvLCB0d28gdmVyaWZpZWQgdmlkZW9zLCBzb3VyY2UgcmFuZ2UgcGxheWJhY2sgYW5kIGxpYnJhcnkgdGh1bWJuYWlsJyk7Cn0pKCkuY2F0Y2goZT0+e2NvbnNvbGUuZXJyb3IoZSk7cHJvY2Vzcy5leGl0KDEpfSk7Cg==
+// Run after tests/variation.py against its private fixture directory.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {execFileSync}=require('node:child_process');
+const R=path.resolve(__dirname,'../Sizlecut.app/Contents/Resources');
+const m=require(path.join(R,'app/media.cjs'));
+const root=path.resolve(process.argv[2],'Productions');
+async function launch(script,data){
+ const raw=execFileSync('python3',[path.join(R,'engine/scripts',script+'.py')],{cwd:root,input:JSON.stringify(data),encoding:'utf8',maxBuffer:50000000});
+ return JSON.parse(raw.trim().split('\n').pop());
+}
+(async()=>{
+ const e=await launch('engine',{root,action:'resume'});assert.equal(e.type,'review');
+ const d=await require(path.join(R,'app/check.cjs')).release(root,e.directory);
+ delete e.directory;
+ await m.decorate(root,e,d,launch);
+ assert(e.library.length===2 && e.library.find(r=>r.id===e.key).thumb.startsWith('data:image/jpeg'));
+ assert(e.wave.length===4096&&e.wave.some(v=>v>0));
+ assert(e.strips.length===e.clips.length&&e.strips.every(v=>v.startsWith('data:image/jpeg')));
+ for(const url of [e.song,e.media[0].url,...Object.values(e.videos).map(v=>v.url)]){
+   const r=m.stream(new Request(url,{headers:{Range:'bytes=0-15'}}));
+   assert.equal(r.status,206);assert.equal((await r.arrayBuffer()).byteLength,16);
+ }
+ assert(!JSON.stringify(e).includes(root));
+ console.log('PASS packaged monitor + release guard + renderer payload, audio, two verified videos, source range playback and library thumbnail');
+})().catch(e=>{console.error(e);process.exit(1)});

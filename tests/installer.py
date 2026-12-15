@@ -1,1 +1,61 @@
-IiIiRXhlcmNpc2UgdGhlIG9wdGlvbmFsIHR3by1jb3B5IGluc3RhbGwgd2l0aCBpc29sYXRlZCBmb2xkZXJzIGFuZCBpbmplY3RlZCBmYWlsdXJlcy4iIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBvcyxzeXMsdGVtcGZpbGUsc2h1dGlsLHN1YnByb2Nlc3MKUk9PVD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpzeXMucGF0aC5pbnNlcnQoMCxzdHIoUk9PVC8ndG9vbHMnKSkKaW1wb3J0IG1pcnJvcgpkZWYgZmFpbChmKToKICAgIHRyeTpmKCkKICAgIGV4Y2VwdCAoVmFsdWVFcnJvcixSdW50aW1lRXJyb3IsT1NFcnJvcik6cmV0dXJuCiAgICByYWlzZSBBc3NlcnRpb25FcnJvcignZXhwZWN0ZWQgZmFpbHVyZScpCmRlZiBtYWluKCk6CiAgICBzdWJwcm9jZXNzLnJ1bihbJy9iaW4vYmFzaCcsJy1uJyxST09ULydpbnN0YWxsLnNoJ10sY2hlY2s9VHJ1ZSkKICAgIGNvZGU9KFJPT1QvJ2luc3RhbGwuc2gnKS5yZWFkX3RleHQoKQogICAgYXNzZXJ0IGFsbCh4IG5vdCBpbiBjb2RlIGZvciB4IGluICgnYnJldyAnLCdzdWRvICcsJ3BpcCAnLCdjdXJsICcsJ3JtIC0nKSkKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0iVGVzdCB1c2VyJ3MgTWFjICIpIGFzIHQ6CiAgICAgICAgaG9tZT1QYXRoKHQpCiAgICAgICAgcj1ob21lLydTaXpsZWN1dC5hcHAvQ29udGVudHMvUmVzb3VyY2VzJwogICAgICAgIGZvciBmb2xkZXIgaW4gKCdzY3JpcHRzJywncmVmZXJlbmNlcycpOgogICAgICAgICAgICBzaHV0aWwuY29weXRyZWUoUk9PVC9mb2xkZXIsci8nZW5naW5lJy9mb2xkZXIpCiAgICAgICAgdGFyZ2V0cz1baG9tZS9kLydza2lsbHMvc2l6bGVjdXQnIGZvciBkIGluICgnLmNsYXVkZScsJy5hZ2VudHMnKV0KICAgICAgICBkZWYgY2hlY2soc3RhZ2UpOgogICAgICAgICAgICBhc3NlcnQgb3MuYWNjZXNzKHN0YWdlLydydW50aW1lJyxvcy5YX09LKQogICAgICAgICAgICBzdWJwcm9jZXNzLnJ1bihbJy9iaW4vYmFzaCcsJy1uJyxzdGFnZS8ncnVudGltZSddLGNoZWNrPVRydWUpCiAgICAgICAgICAgIGFzc2VydCBhbGwoKHN0YWdlL2YpLmlzX2ZpbGUoKSBmb3IgZiBpbiBtaXJyb3IuZmlsZXMoUk9PVCkpCiAgICAgICAgbWlycm9yLmRlcGxveShob21lLHIsY2hlY2spCiAgICAgICAgYXNzZXJ0IGFsbCgocC8nU0tJTEwubWQnKS5pc19maWxlKCkgZm9yIHAgaW4gdGFyZ2V0cykKICAgICAgICBtaXJyb3IuZGVwbG95KGhvbWUscixjaGVjaykKICAgICAgICBhc3NlcnQgYWxsKG5vdCBsaXN0KHAucGFyZW50Lmdsb2IoJy5zaXpsZWN1dC0qJykpIGZvciBwIGluIHRhcmdldHMpCiAgICAgICAgcHJpbnQoJ1BBU1MgZmlyc3QgaW5zdGFsbCwgc3BhY2VzLCBhcG9zdHJvcGhlcywgYm90aCBtaXJyb3JzLCByZXBlYXQgaW5zdGFsbCcpCiAgICAgICAgZm9yIHAgaW4gdGFyZ2V0czoKICAgICAgICAgICAgKHAvJ1NLSUxMLm1kJykud3JpdGVfdGV4dCgnLS0tXG5uYW1lOiBzaXpsZWN1dFxuLS0tXG5vbGQgcmVsZWFzZScpCiAgICAgICAgICAgIChwLycudmVudicpLm1rZGlyKCkKICAgICAgICAgICAgKHAvJy52ZW52L2tlZXAnKS53cml0ZV90ZXh0KCdwcmV2aW91cycpCiAgICAgICAgZGVmIGJyb2tlbihzdGFnZSk6CiAgICAgICAgICAgIGNoZWNrKHN0YWdlKQogICAgICAgICAgICBpZiBzdGFnZT09dGFyZ2V0c1sxXTpyYWlzZSBSdW50aW1lRXJyb3IoJ3NpbXVsYXRlZCBzZWNvbmQgYWN0aXZhdGlvbiBmYWlsdXJlJykKICAgICAgICBmYWlsKGxhbWJkYTptaXJyb3IuZGVwbG95KGhvbWUscixicm9rZW4pKQogICAgICAgIGFzc2VydCBhbGwoKHAvJy52ZW52L2tlZXAnKS5yZWFkX3RleHQoKT09J3ByZXZpb3VzJyBhbmQgJ29sZCByZWxlYXNlJyBpbiAocC8nU0tJTEwubWQnKS5yZWFkX3RleHQoKSBmb3IgcCBpbiB0YXJnZXRzKQogICAgICAgIHByaW50KCdQQVNTIHJvbGxiYWNrIG9uIHNlY29uZCBhY3RpdmF0aW9uIGZhaWx1cmUsIG9sZCBlbnZpcm9ubWVudHMgaW50YWN0JykKICAgICAgICBtaXNtYXRjaD1yLydlbmdpbmUvc2NyaXB0cy9lbmdpbmUucHknCiAgICAgICAgbWlzbWF0Y2gud3JpdGVfdGV4dCgnY2hhbmdlZCcpCiAgICAgICAgZmFpbChsYW1iZGE6bWlycm9yLmRlcGxveShob21lLHIsY2hlY2spKQogICAgICAgIHNodXRpbC5jb3B5ZmlsZShST09ULydzY3JpcHRzL2VuZ2luZS5weScsbWlzbWF0Y2gpCiAgICAgICAgdXNlcj1ob21lLyd1c2VyJwogICAgICAgIHVzZXIubWtkaXIoKQogICAgICAgICh0YXJnZXRzWzFdLydzY3JpcHRzL2xpbmtlZCcpLnN5bWxpbmtfdG8odXNlcikKICAgICAgICBzaHV0aWwucm10cmVlKHRhcmdldHNbMF0vJ3NjcmlwdHMnKQogICAgICAgICh0YXJnZXRzWzBdLydzY3JpcHRzJykuc3ltbGlua190byh1c2VyKQogICAgICAgIGZhaWwobGFtYmRhOm1pcnJvci5kZXBsb3koaG9tZSxyLGNoZWNrKSkKICAgICAgICBhc3NlcnQgbm90IGxpc3QodXNlci5pdGVyZGlyKCkpCiAgICAgICAgKHRhcmdldHNbMF0vJ3NjcmlwdHMnKS51bmxpbmsoKQogICAgICAgICh0YXJnZXRzWzBdLydTS0lMTC5tZCcpLndyaXRlX3RleHQoJ3Vua25vd24nKQogICAgICAgIGZhaWwobGFtYmRhOm1pcnJvci5kZXBsb3koaG9tZSxyLGNoZWNrKSkKICAgICAgICBwcmludCgnUEFTUyBzb3VyY2UgbWlzbWF0Y2gsIHN5bWxpbmsgYW5kIHVua25vd24gZGVzdGluYXRpb24gcmVmdXNlZCcpCiAgICAgICAgKHRhcmdldHNbMF0vJ1NLSUxMLm1kJykud3JpdGVfdGV4dCgnbmFtZTogc2l6bGVjdXQnKQogICAgICAgIG1pcnJvci5kZXBsb3koaG9tZSxyLGNoZWNrKQogICAgICAgIGZvciBwIGluIHRhcmdldHM6CiAgICAgICAgICAgIG9sZD1saXN0KHAucGFyZW50Lmdsb2IoJy5zaXpsZWN1dC1wcmV2aW91cy0qJykpCiAgICAgICAgICAgIGFzc2VydCBsZW4ob2xkKT09MSBhbmQgKG9sZFswXS8nLnZlbnYva2VlcCcpLnJlYWRfdGV4dCgpPT0ncHJldmlvdXMnCiAgICAgICAgcHJpbnQoJ1BBU1MgdXBncmFkZSByZXRhaW5zIGNvbXBsZXRlIGJhY2t1cHMnKQppZiBfX25hbWVfXz09J19fbWFpbl9fJzptYWluKCkK
+"""Exercise the optional two-copy install with isolated folders and injected failures."""
+from pathlib import Path
+import os,sys,tempfile,shutil,subprocess
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'tools'))
+import mirror
+def fail(f):
+    try:f()
+    except (ValueError,RuntimeError,OSError):return
+    raise AssertionError('expected failure')
+def main():
+    subprocess.run(['/bin/bash','-n',ROOT/'install.sh'],check=True)
+    code=(ROOT/'install.sh').read_text()
+    assert all(x not in code for x in ('brew ','sudo ','pip ','curl ','rm -'))
+    with tempfile.TemporaryDirectory(prefix="Test user's Mac ") as t:
+        home=Path(t)
+        r=home/'Sizlecut.app/Contents/Resources'
+        for folder in ('scripts','references'):
+            shutil.copytree(ROOT/folder,r/'engine'/folder)
+        targets=[home/d/'skills/sizlecut' for d in ('.claude','.agents')]
+        def check(stage):
+            assert os.access(stage/'runtime',os.X_OK)
+            subprocess.run(['/bin/bash','-n',stage/'runtime'],check=True)
+            assert all((stage/f).is_file() for f in mirror.files(ROOT))
+        mirror.deploy(home,r,check)
+        assert all((p/'SKILL.md').is_file() for p in targets)
+        mirror.deploy(home,r,check)
+        assert all(not list(p.parent.glob('.sizlecut-*')) for p in targets)
+        print('PASS first install, spaces, apostrophes, both mirrors, repeat install')
+        for p in targets:
+            (p/'SKILL.md').write_text('---\nname: sizlecut\n---\nold release')
+            (p/'.venv').mkdir()
+            (p/'.venv/keep').write_text('previous')
+        def broken(stage):
+            check(stage)
+            if stage==targets[1]:raise RuntimeError('simulated second activation failure')
+        fail(lambda:mirror.deploy(home,r,broken))
+        assert all((p/'.venv/keep').read_text()=='previous' and 'old release' in (p/'SKILL.md').read_text() for p in targets)
+        print('PASS rollback on second activation failure, old environments intact')
+        mismatch=r/'engine/scripts/engine.py'
+        mismatch.write_text('changed')
+        fail(lambda:mirror.deploy(home,r,check))
+        shutil.copyfile(ROOT/'scripts/engine.py',mismatch)
+        user=home/'user'
+        user.mkdir()
+        (targets[1]/'scripts/linked').symlink_to(user)
+        shutil.rmtree(targets[0]/'scripts')
+        (targets[0]/'scripts').symlink_to(user)
+        fail(lambda:mirror.deploy(home,r,check))
+        assert not list(user.iterdir())
+        (targets[0]/'scripts').unlink()
+        (targets[0]/'SKILL.md').write_text('unknown')
+        fail(lambda:mirror.deploy(home,r,check))
+        print('PASS source mismatch, symlink and unknown destination refused')
+        (targets[0]/'SKILL.md').write_text('name: sizlecut')
+        mirror.deploy(home,r,check)
+        for p in targets:
+            old=list(p.parent.glob('.sizlecut-previous-*'))
+            assert len(old)==1 and (old[0]/'.venv/keep').read_text()=='previous'
+        print('PASS upgrade retains complete backups')
+if __name__=='__main__':main()

@@ -1,1 +1,61 @@
-IiIiUGFja2FnZSBzb3VyY2UgcGx1cyBvbmUgYnVpbHQgYXBwLCBwcmVzZXJ2aW5nIE1hYyBzeW1saW5rcyBhbmQgZXhlY3V0YWJsZSBiaXRzLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IG9zLHN0YXQsc3lzLHppcGZpbGUsaGFzaGxpYix1bmljb2RlZGF0YQpTUkM9UGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KZGVmIHdhbGsoc3JjLG9taXQ9KCkpOgogICAgZm9yIHAgaW4gc29ydGVkKHNyYy5pdGVyZGlyKCkpOgogICAgICAgIGlmIHAubmFtZSBpbiBvbWl0IG9yIHAubmFtZSBpbiB7Jy5EU19TdG9yZScsJ19fcHljYWNoZV9fJ30gb3IgcC5zdWZmaXg9PScucHljJzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBwLmlzX3N5bWxpbmsoKSBvciBwLmlzX2ZpbGUoKTp5aWVsZCBwCiAgICAgICAgZWxpZiBwLmlzX2RpcigpOnlpZWxkIGZyb20gd2FsayhwLG9taXQpCmRlZiBpbnZlbnRvcnkoYXBwKToKICAgICMgSW5jbHVkZSBldmVyeSBzaGlwcGVkIGJpbmFyeSBhbmQgc3ltbGluaywgZXZlbiBpbnNpZGUgdGhpcmQtcGFydHkgcnVudGltZXMuCiAgICBrZXlzPXNldCgpCiAgICByZXN1bHQ9WydwYXRoXHRraW5kXHRwZXJtaXNzaW9uc1x0Ynl0ZXNcdHNoYTI1Nl9vcl9zeW1saW5rX3RhcmdldCddCiAgICBmb3IgZiBpbiBzb3J0ZWQoYXBwLnJnbG9iKCcqJykpOgogICAgICAgIGtleT1mLnJlbGF0aXZlX3RvKGFwcC5wYXJlbnQpLmFzX3Bvc2l4KCkKICAgICAgICBub3JtYWxpemVkPXVuaWNvZGVkYXRhLm5vcm1hbGl6ZSgnTkZEJyxrZXkpLmNhc2Vmb2xkKCkKICAgICAgICBpZiBub3JtYWxpemVkIGluIGtleXM6cmFpc2UgVmFsdWVFcnJvcignYW1iaWd1b3VzIE1hYyBwYXRoICcra2V5KQogICAgICAgIGtleXMuYWRkKG5vcm1hbGl6ZWQpCiAgICAgICAgbW9kZT1vY3QoZi5sc3RhdCgpLnN0X21vZGUgJiAwbzc3NykKICAgICAgICBpZiBmLmlzX3N5bWxpbmsoKToKICAgICAgICAgICAgdmFsdWU9c3RyKGYucmVhZGxpbmsoKSkKICAgICAgICAgICAgaWYgZi5yZWFkbGluaygpLmlzX2Fic29sdXRlKCkgb3IgYXBwIG5vdCBpbiBmLnJlc29sdmUoc3RyaWN0PVRydWUpLnBhcmVudHM6cmFpc2UgVmFsdWVFcnJvcihrZXkpCiAgICAgICAgICAgIGtpbmQ9J2xpbmsnCiAgICAgICAgZWxpZiBmLmlzX2RpcigpOmNvbnRpbnVlCiAgICAgICAgZWxpZiBmLmlzX2ZpbGUoKToKICAgICAgICAgICAgd2l0aCBmLm9wZW4oJ3JiJykgYXMgc3JjOnZhbHVlPWhhc2hsaWIuZmlsZV9kaWdlc3Qoc3JjLCdzaGEyNTYnKS5oZXhkaWdlc3QoKQogICAgICAgICAgICBraW5kPSdmaWxlJwogICAgICAgIGVsc2U6cmFpc2UgVmFsdWVFcnJvcihrZXkpCiAgICAgICAgcmVzdWx0LmFwcGVuZCgnXHQnLmpvaW4oKGtleSxraW5kLG1vZGUsc3RyKGYubHN0YXQoKS5zdF9zaXplKSx2YWx1ZSkpKQogICAgcmV0dXJuICdcbicuam9pbihyZXN1bHQpKydcbicKCmRlZiBwYWNrYWdlKGFwcCxkZXN0KToKICAgIGFwcD1hcHAucmVzb2x2ZShzdHJpY3Q9VHJ1ZSkKICAgIGlmIGFwcC5uYW1lIT0nU2l6bGVjdXQuYXBwJyBvciBub3QgKGFwcC8nQ29udGVudHMvTWFjT1MvU2l6bGVjdXQnKS5pc19maWxlKCk6cmFpc2UgVmFsdWVFcnJvcihhcHApCiAgICAoU1JDLydBUFAtRklMRVMudHN2Jykud3JpdGVfdGV4dChpbnZlbnRvcnkoYXBwKSxlbmNvZGluZz0ndXRmLTgnKQogICAgc3JjZmlsZXM9bGlzdCh3YWxrKFNSQywoJy5naXQnLCdTaXpsZWN1dC5hcHAnLCdkaXN0Jywnbm9kZV9tb2R1bGVzJywnLnZlbnYnKSkpCiAgICBzcmNmaWxlcz1bZiBmb3IgZiBpbiBzcmNmaWxlcyBpZiBmIT1TUkMvJ1NIQTI1NlNVTVMnIGFuZCBmLnN1ZmZpeC5sb3dlcigpIT0nLnppcCddCiAgICBpZiBhbnkoZi5pc19zeW1saW5rKCkgZm9yIGYgaW4gc3JjZmlsZXMpOnJhaXNlIFZhbHVlRXJyb3IoJ3VuZXhwZWN0ZWQgc291cmNlIHN5bWxpbmsnKQogICAgaW5kZXg9Jycuam9pbihoYXNobGliLnNoYTI1NihmLnJlYWRfYnl0ZXMoKSkuaGV4ZGlnZXN0KCkrJyAgJytmLnJlbGF0aXZlX3RvKFNSQykuYXNfcG9zaXgoKSsnXG4nIGZvciBmIGluIHNyY2ZpbGVzKQogICAgKFNSQy8nU0hBMjU2U1VNUycpLndyaXRlX3RleHQoaW5kZXgpCiAgICB3aXRoIHppcGZpbGUuWmlwRmlsZShkZXN0LCd4Jyxjb21wcmVzc2lvbj16aXBmaWxlLlpJUF9ERUZMQVRFRCxjb21wcmVzc2xldmVsPTUpIGFzIGFyY2hpdmU6CiAgICAgICAgZm9yIGYgaW4gWypzcmNmaWxlcyxTUkMvJ1NIQTI1NlNVTVMnXToKICAgICAgICAgICAgYXJjaGl2ZS53cml0ZShmLGYucmVsYXRpdmVfdG8oU1JDKSkKICAgICAgICAjIEluY2x1ZGUgZXZlcnkgc2lnbmVkIHJlc291cmNlLCBlbXB0eSBsb2NhbGl6YXRpb24gZm9sZGVycyBhbmQgZG90LWRpcmVjdG9yeS4KICAgICAgICBmb3IgYmFzZSxkaXJzLGZpbGVzIGluIG9zLndhbGsoYXBwLGZvbGxvd2xpbmtzPUZhbHNlKToKICAgICAgICAgICAgZm9yIG5hbWUgaW4gc29ydGVkKGRpcnMrZmlsZXMpOgogICAgICAgICAgICAgICAgZj1QYXRoKGJhc2UpL25hbWUKICAgICAgICAgICAgICAgIGtleT1mLnJlbGF0aXZlX3RvKGFwcC5wYXJlbnQpLmFzX3Bvc2l4KCkKICAgICAgICAgICAgICAgIGlmIGYuaXNfc3ltbGluaygpOgogICAgICAgICAgICAgICAgICAgIHRhcmdldD1mLnJlYWRsaW5rKCkKICAgICAgICAgICAgICAgICAgICBpZiB0YXJnZXQuaXNfYWJzb2x1dGUoKSBvciBhcHAgbm90IGluIGYucmVzb2x2ZShzdHJpY3Q9VHJ1ZSkucGFyZW50czpyYWlzZSBWYWx1ZUVycm9yKGtleSkKICAgICAgICAgICAgICAgICAgICB6PXppcGZpbGUuWmlwSW5mbyhrZXkpCiAgICAgICAgICAgICAgICAgICAgei5jcmVhdGVfc3lzdGVtPTMKICAgICAgICAgICAgICAgICAgICB6LmV4dGVybmFsX2F0dHI9KHN0YXQuU19JRkxOS3wwbzc3Nyk8PDE2CiAgICAgICAgICAgICAgICAgICAgYXJjaGl2ZS53cml0ZXN0cih6LHN0cih0YXJnZXQpLmVuY29kZSgpKQogICAgICAgICAgICAgICAgZWxzZTphcmNoaXZlLndyaXRlKGYsa2V5KQogICAgd2l0aCB6aXBmaWxlLlppcEZpbGUoZGVzdCkgYXMgejoKICAgICAgICBpZiB6LnRlc3R6aXAoKSBvciBsZW4oc2V0KHoubmFtZWxpc3QoKSkpIT1sZW4oei5pbmZvbGlzdCgpKTpyYWlzZSBWYWx1ZUVycm9yKCdaSVAgdmFsaWRhdGlvbiBmYWlsZWQnKQogICAgICAgIHByaW50KCdDaGVja2VkJyxsZW4oei5pbmZvbGlzdCgpKSwnZW50cmllcyBhbmQnLGxlbihzcmNmaWxlcyksJ3NvdXJjZSBmaWxlcycpCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOnBhY2thZ2UoUGF0aChzeXMuYXJndlsxXSksUGF0aChzeXMuYXJndlsyXSkuYWJzb2x1dGUoKSkK
+"""Package source plus one built app, preserving Mac symlinks and executable bits."""
+from pathlib import Path
+import os,stat,sys,zipfile,hashlib,unicodedata
+SRC=Path(__file__).resolve().parents[1]
+def walk(src,omit=()):
+    for p in sorted(src.iterdir()):
+        if p.name in omit or p.name in {'.DS_Store','__pycache__'} or p.suffix=='.pyc':
+            continue
+        if p.is_symlink() or p.is_file():yield p
+        elif p.is_dir():yield from walk(p,omit)
+def inventory(app):
+    # Include every shipped binary and symlink, even inside third-party runtimes.
+    keys=set()
+    result=['path\tkind\tpermissions\tbytes\tsha256_or_symlink_target']
+    for f in sorted(app.rglob('*')):
+        key=f.relative_to(app.parent).as_posix()
+        normalized=unicodedata.normalize('NFD',key).casefold()
+        if normalized in keys:raise ValueError('ambiguous Mac path '+key)
+        keys.add(normalized)
+        mode=oct(f.lstat().st_mode & 0o777)
+        if f.is_symlink():
+            value=str(f.readlink())
+            if f.readlink().is_absolute() or app not in f.resolve(strict=True).parents:raise ValueError(key)
+            kind='link'
+        elif f.is_dir():continue
+        elif f.is_file():
+            with f.open('rb') as src:value=hashlib.file_digest(src,'sha256').hexdigest()
+            kind='file'
+        else:raise ValueError(key)
+        result.append('\t'.join((key,kind,mode,str(f.lstat().st_size),value)))
+    return '\n'.join(result)+'\n'
+
+def package(app,dest):
+    app=app.resolve(strict=True)
+    if app.name!='Sizlecut.app' or not (app/'Contents/MacOS/Sizlecut').is_file():raise ValueError(app)
+    (SRC/'APP-FILES.tsv').write_text(inventory(app),encoding='utf-8')
+    srcfiles=list(walk(SRC,('.git','Sizlecut.app','dist','node_modules','.venv')))
+    srcfiles=[f for f in srcfiles if f!=SRC/'SHA256SUMS' and f.suffix.lower()!='.zip']
+    if any(f.is_symlink() for f in srcfiles):raise ValueError('unexpected source symlink')
+    index=''.join(hashlib.sha256(f.read_bytes()).hexdigest()+'  '+f.relative_to(SRC).as_posix()+'\n' for f in srcfiles)
+    (SRC/'SHA256SUMS').write_text(index)
+    with zipfile.ZipFile(dest,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=5) as archive:
+        for f in [*srcfiles,SRC/'SHA256SUMS']:
+            archive.write(f,f.relative_to(SRC))
+        # Include every signed resource, empty localization folders and dot-directory.
+        for base,dirs,files in os.walk(app,followlinks=False):
+            for name in sorted(dirs+files):
+                f=Path(base)/name
+                key=f.relative_to(app.parent).as_posix()
+                if f.is_symlink():
+                    target=f.readlink()
+                    if target.is_absolute() or app not in f.resolve(strict=True).parents:raise ValueError(key)
+                    z=zipfile.ZipInfo(key)
+                    z.create_system=3
+                    z.external_attr=(stat.S_IFLNK|0o777)<<16
+                    archive.writestr(z,str(target).encode())
+                else:archive.write(f,key)
+    with zipfile.ZipFile(dest) as z:
+        if z.testzip() or len(set(z.namelist()))!=len(z.infolist()):raise ValueError('ZIP validation failed')
+        print('Checked',len(z.infolist()),'entries and',len(srcfiles),'source files')
+if __name__=='__main__':package(Path(sys.argv[1]),Path(sys.argv[2]).absolute())

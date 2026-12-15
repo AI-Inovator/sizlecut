@@ -1,1 +1,44 @@
-J3VzZSBzdHJpY3QnOwpjb25zdCB0ZXN0PXJlcXVpcmUoJ25vZGU6dGVzdCcpLCBhc3NlcnQ9cmVxdWlyZSgnbm9kZTphc3NlcnQvc3RyaWN0Jyk7CmNvbnN0IGZzPXJlcXVpcmUoJ25vZGU6ZnMnKSwgcGF0aD1yZXF1aXJlKCdub2RlOnBhdGgnKSwgb3M9cmVxdWlyZSgnbm9kZTpvcycpOwpjb25zdCB7cmVsZWFzZSxkaWdlc3R9PXJlcXVpcmUoJy4uL2Rlc2t0b3AvY2hlY2suY2pzJyk7CnRlc3QoJ3Nob3cgb25seSB0aGUgZXhhY3QgY2hlY2tlZCBwYWlyJyxhc3luYyB0PT57CiBjb25zdCByb290PWZzLnJlYWxwYXRoU3luYyhmcy5ta2R0ZW1wU3luYyhwYXRoLmpvaW4ob3MudG1wZGlyKCksJ3NpemxlY3V0LScpKSk7CiB0LmFmdGVyKCgpPT5mcy5ybVN5bmMocm9vdCx7cmVjdXJzaXZlOnRydWUsZm9yY2U6dHJ1ZX0pKTsKIGNvbnN0IHNldD0nYScucmVwZWF0KDY0KSxydW49cGF0aC5qb2luKHJvb3QsJ1J1bnMnLHNldCwndjInKSwgZGlyPXBhdGguam9pbihydW4sJ2V4cG9ydHMnLCdyb3VuZC0xMDAwMScpOwogZnMubWtkaXJTeW5jKGRpcix7cmVjdXJzaXZlOnRydWV9KTsKIGNvbnN0IHB1dD0oYmFzZSxuYW1lLG9iaik9PmZzLndyaXRlRmlsZVN5bmMocGF0aC5qb2luKGJhc2UsbmFtZSksSlNPTi5zdHJpbmdpZnkob2JqKSk7CiBjb25zdCByZXBvcnQ9e21hc3Rlcl9zaGEyNTY6J2ZpeHR1cmUnLHBhc3M6dHJ1ZSxydW5faWQ6J2RlbW8nLGRlbGl2ZXJ5X3JlYWR5OnRydWUsY2hlY2tzOlt7cGFzczp0cnVlfV0sdHJhY2tfc2hhMjU2Oid0cmFjaycsZXhwb3J0czpbXX07CiBjb25zdCByZWNlaXB0PXttYXN0ZXJfc2hhMjU2OidmaXh0dXJlJyxyb3VuZDoxMDAwMSxmaWxlczp7fSxkZWxpdmVyeV9pZDoncGFpcicscnVuX2lkOidkZW1vJyx0cmFja19zaGEyNTY6J3RyYWNrJ307CiBmb3IgKGNvbnN0IFtrZXksZGltZW5zaW9uc10gb2YgW1sneW91dHViZS0xMDgwJyxbMTkyMCwxMDgwXV0sWydpbnN0YWdyYW0tcmVlbHMnLFsxMDgwLDE5MjBdXV0pIHsKICAgY29uc3QgZmlsZT1wYXRoLmpvaW4oZGlyLGtleSsnLm1wNCcpOwogICBmcy53cml0ZUZpbGVTeW5jKGZpbGUsJ3Rlc3Qgb25seSAnK2tleSk7CiAgIGNvbnN0IGg9cmVjZWlwdC5maWxlc1trZXldPWF3YWl0IGRpZ2VzdChmaWxlKTsKICAgcmVwb3J0LmV4cG9ydHMucHVzaCh7cGxhdGZvcm06a2V5LGRpbWVuc2lvbnMsYmVkOntwYXNzOnRydWV9LHNoYTI1NjpofSk7CiAgIHB1dChkaXIsa2V5KycubXA0LnNvdXJjZS5qc29uJyx7bWFzdGVyX3NoYTI1NjonZml4dHVyZScscGxhdGZvcm06a2V5LGNhbmRpZGF0ZTpmYWxzZSxkZWxpdmVyeV9pZDoncGFpcicsZXhwb3J0X3NoYTI1NjpofSk7CiB9CiBwdXQocm9vdCwnYWN0aXZlLmpzb24nLHtwYXRoOnJ1bn0pOwogcHV0KHJ1biwncHJvamVjdF9zdGF0ZS5qc29uJyx7cnVuX2lkOidkZW1vJyxpbnB1dF9zZXQ6c2V0LHZlcnNpb246Mn0pOwogcHV0KHJ1biwnUkVWSUVXLmpzb24nLHtzdGF0dXM6J3ByZXBhcmVkJyxjdXJyZW50X3JvdW5kOjEwMDAxLHJvdW5kczpbLi4uQXJyYXkoMTAwMDApLmZpbGwoe30pLHtzdGF0dXM6J3ByZXBhcmVkJyxkZWxpdmVyeV9pZDoncGFpcid9XX0pOwogcHV0KGRpciwnTVVTSUNfTElDRU5TRS5tZCcsJ1Rlc3QgcmVjZWlwdCcpOwogcmVjZWlwdC5saWNlbnNlX3NoYTI1Nj1hd2FpdCBkaWdlc3QocGF0aC5qb2luKGRpciwnTVVTSUNfTElDRU5TRS5tZCcpKTsKIHB1dChydW4sJ01VU0lDX1ZFUklGSUNBVElPTi5qc29uJyxyZXBvcnQpOwogcmVjZWlwdC5yZXBvcnRfc2hhMjU2PWF3YWl0IGRpZ2VzdChwYXRoLmpvaW4ocnVuLCdNVVNJQ19WRVJJRklDQVRJT04uanNvbicpKTsKIHB1dChkaXIsJ0RFTElWRVJZLmpzb24nLHJlY2VpcHQpOwogcHV0KHJ1biwnTVVTSUNfU1RBVFVTLmpzb24nLHtzdGF0ZTonVkVSSUZJRUQnfSk7CiBwdXQocnVuLCdQQUlSX1NUQVRVUy5qc29uJyx7dmVyaWZpZWRfc2hhMjU2OnJlY2VpcHQucmVwb3J0X3NoYTI1Nn0pOwogYXdhaXQgYXNzZXJ0LnJlamVjdHMocmVsZWFzZShyb290LGRpcikpOwogcHV0KHJ1biwnUkVBRFkuanNvbicse3Byb2plY3Q6YXdhaXQgZGlnZXN0KHBhdGguam9pbihydW4sJ3Byb2plY3Rfc3RhdGUuanNvbicpKSwKICAgcmV2aWV3OmF3YWl0IGRpZ2VzdChwYXRoLmpvaW4ocnVuLCdSRVZJRVcuanNvbicpKSxzdGF0dXM6YXdhaXQgZGlnZXN0KHBhdGguam9pbihydW4sJ01VU0lDX1NUQVRVUy5qc29uJykpLAogICByZXBvcnQ6cmVjZWlwdC5yZXBvcnRfc2hhMjU2LGRlbGl2ZXJ5OmF3YWl0IGRpZ2VzdChwYXRoLmpvaW4oZGlyLCdERUxJVkVSWS5qc29uJykpfSk7CiBhc3NlcnQuZXF1YWwoT2JqZWN0LmtleXMoKGF3YWl0IHJlbGVhc2Uocm9vdCxkaXIpKS5maWxlcykubGVuZ3RoLDIpOwogZm9yIChjb25zdCBmIG9mIFsnaW5zdGFncmFtLXJlZWxzLm1wNCcsJ3lvdXR1YmUtMTA4MC5tcDQnLCdpbnN0YWdyYW0tcmVlbHMubXA0LnNvdXJjZS5qc29uJywnTVVTSUNfTElDRU5TRS5tZCcsJ0RFTElWRVJZLmpzb24nLCcuLi8uLi9SRVZJRVcuanNvbicsJy4uLy4uL3Byb2plY3Rfc3RhdGUuanNvbicsJy4uLy4uL1BBSVJfU1RBVFVTLmpzb24nLCcuLi8uLi9NVVNJQ19TVEFUVVMuanNvbicsJy4uLy4uL01VU0lDX1ZFUklGSUNBVElPTi5qc29uJ10pewogICBjb25zdCBmaWxlPXBhdGgucmVzb2x2ZShkaXIsZiksYmVmb3JlPWZzLnJlYWRGaWxlU3luYyhmaWxlKTsKICAgZnMud3JpdGVGaWxlU3luYyhmaWxlLCd7fScpOwogICBhd2FpdCBhc3NlcnQucmVqZWN0cyhyZWxlYXNlKHJvb3QsZGlyKSxmKTtmcy53cml0ZUZpbGVTeW5jKGZpbGUsYmVmb3JlKTsKIH0KIGNvbnN0IGZpbGU9cGF0aC5qb2luKGRpciwneW91dHViZS0xMDgwLm1wNCcpOwogZnMucmVuYW1lU3luYyhmaWxlLGZpbGUrJy5vcmlnaW5hbCcpO2ZzLnN5bWxpbmtTeW5jKGZpbGUrJy5vcmlnaW5hbCcsZmlsZSk7CiBhd2FpdCBhc3NlcnQucmVqZWN0cyhyZWxlYXNlKHJvb3QsZGlyKSk7CiBhd2FpdCBhc3NlcnQucmVqZWN0cyhyZWxlYXNlKHJvb3QscGF0aC5kaXJuYW1lKGRpcikpKTsKfSk7Cg==
+'use strict';
+const test=require('node:test'), assert=require('node:assert/strict');
+const fs=require('node:fs'), path=require('node:path'), os=require('node:os');
+const {release,digest}=require('../desktop/check.cjs');
+test('show only the exact checked pair',async t=>{
+ const root=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'sizlecut-')));
+ t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ const set='a'.repeat(64),run=path.join(root,'Runs',set,'v2'), dir=path.join(run,'exports','round-10001');
+ fs.mkdirSync(dir,{recursive:true});
+ const put=(base,name,obj)=>fs.writeFileSync(path.join(base,name),JSON.stringify(obj));
+ const report={master_sha256:'fixture',pass:true,run_id:'demo',delivery_ready:true,checks:[{pass:true}],track_sha256:'track',exports:[]};
+ const receipt={master_sha256:'fixture',round:10001,files:{},delivery_id:'pair',run_id:'demo',track_sha256:'track'};
+ for (const [key,dimensions] of [['youtube-1080',[1920,1080]],['instagram-reels',[1080,1920]]]) {
+   const file=path.join(dir,key+'.mp4');
+   fs.writeFileSync(file,'test only '+key);
+   const h=receipt.files[key]=await digest(file);
+   report.exports.push({platform:key,dimensions,bed:{pass:true},sha256:h});
+   put(dir,key+'.mp4.source.json',{master_sha256:'fixture',platform:key,candidate:false,delivery_id:'pair',export_sha256:h});
+ }
+ put(root,'active.json',{path:run});
+ put(run,'project_state.json',{run_id:'demo',input_set:set,version:2});
+ put(run,'REVIEW.json',{status:'prepared',current_round:10001,rounds:[...Array(10000).fill({}),{status:'prepared',delivery_id:'pair'}]});
+ put(dir,'MUSIC_LICENSE.md','Test receipt');
+ receipt.license_sha256=await digest(path.join(dir,'MUSIC_LICENSE.md'));
+ put(run,'MUSIC_VERIFICATION.json',report);
+ receipt.report_sha256=await digest(path.join(run,'MUSIC_VERIFICATION.json'));
+ put(dir,'DELIVERY.json',receipt);
+ put(run,'MUSIC_STATUS.json',{state:'VERIFIED'});
+ put(run,'PAIR_STATUS.json',{verified_sha256:receipt.report_sha256});
+ await assert.rejects(release(root,dir));
+ put(run,'READY.json',{project:await digest(path.join(run,'project_state.json')),
+   review:await digest(path.join(run,'REVIEW.json')),status:await digest(path.join(run,'MUSIC_STATUS.json')),
+   report:receipt.report_sha256,delivery:await digest(path.join(dir,'DELIVERY.json'))});
+ assert.equal(Object.keys((await release(root,dir)).files).length,2);
+ for (const f of ['instagram-reels.mp4','youtube-1080.mp4','instagram-reels.mp4.source.json','MUSIC_LICENSE.md','DELIVERY.json','../../REVIEW.json','../../project_state.json','../../PAIR_STATUS.json','../../MUSIC_STATUS.json','../../MUSIC_VERIFICATION.json']){
+   const file=path.resolve(dir,f),before=fs.readFileSync(file);
+   fs.writeFileSync(file,'{}');
+   await assert.rejects(release(root,dir),f);fs.writeFileSync(file,before);
+ }
+ const file=path.join(dir,'youtube-1080.mp4');
+ fs.renameSync(file,file+'.original');fs.symlinkSync(file+'.original',file);
+ await assert.rejects(release(root,dir));
+ await assert.rejects(release(root,path.dirname(dir)));
+});

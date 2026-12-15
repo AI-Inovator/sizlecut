@@ -1,1 +1,152 @@
-IiIiUmVwcm9kdWNlIHRoZSByaWdodHMgZGVjaXNpb24gZnJvbSBhIGNvbXBsZXRlZCBhY3F1aXNpdGlvbiBhbmQgdGhlIHNhdmVkIHBhZ2UgdGV4dC4iIiIKaW1wb3J0IHJlCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBwcm9kdWN0aW9uIGFzIHByb2QKZnJvbSBzZXNzaW9uIGltcG9ydCBwZXJtaXR0ZWQKZnJvbSBjYXRhbG9nIGltcG9ydCBCWSwgREVOWQpmcm9tIHZlcmlmeV9tdXNpYyBpbXBvcnQgY2F0YWxvZyx1c2FibGVfY2F0YWxvZwoKQ0M9J2h0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvJwpTVEFOREFSRD17Kip7J0NDIEJZICcrdjonaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LycrdisnLycgZm9yIHYgaW4gKCcyLjAnLCcyLjUnLCczLjAnLCc0LjAnKX0sCiAgICAgICAgICAnQ0MwIDEuMCc6J2h0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9wdWJsaWNkb21haW4vemVyby8xLjAvJ30KUFJPUFJJRVRBUlk9eydNaXhraXQnOignTWl4a2l0IEZyZWUgTGljZW5zZScsJy9saWNlbnNlLycpLAogICAgICAgICAgICAgJ1BpeGFiYXkgTXVzaWMnOignUGl4YWJheSBDb250ZW50IExpY2Vuc2UnLCcvc2VydmljZS90ZXJtcy8nKSwKICAgICAgICAgICAgICdTdHJlYW1CZWF0cyc6KCdTdHJlYW1CZWF0cyBMaWNlbnNlJywnL2xpY2Vuc2luZy8nKX0KZGVmIGxpY2Vuc2VfdXJsKGl0ZW0pOgogICAgcmV0dXJuIFNUQU5EQVJELmdldChpdGVtWydsaWNlbnNlJ10saXRlbVsndGVybXNfdXJsJ10pCgpkZWYgc3RhbmRhcmQodGV4dCk6CiAgICBtYXRjaGVzPXNldCgpCiAgICBmb3IgbSBpbiByZS5maW5kaXRlcihyJyg/aSkoPzpcYmNjWyAtXSpieXxjcmVhdGl2ZSBjb21tb25zXHMqOj9ccyooPzovXHMqKT8oPzpieVxzKik/KD86YXR0cmlidXRpb25ccyopP3xjcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LylccyooMlwuMHwyXC41fDNcLjB8NFwuMClcYicsdGV4dCk6CiAgICAgICAgaWYgbm90IHJlLnNlYXJjaChyJyg/aSlcYig/OmJ5fGF0dHJpYnV0aW9uKVxiJyxtWzBdKTpjb250aW51ZQogICAgICAgIG1hdGNoZXMuYWRkKCdDQyBCWSAnK21bMV0pCiAgICBpZiByZS5zZWFyY2gocicoP2kpXGJDQzAoPzogMVwuMCk/XGJ8Y3JlYXRpdmVjb21tb25zLm9yZy9wdWJsaWNkb21haW4vemVyby8xLjAvJyx0ZXh0KTptYXRjaGVzLmFkZCgnQ0MwIDEuMCcpCiAgICByZXR1cm4gbmV4dChpdGVyKG1hdGNoZXMpKSBpZiBsZW4obWF0Y2hlcyk9PTEgZWxzZSBOb25lCgpkZWYgZ3JhbnQoaXRlbSk6CiAgICBmcm9tIHVybGxpYi5wYXJzZSBpbXBvcnQgdXJsc3BsaXQKICAgIG9icyx0ZXJtcyxuYW1lLGtpbmQ9KGl0ZW1ba10gZm9yIGsgaW4gKCdvYnNlcnZhdGlvbicsJ3Rlcm1zJywnc291cmNlJywnbGljZW5zZScpKQogICAgcHJvZC5yZXF1aXJlKHByb2Qud29yZHModGVybXMpIGFuZCBsZW4odGVybXMpPD02NDAwMCBhbmQgbGVuKG9icyk8PTMyMDAwLCdtaXNzaW5nIG9yIG92ZXJzaXplZCB0ZXJtcycpCiAgICBjb21iaW5lZD1vYnMrJyAnK3Rlcm1zCiAgICAjIEEgZ3JhbnQgY292ZXJpbmcgYm90aCBjb21tZXJjaWFsIGFuZCBub25jb21tZXJjaWFsIHVzZSBpcyBhZmZpcm1hdGl2ZS4KICAgIGNoZWNrZWQ9cmUuc3ViKHInKD9pKWNvbW1lcmNpYWwgb3Igbm9uLWNvbW1lcmNpYWwgcHVycG9zZXMnLCdjb21tZXJjaWFsIHB1cnBvc2VzJyxjb21iaW5lZCkKICAgIHByb2QucmVxdWlyZShub3QgREVOWS5zZWFyY2goY2hlY2tlZCkgYW5kIG5vdCByZS5zZWFyY2goCiAgICAgICAgcicoP2kpXGIoPzpubyAoPzpjb21tZXJjaWFsfHNvY2lhbHxlZGl0cz98YWRhcHRhdGlvbnxhdHRyaWJ1dGlvblstIF1mcmVlfGRlcml2YXRpdmV8bW9uZXRpemF0aW9ufGFkdmVydGlzaW5nKXwnCiAgICAgICAgcicoPzpub3R8bmV2ZXJ8Y2Fubm90fG1heSBub3R8bXVzdCBub3R8cHJvaGliaXRlZCB0bykgKD86YmUgKT8oPzp1c2VbZF0/ICg/OmZvcnxvbnxpbikgKD86Y29tbWVyY2lhbHx2aWRlb3M/fHlvdXR1YmV8aW5zdGFncmFtfHNvY2lhbHxhZHMpfGNvbW1lcmNpYWx8bGljZW5zZWR8bW9uZXRpelx3Knx0cmltXHcqfGVkaXRcdyopfCcKICAgICAgICByJyg/OmNvbW1lcmNpYWx8aW5zdGFncmFtfHlvdXR1YmV8c3luY3xtb25ldGl6YXRpb258ZWRpdGluZ3xhZHZlcnRpc2luZykoPzogdXNlKT8gKD86cmVxdWlyZXM/fGlzIG5vdHxwcm9oaWJpdGVkfGV4Y2x1ZGVkfGZvcmJpZGRlbil8JwogICAgICAgIHInKD86dXNlZCBhcy5pc3xubyBkZXJpdmF0aXZlc3xtdXN0IHJlbWFpbiB1bm1vZGlmaWVkfG5vIHJlbWl4fGFzLmlzIG9ubHl8d2l0aG91dCBtb2RpZmljYXRpb258bWF5IG5vdCBtb2RpZnl8c2hhcmVbIC1dP2FsaWtlfG5vWyAtXT9kZXJpdnM/fHJpZ2h0cyByZXNlcnZlZHxsaWNlbltjc11lIGZlZSByZXF1aXJlZHxhZGRpdGlvbmFsIGxpY2Vuc2UgcmVxdWlyZWR8b25seSBpbiAoPzp0aGUgKT9VSykpXGInLGNoZWNrZWQpLAogICAgICAgICdjb25mbGljdGluZyBvciByZXN0cmljdGVkIGdyYW50JykKICAgIHByb2QucmVxdWlyZShub3QgcmUuc2VhcmNoKHInKD9pKVxiKD86Q0NbLSBdP0JZWy0gXT8oPzpOQ3xORHxTQSl8bm8gKD86eW91dHViZXxpbnN0YWdyYW0pfG5vdCAoPzppbiB0aGUgKT9wdWJsaWMgZG9tYWlufG11c3QgKD86YmUgKT91c2VbZF0/IGFzLmlzfGNhbm5vdCBiZSBtb2RpZmllZHxubyBjb21tZXJjaWFsIHJlcHJvZHVjdGlvbnxwcm9oaWJpdGVkIGZvciBjb21tZXJjaWFsfG5vdCBhcHByb3ZlZCBmb3IgY29tbWVyY2lhbHxub3QgYWxsb3dlZCBvbnxleGNsdWRpbmcgKD86aW5zdGFncmFtfHlvdXR1YmUpKVxiJyxjaGVja2VkKSwnaW5jb21wYXRpYmxlIGdyYW50JykKICAgIGlmIGtpbmQgaW4gU1RBTkRBUkQ6CiAgICAgICAgcHJvZC5yZXF1aXJlKHN0YW5kYXJkKG9icyk9PWtpbmQ9PXN0YW5kYXJkKHRlcm1zKSwnbm8gbWF0Y2hpbmcgdW5hbWJpZ3VvdXMgc3RhbmRhcmQgZ3JhbnQnKQogICAgICAgIGlmIGtpbmQuc3RhcnRzd2l0aCgnQ0MgQlknKToKICAgICAgICAgICAgcHJvZC5yZXF1aXJlKHByb2Qud29yZHMoaXRlbS5nZXQoJ2NyZWRpdCcpKSBhbmQgaXRlbVsndGl0bGUnXSBpbiBpdGVtWydjcmVkaXQnXSBhbmQKICAgICAgICAgICAgICAgICAgICBpdGVtWydhcnRpc3QnXSBpbiBpdGVtWydjcmVkaXQnXSwnaW5jb21wbGV0ZSBjcmVkaXQnKQogICAgICAgIHJldHVybgogICAgaWYga2luZD09J1B1YmxpYyBEb21haW4nOgogICAgICAgIHByb2QucmVxdWlyZShuYW1lPT0nT3BlbiBNdXNpYyBBcmNoaXZlJyBhbmQgcmUuc2VhcmNoKHInbGljZW5zZTpccypwdWJsaWMgZG9tYWluJyxvYnMscmUuSSkgYW5kCiAgICAgICAgICBhbGwocmUuc2VhcmNoKHEsdGVybXMscmUuSSkgZm9yIHEgaW4gKHIncHVibGljIGRvbWFpbicscid3b3JsZHdpZGV8YWxsIGp1cmlzZGljdGlvbnMnLHIncmVjb3JkaW5nJyxyJ2NvbXBvc2l0aW9ufHVuZGVybHlpbmcgd29yaycpKQogICAgICAgICAgYW5kIG5vdCByZS5zZWFyY2goJ3VuY2xlYXJ8bWF5IGJlfGNoZWNrIHlvdXJ8ZGVwZW5kaW5nIG9ufHRlcnJpdG9yfFVLIG9ubHl8bm90IHdvcmxkd2lkZScsY29tYmluZWQscmUuSSksCiAgICAgICAgICAnYm90aCB3b3JrcyBtdXN0IGJlIHVuYW1iaWd1b3VzbHkgcHVibGljIGRvbWFpbiB3b3JsZHdpZGUnKQogICAgICAgIHJldHVybgogICAgZXhwZWN0ZWQsdXJscGF0aD1QUk9QUklFVEFSWS5nZXQobmFtZSwoTm9uZSxOb25lKSkKICAgIHByb2QucmVxdWlyZShleHBlY3RlZCBhbmQga2luZD09ZXhwZWN0ZWQgYW5kIChub3QgdXJscGF0aCBvciB1cmxzcGxpdChpdGVtWyd0ZXJtc191cmwnXSkucGF0aC5yc3RyaXAoJy8nKT09dXJscGF0aC5yc3RyaXAoJy8nKSksCiAgICAgICAgICAgICAgICAgJ3dyb25nIHRlcm1zIHBhZ2UnKQogICAgcHJvZC5yZXF1aXJlKG5vdCByZS5zZWFyY2gocicoP2kpKD86Y29udGVudCBpZHxyZWdpc3RlcmVkIHdpdGh8dGhpcmQucGFydHkgY2xlYXJhbmNlfHJlcXVpcmVzPyBhdHRyaWJ1dGlvbnxhZGRpdGlvbmFsIHBlcm1pc3Npb24pJyxvYnMpLAogICAgICAgICAgICAgICAgICd1bnJlc29sdmVkIGNsYWltIG9yIGNyZWRpdCBjb25kaXRpb24nKQogICAgZGVmIGhhcyh0ZXh0LCpwYXR0ZXJucyk6CiAgICAgICAgcHJvZC5yZXF1aXJlKGFsbChyZS5zZWFyY2gocSx0ZXh0LHJlLkkpIGZvciBxIGluIHBhdHRlcm5zKSwnbWlzc2luZyBleHBsaWNpdCAnK2tpbmQrJyBncmFudCcpCiAgICBpZiBuYW1lPT0nUGl4YWJheSBNdXNpYyc6CiAgICAgICAgaGFzKG9icywnUGl4YWJheSBDb250ZW50IExpY2Vuc2UnKQogICAgICAgIGhhcyh0ZXJtcywnY29udGVudCBsaWNlbnNlJywnd29ybGR3aWRlJywncm95YWx0eS1mcmVlIHJpZ2h0IHRvIGRvd25sb2FkLCB1c2UsIGNvcHksIG1vZGlmeSBvciBhZGFwdCB0aGUgY29udGVudCBmb3IgY29tbWVyY2lhbCcsCiAgICAgICAgICAgICdjb21iaW5hdGlvbiBvZiBpbWFnZXMsIHZpZGVvcywgYXVkaW8nLCdub3Qgc3RhbmRhbG9uZScsJ2Nhbm5vdCBzZWxsIG9yIGRpc3RyaWJ1dGUnKQogICAgZWxpZiBuYW1lPT0nTWl4a2l0JzoKICAgICAgICBoYXMob2JzLCdNaXhraXQgKD86RnJlZSB8U3RvY2sgTXVzaWMgKD86RnJlZSApPyk/TGljZW5zZScpCiAgICAgICAgaGFzKHRlcm1zLCdzdG9jayBtdXNpYycsJ2ZyZWUgbGljZW5bY3NdZScscidjb21tZXJjaWFsICg/OnByb2plY3RzfHVzZSl8b25saW5lICg/OmFkdmVydGlzfGFkcyknLHInWW91VHViZXxvbmxpbmUgdmlkZW9zJywKICAgICAgICAgICAgcidzb2NpYWwgbWVkaWF8SW5zdGFncmFtJyxyJ21vZGlmeXxhZGFwdHxlZGl0fGluY29ycG9yYXR8cGFydCBvZiAoPzphfGFufHlvdXIpICg/OmxhcmdlcnxlbmR8dmlkZW8pJyxyJ25vIGF0dHJpYnV0aW9ufGF0dHJpYnV0aW9uICg/OmlzICk/bm90IHJlcXVpcmVkfGRvbi50IGhhdmUgdG8gY3JlZGl0JykKICAgIGVsaWYgbmFtZT09J1N0cmVhbUJlYXRzJzoKICAgICAgICBoYXMob2JzLCdTdHJlYW1CZWF0cycpCiAgICAgICAgaGFzKHRlcm1zLCdTdHJlYW1CZWF0cycsJ3BlcnBldHVhbCcsJ2NvbW1lcmNpYWwnLCdtb25ldGlbc3pdJyxyJ3N5bmNocm9uaVtzel18dmlkZW9zPycscidcYig/OmVkaXR8dHJpbXxtb2RpZnl8YWRhcHQpKD86dGluZ3xtaW5nfGluZyk/XGInLAogICAgICAgICAgICAnWW91VHViZScscidJbnN0YWdyYW18YWxsIHNvY2lhbCBtZWRpYScscidubyBhdHRyaWJ1dGlvbnxhdHRyaWJ1dGlvbiAoPzppcyApP25vdCByZXF1aXJlZCcpCiAgICBwcm9kLnJlcXVpcmUobm90IHN0YW5kYXJkKG9icyksJ2NvbXBldGluZyBsaWNlbnNlJykKCmRlZiBhc3Nlc3MoaXRlbSk6CiAgICBuYW1lPWl0ZW1bJ3NvdXJjZSddCiAgICByb3c9dXNhYmxlX2NhdGFsb2coKS5nZXQobmFtZSkKICAgIHByb2QucmVxdWlyZShyb3cgYW5kIG5hbWUhPSdOQ1MnLCdzb3VyY2UgdW5hdmFpbGFibGUgZm9yIGF1dG9tYXRlZCBsaWNlbnNpbmcnKQogICAgZm9yIGtleSBpbiAoJ3BhZ2UnLCdmaWxlX3VybCcsJ3Rlcm1zX3VybCcpOgogICAgICAgIHByb2QucmVxdWlyZShwZXJtaXR0ZWQoaXRlbVtrZXldLHJvd1snZG9tYWluJ10pLCd1bmFwcHJvdmVkIG9yaWdpbicpCiAgICBwcm9kLnJlcXVpcmUocm93Wydyb3V0ZSddPT1pdGVtWydyb3V0ZSddIGFuZCBpdGVtWyd0cmFuc3BvcnQnXT09KCdicm93c2VyLWRvd25sb2FkJyBpZiByb3dbJ3RpZXInXT09MiBlbHNlICdkaXJlY3QnKSwKICAgICAgICAgICAgICAgICAnbWlzc2luZyByZXF1aXJlZCBhY3F1aXNpdGlvbiByb3V0ZScpCiAgICBvYnM9aXRlbVsnb2JzZXJ2YXRpb24nXQogICAgdGVybXM9aXRlbVsndGVybXMnXQogICAgcHJvZC5yZXF1aXJlKGFsbChwcm9kLndvcmRzKGl0ZW1ba10pIGFuZCBsZW4oaXRlbVtrXSk8PTIyMCBhbmQgbm90IHJlLnNlYXJjaChyJ1tcclxuXHgwMF0nLGl0ZW1ba10pIGZvciBrIGluICgndGl0bGUnLCdhcnRpc3QnKSksCiAgICAgICAgICAgICAgICAgJ21pc3NpbmcgdHJhY2sgaWRlbnRpdHknKQogICAgcHJvZC5yZXF1aXJlKGl0ZW1bJ3RpdGxlJ10uY2FzZWZvbGQoKSBpbiBvYnMuY2FzZWZvbGQoKSBhbmQKICAgICAgICAoaXRlbVsnYXJ0aXN0J10uY2FzZWZvbGQoKSBpbiBvYnMuY2FzZWZvbGQoKSBvciBuYW1lPT0nVGVrbm9BWEUnIGFuZCBpdGVtWydhcnRpc3QnXT09J1Rla25vQVhFJyksCiAgICAgICAgJ2FydGlzdCBvciB0aXRsZSBub3Qgb24gdGhlIHRyYWNrIHBhZ2UnKQogICAgZ3JhbnQoaXRlbSkKICAgIHByb2QucmVxdWlyZShub3QgcmUuc2VhcmNoKHInW1xyXG5ceDAwXScsaXRlbS5nZXQoJ2NyZWRpdCcsJycpKSwnbWFsZm9ybWVkIGNyZWRpdCcpCiAgICBwcm9kLnJlcXVpcmUobm90IHJlLnNlYXJjaChyJyg/OmNvbnRlbnQgaWQgcmVnaXN0ZXJlZHxyZWdpc3RlcmVkICg/OmlufHdpdGgpIGNvbnRlbnQgaWR8dXNhZ2UgKD86aXMgKT9yZXN0cmljdGVkfHBlcm1pc3Npb24gKD86aXMgKT9yZXF1aXJlZHxjbGFpbVstIF0/cmVsZWFzZSByZXF1aXJlZHxubyAoPzplZGl0aW5nfHRyaW1taW5nfHN5bmNocm9uaXphdGlvbikpJyx0ZXJtcysnICcrb2JzLHJlLkkpLAogICAgICAgICAgICAgICAgICd1bnJlc29sdmVkIGV4dHJhIHJlc3RyaWN0aW9ucycpCiAgICBpZiBuYW1lPT0nSW5jb21wZXRlY2gnOgogICAgICAgIHByb2QucmVxdWlyZSgnY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvJyBpbiBvYnMgYW5kICdBdHRyaWJ1dGlvbiBDb2RlJyBpbiBvYnMKICAgICAgICAgICAgICAgICAgICAgYW5kICdLZXZpbiBNYWNMZW9kIChpbmNvbXBldGVjaC5jb20pJyBpbiBvYnMsJ3VucmVjb2duaXplZCBjcmVkaXQnKQogICAgY3JlZGl0PWl0ZW0uZ2V0KCdjcmVkaXQnKSBvciAoaXRlbVsndGl0bGUnXSsnIGJ5ICcraXRlbVsnYXJ0aXN0J10pCiAgICByZXR1cm4gY3JlZGl0KycgfCAnK2l0ZW1bJ3BhZ2UnXSsnIHwgJytsaWNlbnNlX3VybChpdGVtKSsnIHwgRWRpdGVkIGFuZCBtaXhlZCB3aXRoIGRpYWxvZ3VlIGZvciB0aGlzIHZpZGVvLicKCmRlZiBsaWNlbnNlX3RleHQoaXRlbSxkYXkpOgogICAgY3JlZGl0PWFzc2VzcyhpdGVtKQogICAgZmllbGRzPXsnVHJhY2snOml0ZW1bJ3RpdGxlJ10sJ1RyYWNrIFNIQS0yNTYnOml0ZW1bJ3NoYTI1NiddLCdBcnRpc3QnOml0ZW1bJ2FydGlzdCddLAogICAgICAgICAgICAnU291cmNlJzppdGVtWydzb3VyY2UnXSwnVHJhY2sgVVJMJzppdGVtWydwYWdlJ10sJ0xpY2Vuc2UnOml0ZW1bJ2xpY2Vuc2UnXSwKICAgICAgICAgICAgJ0xpY2Vuc2UgVVJMJzpsaWNlbnNlX3VybChpdGVtKSwnRGF0ZSBjaGVja2VkJzpkYXksJ0F0dHJpYnV0aW9uJzpjcmVkaXQsCiAgICAgICAgICAgICdNb25ldGl6YXRpb24nOidDb21tZXJjaWFsIHZpZGVvIHVzZSB1bmRlciAnK2l0ZW1bJ2xpY2Vuc2UnXSsnIHN1YmplY3QgdG8gdGhlIHJlY29yZGVkIGNvbmRpdGlvbnMnLAogICAgICAgICAgICAnQ29udGVudCBJRCc6J05vIGNsYWltIGltbXVuaXR5LiBEbyBub3QgcmVnaXN0ZXIgdGhlIG11c2ljLiBQcmVzZXJ2ZSB0aGlzIGV2aWRlbmNlLicsCiAgICAgICAgICAgICdSZXN0cmljdGlvbnMnOidQcmVzZXJ2ZSBjcmVkaXQsIHNvdXJjZSwgbGljZW5zZSBhbmQgZWRpdCBub3RpY2UuIE5vIGVuZG9yc2VtZW50LCBleHRyYSByZXN0cmljdGlvbnMgb3Igc3RhbmRhbG9uZSByZWRpc3RyaWJ1dGlvbi4nfQogICAgZmllbGRzLnVwZGF0ZSh7a2V5OidwZXJtaXR0ZWQnIGZvciBrZXkgaW4gKCdTeW5jaHJvbml6YXRpb24nLCdUcmltbWluZycsJ0NvbW1lcmNpYWwgcHJvbW90aW9uYWwgdXNlJywnWW91VHViZScsJ0luc3RhZ3JhbScpfSkKICAgIHJldHVybiAnJy5qb2luKGYne2t9OiB7dn1cbicgZm9yIGssdiBpbiBmaWVsZHMuaXRlbXMoKSkKCmRlZiB2ZXJpZnlfcmVjZWlwdChwLHN0YXRlLHRyYWNrLHNlbCxmaWVsZHMsZmlsZXMpOgogICAgcGF0aD0ocC9zZWxbJ2FjcXVpc2l0aW9uJ10pLnJlc29sdmUoKQogICAgcHJvZC5yZXF1aXJlKHAucmVzb2x2ZSgpIGluIHBhdGgucGFyZW50cyBhbmQgZmlsZXMuZGlnZXN0KHBhdGgpPT1zZWxbJ2FjcXVpc2l0aW9uX3NoYTI1NiddLAogICAgICAgICAgICAgICAgICdtaXNzaW5nIG9yIGFsdGVyZWQgYWNxdWlzaXRpb24nKQogICAgcmVjPWZpbGVzLmpzb24ocGF0aCkKICAgIGl0ZW09cmVjWydyZWNvcmRpbmcnXQogICAgcHJvZC5yZXF1aXJlKHJlY1sncnVuJ109PXN0YXRlWydydW5faWQnXSBhbmQgcmVjWydjb21wbGV0ZWQnXSBpcyBUcnVlIGFuZCByZWNbJ3Byb21wdGVkJ10gaXMgRmFsc2UKICAgICAgICAgIGFuZCByZWNbJ293bmVyX2FjdGlvbiddIGlzIEZhbHNlIGFuZCByZWNbJ2NyZWRlbnRpYWxzJ10gaXMgRmFsc2UgYW5kIHJlY1snY2hlY2tlZCddPT1maWVsZHNbJ2RhdGUgY2hlY2tlZCddCiAgICAgICAgICBhbmQgZGF0ZS5mcm9taXNvZm9ybWF0KHJlY1snY2hlY2tlZCddKTw9ZGF0ZS50b2RheSgpIGFuZCBpdGVtWydieXRlcyddPT0ocC90cmFja1snZmlsZSddKS5zdGF0KCkuc3Rfc2l6ZQogICAgICAgICAgYW5kIGl0ZW1bJ3NoYTI1NiddPT1zZWxbJ3RyYWNrX3NoYTI1NiddIGFuZCBhbGwoaXRlbVtrXT09dHJhY2tba10gZm9yIGsgaW4gKCdzb3VyY2UnLCd0aXRsZScsJ2FydGlzdCcpKQogICAgICAgICAgYW5kIGl0ZW1bJ3BhZ2UnXT09ZmllbGRzWyd0cmFjayB1cmwnXSBhbmQgaXRlbVsnbGljZW5zZSddPT1maWVsZHNbJ2xpY2Vuc2UnXQogICAgICAgICAgYW5kIGZpZWxkc1snYXJ0aXN0J109PWl0ZW1bJ2FydGlzdCddIGFuZCBmaWVsZHNbJ2xpY2Vuc2UgdXJsJ109PWxpY2Vuc2VfdXJsKGl0ZW0pIGFuZCBmaWVsZHNbJ2F0dHJpYnV0aW9uJ109PWFzc2VzcyhpdGVtKSwKICAgICAgICAgICd0cmFuc2ZlciBldmlkZW5jZSwgY3JlZGl0IGFuZCBzZWxlY3RlZCBhdWRpbyBtdXN0IGFncmVlJykKICAgIGV4cGVjdGVkPWxpY2Vuc2VfdGV4dChpdGVtLHJlY1snY2hlY2tlZCddKQogICAgcHJvZC5yZXF1aXJlKGFsbChmaWVsZHMuZ2V0KGsubG93ZXIoKSk9PXYgZm9yIGssdiBpbiAobGluZS5zcGxpdCgnOiAnLDEpIGZvciBsaW5lIGluIGV4cGVjdGVkLnNwbGl0bGluZXMoKSkpLAogICAgICAgICAgICAgICAgICdyaWdodHMgZmllbGRzIGNoYW5nZWQnKQogICAgaWYgc3RhdGUuZ2V0KCdtb2RlJyk9PSdkZXNrdG9wJzoKICAgICAgICBmcm9tIGRhc2hib2FyZCBpbXBvcnQgY2hlY2tfdHJhY2sKICAgICAgICBjaGVja190cmFjayhpdGVtLHN0YXRlLmdldCgnbXVzaWNfcHJlZmVyZW5jZXMnLHt9KSkKICAgICAgICBwcm9kLnJlcXVpcmUocmVjLmdldCgnc2NyZWVuZWRfaW5zdHJ1bWVudGFsJykgaXMgVHJ1ZSBhbmQgcmVjLmdldCgncG9vbF9zb3VyY2VzJywwKT49MSwnbWlzc2luZyBhdXRvbWF0aWMgc2NyZWVuaW5nIG9yIHBvb2wnKQoKICAgICAgICAjIEJpbmQgdGhlIGFjdHVhbCBzdWNjZXNzZnVsIHNlc3Npb24sIHZpc2l0ZWQgcG9vbCBhbmQgcmF3IGRvd25sb2FkCiAgICAgICAgIyB0byB0aGUgc2FtZSBuYW1lZCBzZWxlY3Rpb24uIE5ldmVyIHN1YnN0aXR1dGUgYSBjYWNoZWQgbXVzaWMgZmlsZS4KICAgICAgICBsaXN0aW5nPXAvc2VsLmdldCgnc2VhcmNoX2ZpbGUnLCdTRUFSQ0guanNvbicpCiAgICAgICAgcHJvZC5yZXF1aXJlKHByb2Quc2hhKGxpc3RpbmcpPT1zZWxbJ3NlYXJjaF9zaGEyNTYnXSwnc2VhcmNoIGhpc3RvcnkgY2hhbmdlZCcpCiAgICAgICAgZW50cmllcz1wcm9kLnJlYWQobGlzdGluZylbJ2F0dGVtcHRzJ10KICAgICAgICBvcmRlcj1saXN0KGNhdGFsb2coKSkKICAgICAgICBwcm9kLnJlcXVpcmUoW29bJ3NvdXJjZSddIGZvciBvIGluIGVudHJpZXNdPT1vcmRlcls6bGVuKGVudHJpZXMpXSBhbmQKICAgICAgICAgICAgICAgICAgICAgbGVuKGVudHJpZXMpPD1sZW4ob3JkZXIpLCd1bmV4cGVjdGVkIHNvdXJjZSBvcmRlcicpCiAgICAgICAgY29tcGxldGU9e29bJ3NvdXJjZSddOm9bJ2NvbXBsZXRlZCddIGZvciBvIGluIGVudHJpZXMgaWYgdHlwZShvWydjb21wbGV0ZWQnXSk9PWludCBhbmQgb1snY29tcGxldGVkJ10+MH0KICAgICAgICBwcm9kLnJlcXVpcmUobGVuKGNvbXBsZXRlKT09cmVjWydwb29sX3NvdXJjZXMnXSBhbmQgaXRlbVsnc291cmNlJ10gaW4gY29tcGxldGUgYW5kCiAgICAgICAgICAgICAgICAgICAgICdOQ1MnIG5vdCBpbiBjb21wbGV0ZSwnaW52YWxpZCBwb29sJykKICAgICAgICBpZiBsZW4oY29tcGxldGUpPT0xOgogICAgICAgICAgICBwcm9kLnJlcXVpcmUobGVuKGVudHJpZXMpPT1sZW4ob3JkZXIpIGFuZCBhbGwob1snY29tcGxldGVkJ10gb3IgcHJvZC53b3JkcyhvLmdldCgncmVhc29uJykpIGZvciBvIGluIGVudHJpZXMpLAogICAgICAgICAgICAgICAgICAgICAgICAgJ3NpbmdsZSBzb3VyY2UgcmVxdWlyZXMgZXhoYXVzdGVkIGNhdGFsb2cgYW5kIHJlY29yZGVkIGZhaWx1cmVzJykKICAgICAgICBmb3IgbmFtZSxjb3VudCBpbiBjb21wbGV0ZS5pdGVtcygpOgogICAgICAgICAgICBmb2xkZXI9bGlzdGluZy5wYXJlbnQvJ211c2ljJy9zdHIob3JkZXIuaW5kZXgobmFtZSkpCiAgICAgICAgICAgIG9ic2VydmVkPXByb2QucmVhZChmb2xkZXIvJ29ic2VydmVkLmpzb24nKQogICAgICAgICAgICBwcm9kLnJlcXVpcmUob2JzZXJ2ZWRbJ3NvdXJjZSddPT1uYW1lIGFuZCBvYnNlcnZlZFsnY29tcGxldGVkJ10gaXMgVHJ1ZSBhbmQKICAgICAgICAgICAgICAgICAgICAgICAgIGxlbihvYnNlcnZlZFsnaXRlbXMnXSk9PWNvdW50IGFuZCBub3QgZm9sZGVyLmlzX3N5bWxpbmsoKSwnaW5jb21wbGV0ZSBzZXNzaW9uJykKICAgICAgICAgICAgaWYgbmFtZT09aXRlbVsnc291cmNlJ106CiAgICAgICAgICAgICAgICBwcm9kLnJlcXVpcmUoaXRlbSBpbiBvYnNlcnZlZFsnaXRlbXMnXSBhbmQgKGZvbGRlci9pdGVtWydmaWxlJ10pPT0ocC90cmFja1snZmlsZSddKSBhbmQKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBub3QgKHAvdHJhY2tbJ2ZpbGUnXSkuaXNfc3ltbGluaygpLCdzZWxlY3RlZCBmaWxlIG1pc3NpbmcgZnJvbSBzZXNzaW9uJykK
+"""Reproduce the rights decision from a completed acquisition and the saved page text."""
+import re
+from datetime import date
+from pathlib import Path
+import production as prod
+from session import permitted
+from catalog import BY, DENY
+from verify_music import catalog,usable_catalog
+
+CC='https://creativecommons.org/licenses/by/4.0/'
+STANDARD={**{'CC BY '+v:'https://creativecommons.org/licenses/by/'+v+'/' for v in ('2.0','2.5','3.0','4.0')},
+          'CC0 1.0':'https://creativecommons.org/publicdomain/zero/1.0/'}
+PROPRIETARY={'Mixkit':('Mixkit Free License','/license/'),
+             'Pixabay Music':('Pixabay Content License','/service/terms/'),
+             'StreamBeats':('StreamBeats License','/licensing/')}
+def license_url(item):
+    return STANDARD.get(item['license'],item['terms_url'])
+
+def standard(text):
+    matches=set()
+    for m in re.finditer(r'(?i)(?:\bcc[ -]*by|creative commons\s*:?\s*(?:/\s*)?(?:by\s*)?(?:attribution\s*)?|creativecommons.org/licenses/by/)\s*(2\.0|2\.5|3\.0|4\.0)\b',text):
+        if not re.search(r'(?i)\b(?:by|attribution)\b',m[0]):continue
+        matches.add('CC BY '+m[1])
+    if re.search(r'(?i)\bCC0(?: 1\.0)?\b|creativecommons.org/publicdomain/zero/1.0/',text):matches.add('CC0 1.0')
+    return next(iter(matches)) if len(matches)==1 else None
+
+def grant(item):
+    from urllib.parse import urlsplit
+    obs,terms,name,kind=(item[k] for k in ('observation','terms','source','license'))
+    prod.require(prod.words(terms) and len(terms)<=64000 and len(obs)<=32000,'missing or oversized terms')
+    combined=obs+' '+terms
+    # A grant covering both commercial and noncommercial use is affirmative.
+    checked=re.sub(r'(?i)commercial or non-commercial purposes','commercial purposes',combined)
+    prod.require(not DENY.search(checked) and not re.search(
+        r'(?i)\b(?:no (?:commercial|social|edits?|adaptation|attribution[- ]free|derivative|monetization|advertising)|'
+        r'(?:not|never|cannot|may not|must not|prohibited to) (?:be )?(?:use[d]? (?:for|on|in) (?:commercial|videos?|youtube|instagram|social|ads)|commercial|licensed|monetiz\w*|trim\w*|edit\w*)|'
+        r'(?:commercial|instagram|youtube|sync|monetization|editing|advertising)(?: use)? (?:requires?|is not|prohibited|excluded|forbidden)|'
+        r'(?:used as.is|no derivatives|must remain unmodified|no remix|as.is only|without modification|may not modify|share[ -]?alike|no[ -]?derivs?|rights reserved|licen[cs]e fee required|additional license required|only in (?:the )?UK))\b',checked),
+        'conflicting or restricted grant')
+    prod.require(not re.search(r'(?i)\b(?:CC[- ]?BY[- ]?(?:NC|ND|SA)|no (?:youtube|instagram)|not (?:in the )?public domain|must (?:be )?use[d]? as.is|cannot be modified|no commercial reproduction|prohibited for commercial|not approved for commercial|not allowed on|excluding (?:instagram|youtube))\b',checked),'incompatible grant')
+    if kind in STANDARD:
+        prod.require(standard(obs)==kind==standard(terms),'no matching unambiguous standard grant')
+        if kind.startswith('CC BY'):
+            prod.require(prod.words(item.get('credit')) and item['title'] in item['credit'] and
+                    item['artist'] in item['credit'],'incomplete credit')
+        return
+    if kind=='Public Domain':
+        prod.require(name=='Open Music Archive' and re.search(r'license:\s*public domain',obs,re.I) and
+          all(re.search(q,terms,re.I) for q in (r'public domain',r'worldwide|all jurisdictions',r'recording',r'composition|underlying work'))
+          and not re.search('unclear|may be|check your|depending on|territor|UK only|not worldwide',combined,re.I),
+          'both works must be unambiguously public domain worldwide')
+        return
+    expected,urlpath=PROPRIETARY.get(name,(None,None))
+    prod.require(expected and kind==expected and (not urlpath or urlsplit(item['terms_url']).path.rstrip('/')==urlpath.rstrip('/')),
+                 'wrong terms page')
+    prod.require(not re.search(r'(?i)(?:content id|registered with|third.party clearance|requires? attribution|additional permission)',obs),
+                 'unresolved claim or credit condition')
+    def has(text,*patterns):
+        prod.require(all(re.search(q,text,re.I) for q in patterns),'missing explicit '+kind+' grant')
+    if name=='Pixabay Music':
+        has(obs,'Pixabay Content License')
+        has(terms,'content license','worldwide','royalty-free right to download, use, copy, modify or adapt the content for commercial',
+            'combination of images, videos, audio','not standalone','cannot sell or distribute')
+    elif name=='Mixkit':
+        has(obs,'Mixkit (?:Free |Stock Music (?:Free )?)?License')
+        has(terms,'stock music','free licen[cs]e',r'commercial (?:projects|use)|online (?:advertis|ads)',r'YouTube|online videos',
+            r'social media|Instagram',r'modify|adapt|edit|incorporat|part of (?:a|an|your) (?:larger|end|video)',r'no attribution|attribution (?:is )?not required|don.t have to credit')
+    elif name=='StreamBeats':
+        has(obs,'StreamBeats')
+        has(terms,'StreamBeats','perpetual','commercial','moneti[sz]',r'synchroni[sz]|videos?',r'\b(?:edit|trim|modify|adapt)(?:ting|ming|ing)?\b',
+            'YouTube',r'Instagram|all social media',r'no attribution|attribution (?:is )?not required')
+    prod.require(not standard(obs),'competing license')
+
+def assess(item):
+    name=item['source']
+    row=usable_catalog().get(name)
+    prod.require(row and name!='NCS','source unavailable for automated licensing')
+    for key in ('page','file_url','terms_url'):
+        prod.require(permitted(item[key],row['domain']),'unapproved origin')
+    prod.require(row['route']==item['route'] and item['transport']==('browser-download' if row['tier']==2 else 'direct'),
+                 'missing required acquisition route')
+    obs=item['observation']
+    terms=item['terms']
+    prod.require(all(prod.words(item[k]) and len(item[k])<=220 and not re.search(r'[\r\n\x00]',item[k]) for k in ('title','artist')),
+                 'missing track identity')
+    prod.require(item['title'].casefold() in obs.casefold() and
+        (item['artist'].casefold() in obs.casefold() or name=='TeknoAXE' and item['artist']=='TeknoAXE'),
+        'artist or title not on the track page')
+    grant(item)
+    prod.require(not re.search(r'[\r\n\x00]',item.get('credit','')),'malformed credit')
+    prod.require(not re.search(r'(?:content id registered|registered (?:in|with) content id|usage (?:is )?restricted|permission (?:is )?required|claim[- ]?release required|no (?:editing|trimming|synchronization))',terms+' '+obs,re.I),
+                 'unresolved extra restrictions')
+    if name=='Incompetech':
+        prod.require('creativecommons.org/licenses/by/4.0/' in obs and 'Attribution Code' in obs
+                     and 'Kevin MacLeod (incompetech.com)' in obs,'unrecognized credit')
+    credit=item.get('credit') or (item['title']+' by '+item['artist'])
+    return credit+' | '+item['page']+' | '+license_url(item)+' | Edited and mixed with dialogue for this video.'
+
+def license_text(item,day):
+    credit=assess(item)
+    fields={'Track':item['title'],'Track SHA-256':item['sha256'],'Artist':item['artist'],
+            'Source':item['source'],'Track URL':item['page'],'License':item['license'],
+            'License URL':license_url(item),'Date checked':day,'Attribution':credit,
+            'Monetization':'Commercial video use under '+item['license']+' subject to the recorded conditions',
+            'Content ID':'No claim immunity. Do not register the music. Preserve this evidence.',
+            'Restrictions':'Preserve credit, source, license and edit notice. No endorsement, extra restrictions or standalone redistribution.'}
+    fields.update({key:'permitted' for key in ('Synchronization','Trimming','Commercial promotional use','YouTube','Instagram')})
+    return ''.join(f'{k}: {v}\n' for k,v in fields.items())
+
+def verify_receipt(p,state,track,sel,fields,files):
+    path=(p/sel['acquisition']).resolve()
+    prod.require(p.resolve() in path.parents and files.digest(path)==sel['acquisition_sha256'],
+                 'missing or altered acquisition')
+    rec=files.json(path)
+    item=rec['recording']
+    prod.require(rec['run']==state['run_id'] and rec['completed'] is True and rec['prompted'] is False
+          and rec['owner_action'] is False and rec['credentials'] is False and rec['checked']==fields['date checked']
+          and date.fromisoformat(rec['checked'])<=date.today() and item['bytes']==(p/track['file']).stat().st_size
+          and item['sha256']==sel['track_sha256'] and all(item[k]==track[k] for k in ('source','title','artist'))
+          and item['page']==fields['track url'] and item['license']==fields['license']
+          and fields['artist']==item['artist'] and fields['license url']==license_url(item) and fields['attribution']==assess(item),
+          'transfer evidence, credit and selected audio must agree')
+    expected=license_text(item,rec['checked'])
+    prod.require(all(fields.get(k.lower())==v for k,v in (line.split(': ',1) for line in expected.splitlines())),
+                 'rights fields changed')
+    if state.get('mode')=='desktop':
+        from dashboard import check_track
+        check_track(item,state.get('music_preferences',{}))
+        prod.require(rec.get('screened_instrumental') is True and rec.get('pool_sources',0)>=1,'missing automatic screening or pool')
+
+        # Bind the actual successful session, visited pool and raw download
+        # to the same named selection. Never substitute a cached music file.
+        listing=p/sel.get('search_file','SEARCH.json')
+        prod.require(prod.sha(listing)==sel['search_sha256'],'search history changed')
+        entries=prod.read(listing)['attempts']
+        order=list(catalog())
+        prod.require([o['source'] for o in entries]==order[:len(entries)] and
+                     len(entries)<=len(order),'unexpected source order')
+        complete={o['source']:o['completed'] for o in entries if type(o['completed'])==int and o['completed']>0}
+        prod.require(len(complete)==rec['pool_sources'] and item['source'] in complete and
+                     'NCS' not in complete,'invalid pool')
+        if len(complete)==1:
+            prod.require(len(entries)==len(order) and all(o['completed'] or prod.words(o.get('reason')) for o in entries),
+                         'single source requires exhausted catalog and recorded failures')
+        for name,count in complete.items():
+            folder=listing.parent/'music'/str(order.index(name))
+            observed=prod.read(folder/'observed.json')
+            prod.require(observed['source']==name and observed['completed'] is True and
+                         len(observed['items'])==count and not folder.is_symlink(),'incomplete session')
+            if name==item['source']:
+                prod.require(item in observed['items'] and (folder/item['file'])==(p/track['file']) and
+                             not (p/track['file']).is_symlink(),'selected file missing from session')

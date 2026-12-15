@@ -1,1 +1,110 @@
-IiIiQnVpbGQgYSBzZWxmLWNvbnRhaW5lZCBBcHBsZSBzaWxpY29uIGJ1bmRsZSBmcm9tIHBpbm5lZCByZWxlYXNlIGlucHV0cy4gRGV2ZWxvcGVyIHVzZSBvbmx5LiIiIgppbXBvcnQgYXJncGFyc2UsaGFzaGxpYixqc29uLG9zLHBsaXN0bGliLHNodXRpbCxzdWJwcm9jZXNzLHN5cyx0YXJmaWxlLHRlbXBmaWxlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHVybGxpYi5yZXF1ZXN0IGltcG9ydCB1cmxvcGVuClNSQz1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpJTlBVVFM9ewogJ2VsZWN0LnppcCc6KCdodHRwczovL2dpdGh1Yi5jb20vZWxlY3Ryb24vZWxlY3Ryb24vcmVsZWFzZXMvZG93bmxvYWQvdjQ1LjcuMC9lbGVjdHJvbi12NDUuNy4wLWRhcndpbi1hcm02NC56aXAnLAogICAgICAgICAgICAgICc2Y2NkZWQ4NjlhMTIxMTIyNWFlOTQyNThhMDk4ODQyOWZlMDJhZWRiZGFmZDk3OWUwOWZiOTFjOTQ0NWEwMWIzJyksCiAncHlhcm0udGFyLmd6JzooJ2h0dHBzOi8vZ2l0aHViLmNvbS9hc3RyYWwtc2gvcHl0aG9uLWJ1aWxkLXN0YW5kYWxvbmUvcmVsZWFzZXMvZG93bmxvYWQvMjAyNjEyMTEvY3B5dGhvbi0zLjEyLjE2JTJCMjAyNjEyMTEtYWFyY2g2NC1hcHBsZS1kYXJ3aW4taW5zdGFsbF9vbmx5X3N0cmlwcGVkLnRhci5neicsCiAgICAgICAgICAgICAgJzNiZDBiZWQ4YmU0OTZjZTE1YWI3Y2Q0ZTZkMDQyNmE0M2Q3MmMyMzhjM2UxMDFhNjE4ZjA3OGI4MjA0Y2U5MzcnKSwKICdmZm1wZWctOS4wLjEtbWFjb3MtYXJtNjQuemlwJzooJ2h0dHBzOi8vZ2l0aHViLmNvbS92aWRlby1jb21tYW5kZXIvZmZtcGVnLWJ1aWxkZXIvcmVsZWFzZXMvZG93bmxvYWQvdjkuMC4xLTQvZmZtcGVnLTkuMC4xLW1hY29zLWFybTY0LnppcCcsCiAgICAgICAgICAgICAgJ2QwMzg0NTY1ZmM2NTYwNTdmYjU0NzcwNGRjZjA5MWQzMDEzZmIxOGEyNzk4MWZkMGQxYzk4YjA1MzIwOGQ2YTInKSwKICdjaHJvbWUuemlwJzooJ2h0dHBzOi8vc3RvcmFnZS5nb29nbGVhcGlzLmNvbS9jaHJvbWUtZm9yLXRlc3RpbmctcHVibGljLzE1MS4wLjc5MjIuMzQvbWFjLWFybTY0L2Nocm9tZS1oZWFkbGVzcy1zaGVsbC1tYWMtYXJtNjQuemlwJywKICAgICAgICAgICAgICAnY2I0NmEzMzZkYmUzZDZmMTMzOWM1MDM5YzMwODNlNGU1ZGQ4ZTQzNzk3MTA3OTBlMzRmOGY0YTg2NWUyNDUyZCcpfQpkZWYgZGlnZXN0KGYpOgogICAgd2l0aCBmLm9wZW4oJ3JiJykgYXMgaDpyZXR1cm4gaGFzaGxpYi5maWxlX2RpZ2VzdChoLCdzaGEyNTYnKS5oZXhkaWdlc3QoKQpkZWYgb2J0YWluKGNhY2hlLG5hbWUsdXJsLGV4cGVjdGVkKToKICAgIGl0ZW09Y2FjaGUvbmFtZQogICAgaXRlbS5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLGV4aXN0X29rPVRydWUpCiAgICBpZiBub3QgaXRlbS5leGlzdHMoKToKICAgICAgICB0bXA9aXRlbS53aXRoX3N1ZmZpeCgnLnBhcnQnKQogICAgICAgIHdpdGggdXJsb3Blbih1cmwsdGltZW91dD0xODApIGFzIHNvdXJjZSx0bXAub3Blbignd2InKSBhcyBkZXN0OgogICAgICAgICAgICBzaHV0aWwuY29weWZpbGVvYmooc291cmNlLGRlc3QpCiAgICAgICAgaWYgZGlnZXN0KHRtcCkhPWV4cGVjdGVkOnJhaXNlIFZhbHVlRXJyb3IoJ1VudmVyaWZpZWQgaW5wdXQgJytuYW1lKQogICAgICAgIHRtcC5yZXBsYWNlKGl0ZW0pCiAgICBpZiBkaWdlc3QoaXRlbSkhPWV4cGVjdGVkOnJhaXNlIFZhbHVlRXJyb3IoJ0NoYW5nZWQgaW5wdXQgJytuYW1lKQogICAgcmV0dXJuIGl0ZW0KZGVmIHJ1bigqYXJncyk6CiAgICBzdWJwcm9jZXNzLnJ1bihsaXN0KG1hcChzdHIsYXJncykpLGNoZWNrPVRydWUpCmRlZiByZXNvdXJjZXMocmVzLGNhY2hlKToKICAgIGZvciBmb2xkZXIgaW4gKCdlbmdpbmUvc2NyaXB0cycsJ2VuZ2luZS9yZWZlcmVuY2VzJywnYXBwJywnbW9kZWwnKToKICAgICAgICBkc3Q9cmVzL2ZvbGRlcgogICAgICAgIGlmIGRzdC5leGlzdHMoKTpzaHV0aWwucm10cmVlKGRzdCkKICAgICAgICBkc3QubWtkaXIocGFyZW50cz1UcnVlKQogICAgZm9yIHN1Yix0eXBlcyBpbiBbKCdzY3JpcHRzJywoJy5weScsJy5qc29uJykpLCgncmVmZXJlbmNlcycsKCcubWQnLCkpLCgnZGVza3RvcCcsKCcuanMnLCcuY2pzJywnLmNzcycsJy5qc29uJywnLmh0bWwnKSldOgogICAgICAgIGZvciBmIGluIChTUkMvc3ViKS5pdGVyZGlyKCk6CiAgICAgICAgICAgIGlmIGYuc3VmZml4IGluIHR5cGVzOnNodXRpbC5jb3B5MihmLHJlcy8oJ2FwcCcgaWYgc3ViPT0nZGVza3RvcCcgZWxzZSAnZW5naW5lLycrc3ViKS9mLm5hbWUpCiAgICBmb3IgbmFtZSxoIGluIGpzb24ubG9hZHMoKFNSQy8nc2NyaXB0cy9tb2RlbC5qc29uJykucmVhZF90ZXh0KCkpLml0ZW1zKCk6CiAgICAgICAgaWYgbmFtZT09J21vZGVsLmJpbic6Y29udGludWUKICAgICAgICBwPW9idGFpbihjYWNoZSwndHVyYm8vJytuYW1lLCdodHRwczovL2h1Z2dpbmdmYWNlLmNvL2RlZXBkbWwvZmFzdGVyLXdoaXNwZXItbGFyZ2UtdjMtdHVyYm8tY3QyL3Jlc29sdmUvNGRmOTBmNzUzMjExNDhjM2EyOWE5ZTIzNTFiN2RkZjhmNWIxMTVhOC8nK25hbWUsaCkKICAgICAgICBzaHV0aWwuY29weTIocCxyZXMvJ21vZGVsJy9uYW1lKQogICAgZm9yIGYgaW4gKFNSQy8ndG9vbHMvd2hpc3Blci1MSUNFTlNFJyxTUkMvJ0xJQ0VOU0UnLFNSQy8nVEhJUkQtUEFSVFkubWQnKToKICAgICAgICBzaHV0aWwuY29weTIoZixyZXMvZi5uYW1lKQogICAgaGFzaGVzPXtzdHIoZi5yZWxhdGl2ZV90byhyZXMpKTpkaWdlc3QoZikgZm9yIGZvbGRlciBpbiAoJ2VuZ2luZScsJ2FwcCcsJ21vZGVsJykKICAgICAgICAgICAgZm9yIGYgaW4gc29ydGVkKChyZXMvZm9sZGVyKS5yZ2xvYignKicpKSBpZiBmLmlzX2ZpbGUoKX0KICAgIChyZXMvJ3J1bnRpbWUuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhoYXNoZXMsaW5kZW50PTIpKydcbicpCmRlZiBidW5kbGUod2hlcmUsY2FjaGUpOgogICAgZm9yIGssKHVybCxoKSBpbiBJTlBVVFMuaXRlbXMoKToKICAgICAgICBzb3VyY2U9b2J0YWluKGNhY2hlLGssdXJsLGgpCiAgICAgICAgaWYgay5lbmRzd2l0aCgnLnppcCcpOnJ1bigndW56aXAnLCctcW8nLHNvdXJjZSwnLWQnLHdoZXJlKQogICAgYXBwPXdoZXJlLydTaXpsZWN1dC5hcHAnCiAgICAod2hlcmUvJ0VsZWN0cm9uLmFwcCcpLnJlbmFtZShhcHApCiAgICBpbmZvPWFwcC8nQ29udGVudHMvSW5mby5wbGlzdCcKICAgIHBsaXN0PXBsaXN0bGliLmxvYWRzKGluZm8ucmVhZF9ieXRlcygpKQogICAgZm9yIGtleSBpbiBsaXN0KHBsaXN0KToKICAgICAgICBpZiBrZXkuZW5kc3dpdGgoJ1VzYWdlRGVzY3JpcHRpb24nKSBvciBrZXkgaW4gKCdFbGVjdHJvbkFzYXJJbnRlZ3JpdHknLCdOU0FwcFRyYW5zcG9ydFNlY3VyaXR5Jyk6ZGVsIHBsaXN0W2tleV0KICAgIHBsaXN0LnVwZGF0ZShDRkJ1bmRsZURpc3BsYXlOYW1lPSdTaXpsZWN1dCcsQ0ZCdW5kbGVOYW1lPSdTaXpsZWN1dCcsQ0ZCdW5kbGVFeGVjdXRhYmxlPSdTaXpsZWN1dCcsCiAgICAgICBDRkJ1bmRsZUljb25GaWxlPSdTaXpsZWN1dC5pY25zJyxDRkJ1bmRsZUlkZW50aWZpZXI9J2NvbS5hZ3kuc2l6bGVjdXQnLENGQnVuZGxlVmVyc2lvbj0nMy4wLjAnLAogICAgICAgQ0ZCdW5kbGVTaG9ydFZlcnNpb25TdHJpbmc9JzMuMC4wJyxMU01pbmltdW1TeXN0ZW1WZXJzaW9uPScxNC4wJyxMU0FwcGxpY2F0aW9uQ2F0ZWdvcnlUeXBlPSdwdWJsaWMuYXBwLWNhdGVnb3J5LnZpZGVvJykKICAgIGluZm8ud3JpdGVfYnl0ZXMocGxpc3RsaWIuZHVtcHMocGxpc3QpKQogICAgKGFwcC8nQ29udGVudHMvTWFjT1MvRWxlY3Ryb24nKS5yZW5hbWUoYXBwLydDb250ZW50cy9NYWNPUy9TaXpsZWN1dCcpCiAgICAjIEVsZWN0cm9uIGRlcml2ZXMgaXRzIGhlbHBlciBleGVjdXRhYmxlIHBhdGggZnJvbSB0aGUgbWFpbiBleGVjdXRhYmxlIG5hbWUuCiAgICBmb3IgaGVscGVyIGluIGxpc3QoKGFwcC8nQ29udGVudHMvRnJhbWV3b3JrcycpLmdsb2IoJ0VsZWN0cm9uIEhlbHBlciouYXBwJykpOgogICAgICAgIG5ldz1oZWxwZXIuc3RlbS5yZXBsYWNlKCdFbGVjdHJvbicsJ1NpemxlY3V0JykKICAgICAgICBwbGlzdGZpbGU9aGVscGVyLydDb250ZW50cy9JbmZvLnBsaXN0JwogICAgICAgIHN1Yj1wbGlzdGxpYi5sb2FkcyhwbGlzdGZpbGUucmVhZF9ieXRlcygpKQogICAgICAgIHN1Yi51cGRhdGUoQ0ZCdW5kbGVOYW1lPW5ldyxDRkJ1bmRsZURpc3BsYXlOYW1lPW5ldyxDRkJ1bmRsZUV4ZWN1dGFibGU9bmV3LAogICAgICAgICAgICAgICAgICAgQ0ZCdW5kbGVJZGVudGlmaWVyPSdjb20uYWd5LnNpemxlY3V0LmhlbHBlcicrKCcnIGlmIG5ldz09J1NpemxlY3V0IEhlbHBlcicgZWxzZSAnLicrbmV3LnNwbGl0KCcoJylbLTFdLnJzdHJpcCgnKScpLmxvd2VyKCkpLAogICAgICAgICAgICAgICAgICAgQ0ZCdW5kbGVWZXJzaW9uPSczLjAuMCcsQ0ZCdW5kbGVTaG9ydFZlcnNpb25TdHJpbmc9JzMuMC4wJykKICAgICAgICBwbGlzdGZpbGUud3JpdGVfYnl0ZXMocGxpc3RsaWIuZHVtcHMoc3ViKSkKICAgICAgICAoaGVscGVyLydDb250ZW50cy9NYWNPUycvaGVscGVyLnN0ZW0pLnJlbmFtZShoZWxwZXIvJ0NvbnRlbnRzL01hY09TJy9uZXcpCiAgICAgICAgaGVscGVyLnJlbmFtZShoZWxwZXIud2l0aF9uYW1lKG5ldysnLmFwcCcpKQogICAgcj1hcHAvJ0NvbnRlbnRzL1Jlc291cmNlcycKICAgIChyLydkZWZhdWx0X2FwcC5hc2FyJykudW5saW5rKCkKICAgIChyLydlbGVjdHJvbi5pY25zJykudW5saW5rKG1pc3Npbmdfb2s9VHJ1ZSkKICAgIHNodXRpbC5jb3B5MihTUkMvJ2Rlc2t0b3AvU2l6bGVjdXQuaWNucycsci8nU2l6bGVjdXQuaWNucycpCiAgICAod2hlcmUvJ0xJQ0VOU0UnKS5yZW5hbWUoci8nRWxlY3Ryb24tTElDRU5TRScpCiAgICAod2hlcmUvJ0xJQ0VOU0VTLmNocm9taXVtLmh0bWwnKS5yZW5hbWUoci8nTElDRU5TRVMuY2hyb21pdW0uaHRtbCcpCiAgICAod2hlcmUvJ2Nocm9tZS1oZWFkbGVzcy1zaGVsbC1tYWMtYXJtNjQnKS5yZW5hbWUoci8nYnJvd3NlcicpCiAgICAod2hlcmUvJ21hY29zLWFybTY0JykucmVuYW1lKHIvJ21lZGlhJykKICAgIHdpdGggdGFyZmlsZS5vcGVuKGNhY2hlLydweWFybS50YXIuZ3onKSBhcyB0OnQuZXh0cmFjdGFsbChyLGZpbHRlcj0nZGF0YScpCiAgICBzcD1yLydweXRob24vbGliL3B5dGhvbjMuMTIvc2l0ZS1wYWNrYWdlcycKICAgIHNodXRpbC5ybXRyZWUoc3AsaWdub3JlX2Vycm9ycz1UcnVlKQogICAgZXh0cmE9WyctLW5vLWluZGV4JywnLS1maW5kLWxpbmtzJyxjYWNoZS8nd2hlZWxzJ10gaWYgKGNhY2hlLyd3aGVlbHMnKS5pc19kaXIoKSBlbHNlIFtdCiAgICBydW4oc3lzLmV4ZWN1dGFibGUsJy1tJywncGlwJywnLS1pc29sYXRlZCcsJy0tZGlzYWJsZS1waXAtdmVyc2lvbi1jaGVjaycsJ2luc3RhbGwnLCctLW5vLWlucHV0JywKICAgICAgICAnLS1uby1kZXBzJywnLS1yZXF1aXJlLWhhc2hlcycsJy0tb25seS1iaW5hcnk9OmFsbDonLCctLW5vLWNvbXBpbGUnLCctLXRhcmdldCcsc3AsCiAgICAgICAgJy0tcGxhdGZvcm0nLCdtYWNvc3hfMTRfMF9hcm02NCcsJy0taW1wbGVtZW50YXRpb24nLCdjcCcsJy0tcHl0aG9uLXZlcnNpb24nLCczLjEyJywnLS1hYmknLCdjcDMxMicsCiAgICAgICAgKmV4dHJhLCctcicsU1JDLydyZXF1aXJlbWVudHMudHh0JykKICAgIHNodXRpbC5ybXRyZWUoc3AvJ2JpbicsaWdub3JlX2Vycm9ycz1UcnVlKQogICAgZm9yIGYgaW4gKHIvJ3B5dGhvbi9iaW4nKS5pdGVyZGlyKCk6CiAgICAgICAgaWYgZi5uYW1lIG5vdCBpbiAoJ3B5dGhvbicsJ3B5dGhvbjMnLCdweXRob24zLjEyJyk6Zi51bmxpbmsoKQogICAgZm9yIGYgaW4gW3IvJ2Jyb3dzZXIvY2hyb21lLWhlYWRsZXNzLXNoZWxsJyxyLydweXRob24vYmluL3B5dGhvbjMuMTInLHNwLydwbGF5d3JpZ2h0L2RyaXZlci9ub2RlJywKICAgICAgICAgICAgICByLydtZWRpYS9iaW4vZmZtcGVnJyxyLydtZWRpYS9iaW4vZmZwcm9iZScsYXBwLydDb250ZW50cy9NYWNPUy9TaXpsZWN1dCddOmYuY2htb2QoMG83NTUpCiAgICByZXNvdXJjZXMocixjYWNoZSkKICAgIHJldHVybiBhcHAKZGVmIG1haW4oKToKICAgIHA9YXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249X19kb2NfXykKICAgIHAuYWRkX2FyZ3VtZW50KCctLWNhY2hlJyx0eXBlPVBhdGgsZGVmYXVsdD1QYXRoLmhvbWUoKS8nTGlicmFyeS9DYWNoZXMvU2l6bGVjdXRCdWlsZCcpCiAgICBwLmFkZF9hcmd1bWVudCgnLS1vdXRwdXQnLHR5cGU9UGF0aCxkZWZhdWx0PVNSQy8nZGlzdC9TaXpsZWN1dC5hcHAnKQogICAgYT1wLnBhcnNlX2FyZ3MoKQogICAgdGFyZ2V0PWEub3V0cHV0LmFic29sdXRlKCkKICAgIGlmIHRhcmdldC5leGlzdHMoKSBvciB0YXJnZXQubmFtZSE9J1NpemxlY3V0LmFwcCc6cC5lcnJvcignQ2hvb3NlIGEgbmV3IG91dHB1dCBmb2xkZXIgZW5kaW5nIGluIFNpemxlY3V0LmFwcCcpCiAgICB0YXJnZXQucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSxleGlzdF9vaz1UcnVlKQogICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoZGlyPXRhcmdldC5wYXJlbnQpIGFzIHdvcms6CiAgICAgICAgYXBwPWJ1bmRsZShQYXRoKHdvcmspLGEuY2FjaGUucmVzb2x2ZSgpKQogICAgICAgIHJ1bihzeXMuZXhlY3V0YWJsZSwnLUInLFNSQy8ndG9vbHMvYXVkaXQucHknLGFwcCkKCiAgICAgICAgYXBwLnJlbmFtZSh0YXJnZXQpCiAgICBwcmludCgnQnVpbHQnLHRhcmdldCkKaWYgX19uYW1lX189PSdfX21haW5fXyc6bWFpbigpCg==
+"""Build a self-contained Apple silicon bundle from pinned release inputs. Developer use only."""
+import argparse,hashlib,json,os,plistlib,shutil,subprocess,sys,tarfile,tempfile
+from pathlib import Path
+from urllib.request import urlopen
+SRC=Path(__file__).resolve().parents[1]
+INPUTS={
+ 'elect.zip':('https://github.com/electron/electron/releases/download/v45.7.0/electron-v45.7.0-darwin-arm64.zip',
+              '6ccded869a1211225ae94258a0988429fe02aedbdafd979e09fb91c9445a01b3'),
+ 'pyarm.tar.gz':('https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-aarch64-apple-darwin-install_only_stripped.tar.gz',
+              '3bd0bed8be496ce15ab7cd4e6d0426a43d72c238c3e101a618f078b8204ce937'),
+ 'ffmpeg-9.0.1-macos-arm64.zip':('https://github.com/video-commander/ffmpeg-builder/releases/download/v9.0.1-4/ffmpeg-9.0.1-macos-arm64.zip',
+              'd0384565fc656057fb547704dcf091d3013fb18a27981fd0d1c98b053208d6a2'),
+ 'chrome.zip':('https://storage.googleapis.com/chrome-for-testing-public/151.0.7922.34/mac-arm64/chrome-headless-shell-mac-arm64.zip',
+              'cb46a336dbe3d6f1339c5039c3083e4e5dd8e4379710790e34f8f4a865e2452d')}
+def digest(f):
+    with f.open('rb') as h:return hashlib.file_digest(h,'sha256').hexdigest()
+def obtain(cache,name,url,expected):
+    item=cache/name
+    item.parent.mkdir(parents=True,exist_ok=True)
+    if not item.exists():
+        tmp=item.with_suffix('.part')
+        with urlopen(url,timeout=180) as source,tmp.open('wb') as dest:
+            shutil.copyfileobj(source,dest)
+        if digest(tmp)!=expected:raise ValueError('Unverified input '+name)
+        tmp.replace(item)
+    if digest(item)!=expected:raise ValueError('Changed input '+name)
+    return item
+def run(*args):
+    subprocess.run(list(map(str,args)),check=True)
+def resources(res,cache):
+    for folder in ('engine/scripts','engine/references','app','model'):
+        dst=res/folder
+        if dst.exists():shutil.rmtree(dst)
+        dst.mkdir(parents=True)
+    for sub,types in [('scripts',('.py','.json')),('references',('.md',)),('desktop',('.js','.cjs','.css','.json','.html'))]:
+        for f in (SRC/sub).iterdir():
+            if f.suffix in types:shutil.copy2(f,res/('app' if sub=='desktop' else 'engine/'+sub)/f.name)
+    for name,h in json.loads((SRC/'scripts/model.json').read_text()).items():
+        if name=='model.bin':continue
+        p=obtain(cache,'turbo/'+name,'https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/'+name,h)
+        shutil.copy2(p,res/'model'/name)
+    for f in (SRC/'tools/whisper-LICENSE',SRC/'LICENSE',SRC/'THIRD-PARTY.md'):
+        shutil.copy2(f,res/f.name)
+    hashes={str(f.relative_to(res)):digest(f) for folder in ('engine','app','model')
+            for f in sorted((res/folder).rglob('*')) if f.is_file()}
+    (res/'runtime.json').write_text(json.dumps(hashes,indent=2)+'\n')
+def bundle(where,cache):
+    for k,(url,h) in INPUTS.items():
+        source=obtain(cache,k,url,h)
+        if k.endswith('.zip'):run('unzip','-qo',source,'-d',where)
+    app=where/'Sizlecut.app'
+    (where/'Electron.app').rename(app)
+    info=app/'Contents/Info.plist'
+    plist=plistlib.loads(info.read_bytes())
+    for key in list(plist):
+        if key.endswith('UsageDescription') or key in ('ElectronAsarIntegrity','NSAppTransportSecurity'):del plist[key]
+    plist.update(CFBundleDisplayName='Sizlecut',CFBundleName='Sizlecut',CFBundleExecutable='Sizlecut',
+       CFBundleIconFile='Sizlecut.icns',CFBundleIdentifier='com.agy.sizlecut',CFBundleVersion='3.0.0',
+       CFBundleShortVersionString='3.0.0',LSMinimumSystemVersion='14.0',LSApplicationCategoryType='public.app-category.video')
+    info.write_bytes(plistlib.dumps(plist))
+    (app/'Contents/MacOS/Electron').rename(app/'Contents/MacOS/Sizlecut')
+    # Electron derives its helper executable path from the main executable name.
+    for helper in list((app/'Contents/Frameworks').glob('Electron Helper*.app')):
+        new=helper.stem.replace('Electron','Sizlecut')
+        plistfile=helper/'Contents/Info.plist'
+        sub=plistlib.loads(plistfile.read_bytes())
+        sub.update(CFBundleName=new,CFBundleDisplayName=new,CFBundleExecutable=new,
+                   CFBundleIdentifier='com.agy.sizlecut.helper'+('' if new=='Sizlecut Helper' else '.'+new.split('(')[-1].rstrip(')').lower()),
+                   CFBundleVersion='3.0.0',CFBundleShortVersionString='3.0.0')
+        plistfile.write_bytes(plistlib.dumps(sub))
+        (helper/'Contents/MacOS'/helper.stem).rename(helper/'Contents/MacOS'/new)
+        helper.rename(helper.with_name(new+'.app'))
+    r=app/'Contents/Resources'
+    (r/'default_app.asar').unlink()
+    (r/'electron.icns').unlink(missing_ok=True)
+    shutil.copy2(SRC/'desktop/Sizlecut.icns',r/'Sizlecut.icns')
+    (where/'LICENSE').rename(r/'Electron-LICENSE')
+    (where/'LICENSES.chromium.html').rename(r/'LICENSES.chromium.html')
+    (where/'chrome-headless-shell-mac-arm64').rename(r/'browser')
+    (where/'macos-arm64').rename(r/'media')
+    with tarfile.open(cache/'pyarm.tar.gz') as t:t.extractall(r,filter='data')
+    sp=r/'python/lib/python3.12/site-packages'
+    shutil.rmtree(sp,ignore_errors=True)
+    extra=['--no-index','--find-links',cache/'wheels'] if (cache/'wheels').is_dir() else []
+    run(sys.executable,'-m','pip','--isolated','--disable-pip-version-check','install','--no-input',
+        '--no-deps','--require-hashes','--only-binary=:all:','--no-compile','--target',sp,
+        '--platform','macosx_14_0_arm64','--implementation','cp','--python-version','3.12','--abi','cp312',
+        *extra,'-r',SRC/'requirements.txt')
+    shutil.rmtree(sp/'bin',ignore_errors=True)
+    for f in (r/'python/bin').iterdir():
+        if f.name not in ('python','python3','python3.12'):f.unlink()
+    for f in [r/'browser/chrome-headless-shell',r/'python/bin/python3.12',sp/'playwright/driver/node',
+              r/'media/bin/ffmpeg',r/'media/bin/ffprobe',app/'Contents/MacOS/Sizlecut']:f.chmod(0o755)
+    resources(r,cache)
+    return app
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--cache',type=Path,default=Path.home()/'Library/Caches/SizlecutBuild')
+    p.add_argument('--output',type=Path,default=SRC/'dist/Sizlecut.app')
+    a=p.parse_args()
+    target=a.output.absolute()
+    if target.exists() or target.name!='Sizlecut.app':p.error('Choose a new output folder ending in Sizlecut.app')
+    target.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=target.parent) as work:
+        app=bundle(Path(work),a.cache.resolve())
+        run(sys.executable,'-B',SRC/'tools/audit.py',app)
+
+        app.rename(target)
+    print('Built',target)
+if __name__=='__main__':main()

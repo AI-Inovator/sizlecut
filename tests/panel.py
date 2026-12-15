@@ -1,1 +1,88 @@
-IiIiV29ya2VyLWxldmVsIGRhc2hib2FyZCBhY2NlcHRhbmNlIGNoZWNrcyB3aXRoIGFjdHVhbCBGRm1wZWcgYW5kIHN5bnRoZXRpYyBjYXRhbG9nIGV2aWRlbmNlLiIiIgpmcm9tIHdvcmtmbG93IGltcG9ydCAqCmltcG9ydCBkYXNoYm9hcmQgYXMgcGFuZWwsbW9uaXRvcgpkZWYgbGlzdGVkKG5hbWVzLHJvb3QsZm9sZGVyKToKICAgIGZvciBuYW1lLGl0ZW1zLHdoeSBpbiBzb3VyY2UobmFtZXMscm9vdCxmb2xkZXIpOgogICAgICAgIGlmIGl0ZW1zOgogICAgICAgICAgICBmb3IgaXRlbSBpbiBpdGVtczppdGVtWydvYnNlcnZhdGlvbiddKz0nIEhvdXNlJwogICAgICAgICAgICBwYXJlbnQ9Zm9sZGVyL3N0cihsaXN0KGdhdGUuY2F0YWxvZygpKS5pbmRleChuYW1lKSkKICAgICAgICAgICAgcHJvZC53cml0ZShwYXJlbnQvJ29ic2VydmVkLmpzb24nLGRpY3Qoc291cmNlPW5hbWUsY29tcGxldGVkPVRydWUsaXRlbXM9aXRlbXMpKQogICAgICAgIHlpZWxkIG5hbWUsaXRlbXMsd2h5CmRlZiB0ZXN0KGhvbWUpOgogICAgcm9vdCxzcmM9Zml4dHVyZShob21lKQogICAgZGVmIGNhbGwoYWN0aW9uLCoqcGF5bG9hZCk6CiAgICAgICAgd2l0aCBjb250ZXh0bGliLmNoZGlyKHJvb3QpOnJldHVybiBlbmdpbmUucHJvY2Vzcyhyb290LGRpY3QoYWN0aW9uPWFjdGlvbiwqKnBheWxvYWQpKQogICAgZGVmIGNoZWNrZWRfcmVlbChldmVudCk6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydub2RlJywnLWUnLCJyZXF1aXJlKHByb2Nlc3MuYXJndlsxXSkucmVsZWFzZShwcm9jZXNzLmFyZ3ZbMl0scHJvY2Vzcy5hcmd2WzNdKS5jYXRjaChlPT57Y29uc29sZS5lcnJvcihlKTtwcm9jZXNzLmV4aXQoMSl9KSIsCiAgICAgICAgICAgICAgc3RyKHNjcmlwdHMucGFyZW50LydkZXNrdG9wL2NoZWNrLmNqcycpLHN0cihyb290KSxldmVudFsnZGlyZWN0b3J5J11dLGNoZWNrPVRydWUpCiAgICB3aXRoIHBhdGNoLm9iamVjdChlbmdpbmUudHJhbnNjcmliZSwnbG9hZF9tb2RlbCcscmV0dXJuX3ZhbHVlPW9iamVjdCgpKSxwYXRjaC5vYmplY3QoZW5naW5lLnRyYW5zY3JpYmUsJ3RyYW5zY3JpYmUnLHNpZGVfZWZmZWN0PXNwZWVjaCkscGF0Y2gub2JqZWN0KGVuZ2luZSwnYnJvd3NlJyxzaWRlX2VmZmVjdD1saXN0ZWQpLHBhdGNoLm9iamVjdChlbmdpbmUsJ2luc3RydW1lbnRhbCcscmV0dXJuX3ZhbHVlPVRydWUpOgogICAgICAgIGlmIG5vdCAocm9vdC8nYWN0aXZlLmpzb24nKS5leGlzdHMoKToKICAgICAgICAgICAgZT1jYWxsKCdzdGFydCcsZXBpc29kZXM9W3N0cihzcmMpXSxsZW5ndGg9JzE1LjMgc2Vjb25kcycsc2V0dGluZ3M9eydnZW5yZSc6J0F1dG8nLCdwbGF0Zm9ybSc6J2JvdGgnfSkKICAgICAgICAgICAgcD1QYXRoKGxvYWQocm9vdC8nYWN0aXZlLmpzb24nKVsncGF0aCddKQogICAgICAgICAgICBhc3NlcnQgbm90IChwLydNT01FTlRTLmpzb24nKS5leGlzdHMoKQogICAgICAgICAgICBhc3NldHM9bW9uaXRvci5nZW5lcmF0ZShyb290LGRpY3QocGF0aHM9W3N0cihzcmMpXSxjbGlwcz1lWydjbGlwcyddKSkKICAgICAgICAgICAgYXNzZXJ0IGxlbihhc3NldHNbJ3N0cmlwcyddKT09MiBhbmQgYWxsKGFzc2V0c1snc3RyaXBzJ10pIGFuZCBtYXgoYXNzZXRzWyd3YXZlJ10pIGFuZCBhc3NldHNbJ21lZGlhJ11bMF1bJ3RodW1iJ10KICAgICAgICAgICAgcHJpbnQoJ1BBU1MgbG9jYWwgdGh1bWJuYWlscywgcmVhbCBmaWxtc3RyaXBzIGFuZCBhdWRpbyBwZWFrcycsZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgZT1jYWxsKCdhcHByb3ZlJyx0dXJuPSdBcHByb3ZlIHRoZXNlIG1vbWVudHMnLG1hbmlmZXN0PWVbJ21hbmlmZXN0J10pCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcD1QYXRoKGxvYWQocm9vdC8nYWN0aXZlLmpzb24nKVsncGF0aCddKQogICAgICAgICAgICBlPWNhbGwoJ3Jlc3VtZScpCiAgICAgICAgaWYgZVsndHlwZSddPT0ncmV2aWV3JyBhbmQgZVsncm91bmQnXT09MToKICAgICAgICAgICAgY2hlY2tlZF9yZWVsKGUpCiAgICAgICAgICAgIG9wdHM9ZGljdChnZW5yZT0nSG91c2UnLHRlbXBvPSdmYXN0ZXInLHBsYWNlbWVudD0nY2VudGVyJyxoaWdobGlnaHQ9JyM3MEZGRDUnLGZvbnRfc2l6ZT0yMixjdWVzPXsnMSc6J0EgYnJpZ2h0IGdyZWVuIGNhcHRpb24uJ30scGxhdGZvcm09J3lvdXR1YmUnKQogICAgICAgICAgICBlPWNhbGwoJ2Fuc3dlcicscm91bmQ9MSxkZWxpdmVyeV9pZD1lWydkZWxpdmVyeV9pZCddLGRvb3I9J0FwcGx5IG15IGNoYW5nZXMnLG9wdGlvbnM9b3B0cywKICAgICAgICAgICAgICAgYW5zd2Vycz17azpkaWN0KGhhcHB5PWsgbm90IGluICgnY2FwdGlvbnMnLCdtdXNpYycpLG5vdGVzPScnKSBmb3IgayBpbiByZXZpZXdfbW9kdWxlLlFVRVNUSU9OX0tFWVN9KQogICAgICAgIGlmIGVbJ3R5cGUnXT09J3Jldmlldyc6CiAgICAgICAgICAgIGNoZWNrZWRfcmVlbChlKQogICAgICAgICAgICBhc3NlcnQgZVsncm91bmQnXT09MiBhbmQgZVsnY3VlcyddWzBdWyd0ZXh0J109PSdBIGJyaWdodCBncmVlbiBjYXB0aW9uLicKICAgICAgICAgICAgYXNzZXJ0IGVbJ3NldHRpbmdzJ11bJ2hpZ2hsaWdodCddPT0nIzcwRkZENScgYW5kIGVbJ3NldHRpbmdzJ11bJ3BsYWNlbWVudCddPT0nY2VudGVyJwogICAgICAgICAgICBhc3NlcnQgZVsnc2V0dGluZ3MnXVsncGxhdGZvcm0nXT09J3lvdXR1YmUnIGFuZCBlWydzZXR0aW5ncyddWydmb250X3NpemUnXT09MjIKICAgICAgICAgICAgYXNzZXJ0IGVbJ2Nob3NlbiddPT0nSG91c2UnIGFuZCBlWydicG0nXT4xMjAKICAgICAgICAgICAgcHJpbnQoJ1BBU1MgY2FwdGlvbiBjb2xvciwgc2l6ZSBhbmQgcG9zaXRpb24sIEhvdXNlIHNlbGVjdGlvbiBhbmQgcGxhdGZvcm0gaW4gcmV2ZXJpZmllZCByb3VuZCcsZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgZT1jYWxsKCdhbnN3ZXInLHJvdW5kPWVbJ3JvdW5kJ10sZGVsaXZlcnlfaWQ9ZVsnZGVsaXZlcnlfaWQnXSxkb29yPSdIYXBweSB3aXRoIGV2ZXJ5dGhpbmcnLG9wdGlvbnM9eydwbGF0Zm9ybSc6J2luc3RhZ3JhbSd9LAogICAgICAgICAgICAgICAgYW5zd2Vycz17azpkaWN0KGhhcHB5PVRydWUpIGZvciBrIGluIHJldmlld19tb2R1bGUuUVVFU1RJT05fS0VZU30pCiAgICAgICAgY2hlY2tlZF9yZWVsKGUpCiAgICAgICAgYXNzZXJ0IGVbJ3NldHRpbmdzJ11bJ3BsYXRmb3JtJ109PSdpbnN0YWdyYW0nCiAgICAgICAgc3RhdGU9bG9hZChwLydwcm9qZWN0X3N0YXRlLmpzb24nKQogICAgICAgIGFzc2VydCBsb2FkKHJvb3QvJ1ByZWZlcmVuY2VzJy9zdGF0ZVsnc2NvcGUnXSlbJ3BsYXRmb3JtJ109PSdpbnN0YWdyYW0nCiAgICAgICAgdjE9cGFuZWwubGlicmFyeShyb290KVswXQogICAgICAgIGFzc2VydCB2MVsnc3RhdHVzJ109PSdSZWFkeScgYW5kICdVcGRhdGVkIGNhcHRpb25zJyBpbiB2MVsnY2hhbmdlcyddCiAgICAgICAgYXNzZXJ0IGNhbGwoJ25ldycpWyd0eXBlJ109PSdob21lJwogICAgICAgIGFzc2VydCBjYWxsKCdvcGVuJyxrZXk9djFbJ2lkJ10pPT1lCiAgICAgICAgYmxvY2tlZChsYW1iZGE6Y2FsbCgnb3Blbicsa2V5PScuLi8nKSkKICAgICAgICBhc3NlcnQgY2FsbCgncmVzdW1lJyk9PWUKICAgICAgICBwcmludCgnUEFTUyBsaWJyYXJ5IHN3aXRjaCwgc2F2ZWQgc2V0dGluZ3MgYW5kIHZlcmlmaWVkIHJlb3BlbicsZmx1c2g9VHJ1ZSkKICAgICAgICB3aXRoIGNvbnRleHRsaWIuY2hkaXIocCk6CiAgICAgICAgICAgIGdyYXBoPW1vbml0b3IuZ2VuZXJhdGUocm9vdCxkaWN0KHJvd3M9c3RhdGVbJ2VwaXNvZGVzJ10sc29uZz1sb2FkKCdNVVNJQ19TVEFUVVMuanNvbicpWyd0cmFjayddWydmaWxlJ10sb2Zmc2V0PWVbJ211c2ljU3RhcnQnXSxkdXJhdGlvbj1lWydkdXJhdGlvbiddLGNsaXBzPWVbJ2NsaXBzJ10sb3V0cHV0PXN0cihQYXRoKGVbJ2RpcmVjdG9yeSddKS8neW91dHViZS0xMDgwLm1wNCcpLGtleT12MVsnaWQnXSkpCiAgICAgICAgICAgIGFzc2VydCBtYXgoZ3JhcGhbJ3dhdmUnXSkgYW5kIGxlbihncmFwaFsnd2F2ZSddKT09NDA5NgogICAgICAgICAgICBpdGVtPWxvYWQoJ3RyYW5zZmVyLmpzb24nKVsncmVjb3JkaW5nJ10KICAgICAgICAgICAgd3Jvbmc9ZGljdChzdGF0ZVsnbXVzaWNfcHJlZmVyZW5jZXMnXSxnZW5yZT0nVGVjaG5vJyxzdHlsZXM9WydlbGVjdHJvbmljJ10pCiAgICAgICAgICAgIGJsb2NrZWQocGFuZWwuY2hlY2tfdHJhY2ssaXRlbSx3cm9uZykKICAgICAgICAgICAgYmxvY2tlZChwYW5lbC5jaGVja190cmFjayxpdGVtLGRpY3Qoc3RhdGVbJ211c2ljX3ByZWZlcmVuY2VzJ10sZXhjbHVkZWRfdHJhY2tzPVtpdGVtWydzaGEyNTYnXV0pKQogICAgICAgICAgICBhc3NlcnQgcHJvZC5yZWFkKCdNVVNJQ19WRVJJRklDQVRJT04uanNvbicpWydwYXNzJ10KICAgICAgICByZXN1bHQ9Y2FsbCgnc3RhcnQnLGtpbmQ9J2NvcHknLG9yaWdpbj0xLGVwaXNvZGVzPVtzdHIoc3JjKV0sbGVuZ3RoPScxNS4zIHNlY29uZHMnLHJlcGxhY2VTb25nPVRydWUpCiAgICAgICAgcDI9cC5wYXJlbnQvJ3YyJwogICAgICAgIGFzc2VydCByZXN1bHRbJ2NsaXBzJ109PWVbJ2NsaXBzJ10KICAgICAgICBhc3NlcnQgbG9hZChwLyd0cmFuc2Zlci5qc29uJylbJ3JlY29yZGluZyddWydzaGEyNTYnXSBpbiBsb2FkKHAyLydwcm9qZWN0X3N0YXRlLmpzb24nKVsnbXVzaWNfcHJlZmVyZW5jZXMnXVsnZXhjbHVkZWRfdHJhY2tzJ10KICAgICAgICBmb3Igb3AgaW4gW1tkaWN0KGlkPTEpLGRpY3QoaWQ9MCldLFtkaWN0KGlkPTAsbGVmdD0yKSxkaWN0KGlkPTEscmlnaHQ9MyldLFtkaWN0KGlkPTApXV06CiAgICAgICAgICAgIG9sZD1yZXN1bHRbJ21hbmlmZXN0J10KICAgICAgICAgICAgd2l0aCBjb250ZXh0bGliLmNoZGlyKHAyKTpjYWxjPXBhbmVsLnJlY3V0KGxvYWQoJ2VkaXRfbWFuaWZlc3QuanNvbicpLG9wKQogICAgICAgICAgICBkPXJvdW5kKDUrY2FsY1snYm9keV9mcmFtZXMnXS8zMCwzKQogICAgICAgICAgICByZXN1bHQ9Y2FsbCgnZWRpdCcsbWFuaWZlc3Q9b2xkLGNsaXBzPW9wLGxlbmd0aD1zdHIoZCkrJyBzZWNvbmRzJykKICAgICAgICAgICAgYXNzZXJ0IHJlc3VsdFsnbWFuaWZlc3QnXSE9b2xkIGFuZCByZXN1bHQ9PWNhbGwoJ3Jlc3VtZScpIGFuZCBub3QgKHAyLydNT01FTlRTLmpzb24nKS5leGlzdHMoKQogICAgICAgICAgICBibG9ja2VkKGxhbWJkYTpjYWxsKCdhcHByb3ZlJyxtYW5pZmVzdD1vbGQsdHVybj0nQXBwcm92ZSB0aGVzZSBtb21lbnRzJykpCiAgICAgICAgYXNzZXJ0IGxlbihyZXN1bHRbJ2NsaXBzJ10pPT0xIGFuZCBsb2FkKHAyLydJTlRBS0UuanNvbicpWyd0YXJnZXRfZHVyYXRpb25fcyddPT1kCiAgICAgICAgcHJpbnQoJ1BBU1MgYXV0aG9yaXplZCBjb3B5LCBkaWZmZXJlbnQgbXVzaWMsIHJlb3JkZXIsIHRyaW0sIGRyb3AsIHJldmlzZWQgZHVyYXRpb24gYW5kIHN0YWxlIGFwcHJvdmFsIHJlamVjdGlvbicpCiAgICAgICAgYXNzZXJ0IGxlbihwYW5lbC5saWJyYXJ5KHJvb3QpKT09MgogICAgICAgIGZvciBzdHlsZSBpbiBwYW5lbC5GQU1JTFk6CiAgICAgICAgICAgIGE9ZGljdChjYXB0aW9uX3ByZWZlcmVuY2VzPXt9LG11c2ljX3ByZWZlcmVuY2VzPXt9KQogICAgICAgICAgICBwYW5lbC5hcHBseShhLHsnZ2VucmUnOnN0eWxlfSkKICAgICAgICAgICAgbXA9YVsnbXVzaWNfcHJlZmVyZW5jZXMnXQogICAgICAgICAgICBwYW5lbC5jaGVja190cmFjayhkaWN0KG9ic2VydmF0aW9uPXN0eWxlLHNoYTI1Nj0ndGVzdCcpLG1wKQogICAgICAgICAgICBibG9ja2VkKHBhbmVsLmNoZWNrX3RyYWNrLGRpY3Qob2JzZXJ2YXRpb249J1BpYW5vIGluc3RydW1lbnRhbCcsc2hhMjU2PSd0ZXN0JyksbXApCiAgICAgICAgYmxvY2tlZChwYW5lbC5hcHBseSxhLHsnZ2VucmUnOidub3QgaW4gdGF4b25vbXknfSkKICAgICAgICBwcmludCgnUEFTUyAxMzkgc3R5bGUgYmluZGluZ3MgYW5kIDEzOSBvZmYtc3R5bGUgcmVmdXNhbHMnKQppZiBfX25hbWVfXz09J19fbWFpbl9fJzoKICAgIGlmIGxlbihzeXMuYXJndik+MTp0ZXN0KFBhdGgoc3lzLmFyZ3ZbMV0pLnJlc29sdmUoKSkKICAgIGVsc2U6CiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0OnRlc3QoUGF0aCh0KS5yZXNvbHZlKCkpCg==
+"""Worker-level dashboard acceptance checks with actual FFmpeg and synthetic catalog evidence."""
+from workflow import *
+import dashboard as panel,monitor
+def listed(names,root,folder):
+    for name,items,why in source(names,root,folder):
+        if items:
+            for item in items:item['observation']+=' House'
+            parent=folder/str(list(gate.catalog()).index(name))
+            prod.write(parent/'observed.json',dict(source=name,completed=True,items=items))
+        yield name,items,why
+def test(home):
+    root,src=fixture(home)
+    def call(action,**payload):
+        with contextlib.chdir(root):return engine.process(root,dict(action=action,**payload))
+    def checked_reel(event):
+        subprocess.run(['node','-e',"require(process.argv[1]).release(process.argv[2],process.argv[3]).catch(e=>{console.error(e);process.exit(1)})",
+              str(scripts.parent/'desktop/check.cjs'),str(root),event['directory']],check=True)
+    with patch.object(engine.transcribe,'load_model',return_value=object()),patch.object(engine.transcribe,'transcribe',side_effect=speech),patch.object(engine,'browse',side_effect=listed),patch.object(engine,'instrumental',return_value=True):
+        if not (root/'active.json').exists():
+            e=call('start',episodes=[str(src)],length='15.3 seconds',settings={'genre':'Auto','platform':'both'})
+            p=Path(load(root/'active.json')['path'])
+            assert not (p/'MOMENTS.json').exists()
+            assets=monitor.generate(root,dict(paths=[str(src)],clips=e['clips']))
+            assert len(assets['strips'])==2 and all(assets['strips']) and max(assets['wave']) and assets['media'][0]['thumb']
+            print('PASS local thumbnails, real filmstrips and audio peaks',flush=True)
+            e=call('approve',turn='Approve these moments',manifest=e['manifest'])
+        else:
+            p=Path(load(root/'active.json')['path'])
+            e=call('resume')
+        if e['type']=='review' and e['round']==1:
+            checked_reel(e)
+            opts=dict(genre='House',tempo='faster',placement='center',highlight='#70FFD5',font_size=22,cues={'1':'A bright green caption.'},platform='youtube')
+            e=call('answer',round=1,delivery_id=e['delivery_id'],door='Apply my changes',options=opts,
+               answers={k:dict(happy=k not in ('captions','music'),notes='') for k in review_module.QUESTION_KEYS})
+        if e['type']=='review':
+            checked_reel(e)
+            assert e['round']==2 and e['cues'][0]['text']=='A bright green caption.'
+            assert e['settings']['highlight']=='#70FFD5' and e['settings']['placement']=='center'
+            assert e['settings']['platform']=='youtube' and e['settings']['font_size']==22
+            assert e['chosen']=='House' and e['bpm']>120
+            print('PASS caption color, size and position, House selection and platform in reverified round',flush=True)
+            e=call('answer',round=e['round'],delivery_id=e['delivery_id'],door='Happy with everything',options={'platform':'instagram'},
+                answers={k:dict(happy=True) for k in review_module.QUESTION_KEYS})
+        checked_reel(e)
+        assert e['settings']['platform']=='instagram'
+        state=load(p/'project_state.json')
+        assert load(root/'Preferences'/state['scope'])['platform']=='instagram'
+        v1=panel.library(root)[0]
+        assert v1['status']=='Ready' and 'Updated captions' in v1['changes']
+        assert call('new')['type']=='home'
+        assert call('open',key=v1['id'])==e
+        blocked(lambda:call('open',key='../'))
+        assert call('resume')==e
+        print('PASS library switch, saved settings and verified reopen',flush=True)
+        with contextlib.chdir(p):
+            graph=monitor.generate(root,dict(rows=state['episodes'],song=load('MUSIC_STATUS.json')['track']['file'],offset=e['musicStart'],duration=e['duration'],clips=e['clips'],output=str(Path(e['directory'])/'youtube-1080.mp4'),key=v1['id']))
+            assert max(graph['wave']) and len(graph['wave'])==4096
+            item=load('transfer.json')['recording']
+            wrong=dict(state['music_preferences'],genre='Techno',styles=['electronic'])
+            blocked(panel.check_track,item,wrong)
+            blocked(panel.check_track,item,dict(state['music_preferences'],excluded_tracks=[item['sha256']]))
+            assert prod.read('MUSIC_VERIFICATION.json')['pass']
+        result=call('start',kind='copy',origin=1,episodes=[str(src)],length='15.3 seconds',replaceSong=True)
+        p2=p.parent/'v2'
+        assert result['clips']==e['clips']
+        assert load(p/'transfer.json')['recording']['sha256'] in load(p2/'project_state.json')['music_preferences']['excluded_tracks']
+        for op in [[dict(id=1),dict(id=0)],[dict(id=0,left=2),dict(id=1,right=3)],[dict(id=0)]]:
+            old=result['manifest']
+            with contextlib.chdir(p2):calc=panel.recut(load('edit_manifest.json'),op)
+            d=round(5+calc['body_frames']/30,3)
+            result=call('edit',manifest=old,clips=op,length=str(d)+' seconds')
+            assert result['manifest']!=old and result==call('resume') and not (p2/'MOMENTS.json').exists()
+            blocked(lambda:call('approve',manifest=old,turn='Approve these moments'))
+        assert len(result['clips'])==1 and load(p2/'INTAKE.json')['target_duration_s']==d
+        print('PASS authorized copy, different music, reorder, trim, drop, revised duration and stale approval rejection')
+        assert len(panel.library(root))==2
+        for style in panel.FAMILY:
+            a=dict(caption_preferences={},music_preferences={})
+            panel.apply(a,{'genre':style})
+            mp=a['music_preferences']
+            panel.check_track(dict(observation=style,sha256='test'),mp)
+            blocked(panel.check_track,dict(observation='Piano instrumental',sha256='test'),mp)
+        blocked(panel.apply,a,{'genre':'not in taxonomy'})
+        print('PASS 139 style bindings and 139 off-style refusals')
+if __name__=='__main__':
+    if len(sys.argv)>1:test(Path(sys.argv[1]).resolve())
+    else:
+        with tempfile.TemporaryDirectory() as t:test(Path(t).resolve())

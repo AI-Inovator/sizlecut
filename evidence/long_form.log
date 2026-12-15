@@ -1,1 +1,46 @@
-MCBwcm9kdWN0aW9uIGludGFrZSAtLXNlY29uZHMgMTgxIC0tb3duZXItdHVybiAxODEgc2Vjb25kcwowIHByb2R1Y3Rpb24gYXBwcm92ZSAtLW93bmVyLXR1cm4gVXNlIHRoaXMgY2xpcAowIGV4dHJhY3RfY2xpcHMgZXBpc29kZS5tcDQgZWRpdF9tYW5pZmVzdC5qc29uCjAgYnVpbGRfcmVlbCBjbGlwcyB3b3JrL2JvZHkubXA0CjAgZmluaXNoX3JlZWwgd29yay9ib2R5Lm1wNCB3b3JrL2ZpbmlzaC5qc29uIC0tb3V0cHV0IHdvcmsvcHJlLm1wNAowIGFuYWx5emVfbXVzaWMgYW5hbHl6ZSBsb25nLndhdiAtLWpzb24gYW5hbHlzaXMuanNvbgoxIHByb2R1Y3Rpb24gc2VsZWN0IC0tZHJhZnQgZHJhZnQuanNvbgowIHByb2R1Y3Rpb24gc2VsZWN0IC0tZHJhZnQgZHJhZnQuanNvbgowIGFuYWx5emVfbXVzaWMgcGxhbiAtLXRyYWNrIGxvbmcud2F2IC0tbWFuaWZlc3QgZWRpdF9tYW5pZmVzdC5qc29uIC0taW50cm8gMiAtLW91dHJvIDIgLS1wcmVtaXggd29yay9wcmUubXA0IC0tb3V0IE1VU0lDX1BMQU4uanNvbiAtLW11c2ljLXN0YXJ0IDAKVHJhY2s6IDx0ZW1wb3JhcnkgZm9sZGVyPi9sb25nLndhdiAoMTIwLjAgQlBNLCBwZWFrIGF0IDEzLjUwMTY4NzVzKQpTdGFydCB0aGUgbXVzaWMgYXQgMC4wcyBpbnRvIHRoZSB0cmFjayAoc2VjdGlvbiAwLjDigJMxODEuMHMsIGxvb3BzKQpCZWF0LXRvLWN1dCBkaXN0YW5jZTogY29sZCBzdGFydCBtZWFuIDAuMDE4cyAtPiBwbGFubmVkIG1lYW4gMC4wMThzIChtYXggMC4wMThzKQpUcmFjayBwZWFrIGxhbmRzIGF0IDg1LjUwMTY4NzVzIGluIHRoZSByZWVsOyByZWVsIHBlYWsgc2VnbWVudCBpcyBbMi4wLCAxNzkuMF07IHBlYWsgb24gc2VnbWVudDogVHJ1ZTsgZW5lcmd5LWFyYyBjb3JyZWxhdGlvbiAwLjAwNQoKMCBtaXhfYXVkaW8gd29yay9wcmUubXA0IGxvbmcud2F2IHdvcmsvbWFzdGVyLm1wNCAtLW11c2ljLXN0YXJ0IDAgLS1iZy12b2x1bWUgMC41MiAtLWR1Y2stcmF0aW8gMiAtLWR1Y2stdGhyZXNob2xkIDAuMDYKMCBleHBvcnRfcGxhdGZvcm1zIHdvcmsvbWFzdGVyLm1wNCBpbnN0YWdyYW0tcmVlbHMgLS1jYW5kaWRhdGVzCjAgZXhwb3J0X3BsYXRmb3JtcyB3b3JrL21hc3Rlci5tcDQgeW91dHViZS0xMDgwIC0tY2FuZGlkYXRlcwowIHByb2R1Y3Rpb24gaW5zcGVjdCAtLW5vdGVzIGluc3BlY3Rpb24uanNvbiAtLWV4cG9ydCB3b3JrL2NhbmRpZGF0ZXMvbWFzdGVyX3lvdXR1YmVfMTA4MHAubXA0IC0tZXhwb3J0IHdvcmsvY2FuZGlkYXRlcy9tYXN0ZXJfaWdfcmVlbHMubXA0CjAgZXhwb3J0X3BsYXRmb3JtcyB3b3JrL21hc3Rlci5tcDQgLS1kZWxpdmVyCjx0ZW1wb3JhcnkgZm9sZGVyPi9leHBvcnRzL3JvdW5kLTAwMDEveW91dHViZS0xMDgwLm1wNCAxODEuMCBzZWNvbmRzCjx0ZW1wb3JhcnkgZm9sZGVyPi9leHBvcnRzL3JvdW5kLTAwMDEvaW5zdGFncmFtLXJlZWxzLm1wNCAxODEuMCBzZWNvbmRzClRyYWNrIFRlc3Qgc291cmNlIEluY29tcGV0ZWNoIGZyb20gMC4wIHMuIFBlYWsgODUuNTAxNjg3NSBzLiBNZWFuIGJlYXQgZGlzdGFuY2UgYmVmb3JlL2FmdGVyIFswLjAxOCwgMC4wMThdClBlcm1pc3Npb25zIGRvY3VtZW50ZWQgPHRlbXBvcmFyeSBmb2xkZXI+L2V4cG9ydHMvcm91bmQtMDAwMS9NVVNJQ19MSUNFTlNFLm1kClJldmlldyBwZW5kaW5nLiBJbmNsdWRlIHRoZXNlIGZvdXIgcXVlc3Rpb25zIGFmdGVyIHRoZSBmaWxlcyBpbiB0aGUgc2FtZSBtZXNzYWdlIGFuZCB3YWl0LgpBcmUgeW91IGhhcHB5IHdpdGggdGhlIHJlZWw/CkRvIHlvdSB3YW50IGFueSBjaGFuZ2VzIHRvIHRoZSBjYXB0aW9ucyBhdCBhbGw/IElmIHlvdSBkbzogd2hlcmUgc2hvdWxkIHRoZXkgc2l0LCBob3cgbWFueSBvZiB0aGVtIHNob3VsZCB0aGVyZSBiZSwgYW5kIHdoYXQgc2hvdWxkIHRoZXkgc2F5PyBJZiB5b3UgZ2l2ZSBtZSBleGFjdCB3b3JkcywgeW91ciB3b3JkcyBnbyBpbiDigJQgdGhleSB3aW4gb3ZlciB0aGUgdHJhbnNjcmlwdC4KSXMgdGhlIG11c2ljIHJpZ2h0IOKAlCB0aGUgdHJhY2sgaXRzZWxmLCBpdHMgc3R5bGUgYW5kIGl0cyB0ZW1wbz8KQW5kIHdoZXJlIHRoZSBtdXNpYyBpcyBjdXQgYW5kIHBsYWNlZCBpbiB0aGUgcmVlbCDigJQgd2hlcmUgaXQgc3RhcnRzLCB3aGljaCBwYXJ0IG9mIHRoZSB0cmFjayBwbGF5cywgd2hlcmUgaXQgcGVha3Mg4oCUIGRvZXMgdGhhdCB3b3JrIGZvciB5b3U/CkludGVybmFsIHJvdW5kIDEgZGVsaXZlcnlfaWQgODU0NDliYWU4ZWQ2NGUxODhkNmZlMzYyYmIyNjE2Y2QgcHJlcGFyZWQKCkhhc2hlcyB7J3lvdXR1YmUtMTA4MCc6ICdmZTJiYjgyMjE3MGYzODc2ZGVlM2ZkNzIwYjI2ZjMzMjg2NzVmN2M3MzY4OTgzNDMxOTIwNWE3OTM0YjYwYWZjJywgJ2luc3RhZ3JhbS1yZWVscyc6ICcwYzQ4N2M2MTRkOWExY2NlODAwM2E5MTAyZmM5NGEyZWFmNmEzNzZlNTNlYTA1YmMyMTlkODBlMGJmMWFmZDJhJ30KMSByZXZpZXcgY2hlY2sgLS1wcm9qZWN0LWRpciAuCjAgcmV2aWV3IGJlZ2luIC0tcHJvamVjdC1kaXIgLgoxIHJldmlldyByZWNvcmQgLS1wcm9qZWN0LWRpciAuIC0tYW5zd2VycyBhbnN3ZXJzLmpzb24KMSByZXZpZXcgcHJlc2VudGVkIC0tcHJvamVjdC1kaXIgLiAtLWRlbGl2ZXJ5LWlkIHN0YWxlCjAgcmV2aWV3IHByZXNlbnRlZCAtLXByb2plY3QtZGlyIC4gLS1kZWxpdmVyeS1pZCA4NTQ0OWJhZThlZDY0ZTE4OGQ2ZmUzNjJiYjI2MTZjZAowIHJldmlldyBiZWdpbiAtLXByb2plY3QtZGlyIC4KMSByZXZpZXcgcmVjb3JkIC0tcHJvamVjdC1kaXIgLiAtLWFuc3dlcnMgYW5zd2Vycy5qc29uCjEgcmV2aWV3IHJlY29yZCAtLXByb2plY3QtZGlyIC4gLS1hbnN3ZXJzIGFuc3dlcnMuanNvbgoxIHJldmlldyByZWNvcmQgLS1wcm9qZWN0LWRpciAuIC0tYW5zd2VycyBhbnN3ZXJzLmpzb24KMSByZXZpZXcgcmVjb3JkIC0tcHJvamVjdC1kaXIgLiAtLWFuc3dlcnMgYW5zd2Vycy5qc29uCjEgcmV2aWV3IHJlY29yZCAtLXByb2plY3QtZGlyIC4gLS1hbnN3ZXJzIGFuc3dlcnMuanNvbgoxIHJldmlldyByZWNvcmQgLS1wcm9qZWN0LWRpciAuIC0tYW5zd2VycyBhbnN3ZXJzLmpzb24KMCByZXZpZXcgcmVjb3JkIC0tcHJvamVjdC1kaXIgLiAtLWFuc3dlcnMgYW5zd2Vycy5qc29uCjAgcmV2aWV3IGNoZWNrIC0tcHJvamVjdC1kaXIgLgpQQVNTIDE4MS1zZWNvbmQgbG9jYWwgcGFpciBhbmQgcGxhbm5lZCB6ZXJvIG9mZnNldAo=
+0 production intake --seconds 181 --owner-turn 181 seconds
+0 production approve --owner-turn Use this clip
+0 extract_clips episode.mp4 edit_manifest.json
+0 build_reel clips work/body.mp4
+0 finish_reel work/body.mp4 work/finish.json --output work/pre.mp4
+0 analyze_music analyze long.wav --json analysis.json
+1 production select --draft draft.json
+0 production select --draft draft.json
+0 analyze_music plan --track long.wav --manifest edit_manifest.json --intro 2 --outro 2 --premix work/pre.mp4 --out MUSIC_PLAN.json --music-start 0
+Track: <temporary folder>/long.wav (120.0 BPM, peak at 13.5016875s)
+Start the music at 0.0s into the track (section 0.0–181.0s, loops)
+Beat-to-cut distance: cold start mean 0.018s -> planned mean 0.018s (max 0.018s)
+Track peak lands at 85.5016875s in the reel; reel peak segment is [2.0, 179.0]; peak on segment: True; energy-arc correlation 0.005
+
+0 mix_audio work/pre.mp4 long.wav work/master.mp4 --music-start 0 --bg-volume 0.52 --duck-ratio 2 --duck-threshold 0.06
+0 export_platforms work/master.mp4 instagram-reels --candidates
+0 export_platforms work/master.mp4 youtube-1080 --candidates
+0 production inspect --notes inspection.json --export work/candidates/master_youtube_1080p.mp4 --export work/candidates/master_ig_reels.mp4
+0 export_platforms work/master.mp4 --deliver
+<temporary folder>/exports/round-0001/youtube-1080.mp4 181.0 seconds
+<temporary folder>/exports/round-0001/instagram-reels.mp4 181.0 seconds
+Track Test source Incompetech from 0.0 s. Peak 85.5016875 s. Mean beat distance before/after [0.018, 0.018]
+Permissions documented <temporary folder>/exports/round-0001/MUSIC_LICENSE.md
+Review pending. Include these four questions after the files in the same message and wait.
+Are you happy with the reel?
+Do you want any changes to the captions at all? If you do: where should they sit, how many of them should there be, and what should they say? If you give me exact words, your words go in — they win over the transcript.
+Is the music right — the track itself, its style and its tempo?
+And where the music is cut and placed in the reel — where it starts, which part of the track plays, where it peaks — does that work for you?
+Internal round 1 delivery_id 85449bae8ed64e188d6fe362bb2616cd prepared
+
+Hashes {'youtube-1080': 'fe2bb822170f3876dee3fd720b26f3328675f7c73689834319205a7934b60afc', 'instagram-reels': '0c487c614d9a1cce8003a9102fc94a2eaf6a376e53ea05bc219d80e0bf1afd2a'}
+1 review check --project-dir .
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review presented --project-dir . --delivery-id stale
+0 review presented --project-dir . --delivery-id 85449bae8ed64e188d6fe362bb2616cd
+0 review begin --project-dir .
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+1 review record --project-dir . --answers answers.json
+0 review record --project-dir . --answers answers.json
+0 review check --project-dir .
+PASS 181-second local pair and planned zero offset

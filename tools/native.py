@@ -1,1 +1,67 @@
-IiIiQ3Jvc3MtaG9zdCBjaGVja3MuIFZhbGlkYXRlIHRoZSBhcm02NCBjb2RlLXBhZ2UgaGFzaGVzIGFuZCBkeWxpYiBsb2NhdGlvbnMuClRoZXNlIGNoZWNrcyBjYW5ub3QgZXN0YWJsaXNoIGlkZW50aXR5IHRydXN0LCBHYXRla2VlcGVyIGFjY2VwdGFuY2Ugb3Igbm90YXJpemF0aW9uLgoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliLHN0cnVjdCxzeXMKZnJvbSBhdWRpdCBpbXBvcnQgY3B1LGNoZWNrCgpkZWYgc2VjdGlvbihiKToKICAgIG1hZ2ljPWJbOjRdCiAgICBpZiBtYWdpYz09YidceGNmXHhmYVx4ZWRceGZlJzpyZXR1cm4gYgogICAgZm9yIGkgaW4gcmFuZ2Uoc3RydWN0LnVucGFja19mcm9tKCc+SScsYiw0KVswXSk6CiAgICAgICAgYmlnPW1hZ2ljWzNdPT0xOTEKICAgICAgICBhcmNoLF8sb2ZmLHNpemU9c3RydWN0LnVucGFja19mcm9tKCc+SUlRUScgaWYgYmlnIGVsc2UgJz5JSUlJJyxiLDgraSooMzIgaWYgYmlnIGVsc2UgMjApKQogICAgICAgIGlmIGFyY2g9PTB4MTAwMDAwYzpyZXR1cm4gYltvZmY6b2ZmK3NpemVdCiAgICByYWlzZSBWYWx1ZUVycm9yKCdtaXNzaW5nIGFybTY0JykKZGVmIGluc3BlY3QoZik6CiAgICBiPXNlY3Rpb24oZi5yZWFkX2J5dGVzKCkpCiAgICBuPXN0cnVjdC51bnBhY2tfZnJvbSgnPEknLGIsMTYpWzBdCiAgICBpPTMyO3NpZz1Ob25lO2xpYnM9W107cnBhdGhzPVtdCiAgICBmb3IgXyBpbiByYW5nZShuKToKICAgICAgICBjb21tYW5kLHNpemU9c3RydWN0LnVucGFja19mcm9tKCc8SUknLGIsaSkKICAgICAgICBpZiBjb21tYW5kPT0weDFkOgogICAgICAgICAgICBvZmYsbGVuZ3RoPXN0cnVjdC51bnBhY2tfZnJvbSgnPElJJyxiLGkrOCkKICAgICAgICAgICAgc2lnPWJbb2ZmOm9mZitsZW5ndGhdCiAgICAgICAgaWYgY29tbWFuZCBpbiAoMHhjLDB4ODAwMDAwMTgsMHg4MDAwMDAxZiwweDgwMDAwMDFjKToKICAgICAgICAgICAgcGF0aD1iW2krc3RydWN0LnVucGFja19mcm9tKCc8SScsYixpKzgpWzBdOmkrc2l6ZV0uc3BsaXQoYidcMCcpWzBdLmRlY29kZSgpCiAgICAgICAgICAgIChycGF0aHMgaWYgY29tbWFuZD09MHg4MDAwMDAxYyBlbHNlIGxpYnMpLmFwcGVuZChwYXRoKQogICAgICAgIGkrPXNpemUKICAgIGNoZWNrKHNpZyBpcyBub3QgTm9uZSwndW5zaWduZWQgJytzdHIoZikpCiAgICBtYWdpYyxfLG49c3RydWN0LnVucGFja19mcm9tKCc+SUlJJyxzaWcpCiAgICBjaGVjayhtYWdpYz09MHhmYWRlMGNjMCwgZikKICAgIGhhc2hlcz0wCiAgICBmb3IgaiBpbiByYW5nZShuKToKICAgICAgICBzbG90LHBvcz1zdHJ1Y3QudW5wYWNrX2Zyb20oJz5JSScsc2lnLDEyK2oqOCkKICAgICAgICBpZiBzbG90IT0wOmNvbnRpbnVlCiAgICAgICAgY2Q9c2lnW3BvczpdCiAgICAgICAgbWFnaWMsXyx2LGZsYWdzLHdoZXJlLF8sXyxwYWdlcyxsaW1pdD1zdHJ1Y3QudW5wYWNrX2Zyb20oJz45SScsY2QpCiAgICAgICAgbGVuZ3RoLGFsZyxfLHBvd2VyPXN0cnVjdC51bnBhY2tfZnJvbSgnPkJCQkInLGNkLDM2KQogICAgICAgIGNoZWNrKG1hZ2ljPT0weGZhZGUwYzAyIGFuZCBhbGcgaW4gKDEsMiwzLDQpIGFuZCAwPGxpbWl0PD1vZmYsZikKICAgICAgICBzdGVwPSgxPDxwb3dlcikgaWYgcG93ZXIgZWxzZSBsaW1pdAogICAgICAgIGNoZWNrKChsaW1pdCtzdGVwLTEpLy9zdGVwPT1wYWdlcyxmKQogICAgICAgIGZvciBwYWdlIGluIHJhbmdlKHBhZ2VzKToKICAgICAgICAgICAgY2h1bms9YltwYWdlKnN0ZXA6bWluKGxpbWl0LChwYWdlKzEpKnN0ZXApXQogICAgICAgICAgICBoYXNoZWQ9aGFzaGxpYi5uZXcoezE6J3NoYTEnLDI6J3NoYTI1NicsMzonc2hhMjU2Jyw0OidzaGEzODQnfVthbGddLGNodW5rKS5kaWdlc3QoKVs6bGVuZ3RoXQogICAgICAgICAgICBjaGVjayhoYXNoZWQ9PWNkW3doZXJlK3BhZ2UqbGVuZ3RoOndoZXJlKyhwYWdlKzEpKmxlbmd0aF0sZikKICAgICAgICBoYXNoZXMrPXBhZ2VzCiAgICBjaGVjayhoYXNoZXMsZikKICAgIHJldHVybiBoYXNoZXMsbGlicyxycGF0aHMKCmRlZiBtYWluKHJvb3QpOgogICAgcm9vdD1yb290LnJlc29sdmUoKQogICAgYWxsY29kZT1bZiBmb3IgZiBpbiByb290LnJnbG9iKCcqJykgaWYgZi5pc19maWxlKCkgYW5kIG5vdCBmLmlzX3N5bWxpbmsoKSBhbmQgMHgxMDAwMDBjIGluIGNwdShmKV0KICAgIHRvdGFsPTA7ZXh0ZXJuYWw9c2V0KCk7ZW1iZWRkZWQ9c2V0KCkKICAgIGZvciBmIGluIGFsbGNvZGU6CiAgICAgICAgY291bnQsbGlicyxycGF0aHM9aW5zcGVjdChmKQogICAgICAgIHRvdGFsKz1jb3VudAogICAgICAgIGZvciBwYXRoIGluIGxpYnM6CiAgICAgICAgICAgIGlmIHBhdGguc3RhcnRzd2l0aCgoJy9TeXN0ZW0vTGlicmFyeS8nLCcvdXNyL2xpYi8nKSk6Y29udGludWUKICAgICAgICAgICAgaWYgcGF0aC5zdGFydHN3aXRoKCdAbG9hZGVyX3BhdGgvJykgYW5kIChmLnBhcmVudC9wYXRoWzEzOl0pLmlzX2ZpbGUoKTpjb250aW51ZQogICAgICAgICAgICBpZiBwYXRoLnN0YXJ0c3dpdGgoJ0AnKSBhbmQgYW55KHN0cihnKS5lbmRzd2l0aCgnLycrUGF0aChwYXRoKS5uYW1lKSBmb3IgZyBpbiBhbGxjb2RlKToKICAgICAgICAgICAgICAgIGVtYmVkZGVkLmFkZChwYXRoKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgZXh0ZXJuYWwuYWRkKChmLm5hbWUscGF0aCkpCiAgICBmb3IgeCBpbiBzb3J0ZWQoZXh0ZXJuYWwpOnByaW50KCdVbnJlc29sdmVkJywqeCkKICAgIGNoZWNrKG5vdCBleHRlcm5hbCwnVW5idW5kbGVkIGRlcGVuZGVuY2llcycpCiAgICBwcmludCgnUEFTUycsbGVuKGFsbGNvZGUpLCdhcm02NCBpbWFnZXMsJyx0b3RhbCwnY29kZS1wYWdlIGhhc2hlcy4gQWxsIG5vbi1zeXN0ZW0gbGlicmFyeSBuYW1lcyBwcmVzZW50LicpCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOm1haW4oUGF0aChzeXMuYXJndlsxXSkpCg==
+"""Cross-host checks. Validate the arm64 code-page hashes and dylib locations.
+These checks cannot establish identity trust, Gatekeeper acceptance or notarization.
+"""
+from pathlib import Path
+import hashlib,struct,sys
+from audit import cpu,check
+
+def section(b):
+    magic=b[:4]
+    if magic==b'\xcf\xfa\xed\xfe':return b
+    for i in range(struct.unpack_from('>I',b,4)[0]):
+        big=magic[3]==191
+        arch,_,off,size=struct.unpack_from('>IIQQ' if big else '>IIII',b,8+i*(32 if big else 20))
+        if arch==0x100000c:return b[off:off+size]
+    raise ValueError('missing arm64')
+def inspect(f):
+    b=section(f.read_bytes())
+    n=struct.unpack_from('<I',b,16)[0]
+    i=32;sig=None;libs=[];rpaths=[]
+    for _ in range(n):
+        command,size=struct.unpack_from('<II',b,i)
+        if command==0x1d:
+            off,length=struct.unpack_from('<II',b,i+8)
+            sig=b[off:off+length]
+        if command in (0xc,0x80000018,0x8000001f,0x8000001c):
+            path=b[i+struct.unpack_from('<I',b,i+8)[0]:i+size].split(b'\0')[0].decode()
+            (rpaths if command==0x8000001c else libs).append(path)
+        i+=size
+    check(sig is not None,'unsigned '+str(f))
+    magic,_,n=struct.unpack_from('>III',sig)
+    check(magic==0xfade0cc0, f)
+    hashes=0
+    for j in range(n):
+        slot,pos=struct.unpack_from('>II',sig,12+j*8)
+        if slot!=0:continue
+        cd=sig[pos:]
+        magic,_,v,flags,where,_,_,pages,limit=struct.unpack_from('>9I',cd)
+        length,alg,_,power=struct.unpack_from('>BBBB',cd,36)
+        check(magic==0xfade0c02 and alg in (1,2,3,4) and 0<limit<=off,f)
+        step=(1<<power) if power else limit
+        check((limit+step-1)//step==pages,f)
+        for page in range(pages):
+            chunk=b[page*step:min(limit,(page+1)*step)]
+            hashed=hashlib.new({1:'sha1',2:'sha256',3:'sha256',4:'sha384'}[alg],chunk).digest()[:length]
+            check(hashed==cd[where+page*length:where+(page+1)*length],f)
+        hashes+=pages
+    check(hashes,f)
+    return hashes,libs,rpaths
+
+def main(root):
+    root=root.resolve()
+    allcode=[f for f in root.rglob('*') if f.is_file() and not f.is_symlink() and 0x100000c in cpu(f)]
+    total=0;external=set();embedded=set()
+    for f in allcode:
+        count,libs,rpaths=inspect(f)
+        total+=count
+        for path in libs:
+            if path.startswith(('/System/Library/','/usr/lib/')):continue
+            if path.startswith('@loader_path/') and (f.parent/path[13:]).is_file():continue
+            if path.startswith('@') and any(str(g).endswith('/'+Path(path).name) for g in allcode):
+                embedded.add(path)
+                continue
+            external.add((f.name,path))
+    for x in sorted(external):print('Unresolved',*x)
+    check(not external,'Unbundled dependencies')
+    print('PASS',len(allcode),'arm64 images,',total,'code-page hashes. All non-system library names present.')
+if __name__=='__main__':main(Path(sys.argv[1]))

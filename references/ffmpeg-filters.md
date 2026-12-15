@@ -1,1 +1,237 @@
-IyBGRm1wZWcgRmlsdGVycyBSZWZlcmVuY2UKClVzZSB0aGVzZSBleGFtcGxlcyBmb3IgZmlsdGVyIGRpYWdub3N0aWNzIG9uIGRpc3Bvc2FibGUgY29waWVzIG9ubHkuCkFsbCBwcm9kdWN0aW9uIHJlbmRlcnMgZ28gdGhyb3VnaCB0aGUgc2NyaXB0cyBhbmQgdGhlIG1hbmRhdG9yeSBnYXRlcy4KVGhlIHN0YW5kYXJkIHZlcnRpY2FsIGV4cG9ydCB1c2VzIGFzcGVjdC1wcmVzZXJ2aW5nIHBhZGRpbmcuCgojIyBWaWRlbyBGaWx0ZXJzCgojIyMgU2NhbGUKClJlc2l6ZSB2aWRlbyB3aGlsZSBwcmVzZXJ2aW5nIGFzcGVjdCByYXRpbzoKCmBgYGJhc2gKIyBTY2FsZSB0byAxMDgwcCB3aXRoIGFzcGVjdCByYXRpbyBwcmVzZXJ2YXRpb24gYW5kIGxldHRlcmJveGluZwotdmYgInNjYWxlPTE5MjA6MTA4MDpmb3JjZV9vcmlnaW5hbF9hc3BlY3RfcmF0aW89ZGVjcmVhc2UscGFkPTE5MjA6MTA4MDoob3ctaXcpLzI6KG9oLWloKS8yIgoKIyBTY2FsZSB0byAxMDgwcCB3aXRoIExhbmN6b3MgKGhpZ2hlc3QgcXVhbGl0eSBkb3duc2NhbGUpCi12ZiAic2NhbGU9MTkyMDoxMDgwOmZsYWdzPWxhbmN6b3MiCgojIENlbnRlci1jcm9wIDE2OjkgdG8gOToxNiB2ZXJ0aWNhbCAoZm9yIFRpa1Rvay9SZWVscykKLXZmICJjcm9wPWloKjkvMTY6aWgsc2NhbGU9MTA4MDoxOTIwIgpgYGAKCiMjIyBGcmFtZSBSYXRlCgpgYGBiYXNoCiMgU2V0IG91dHB1dCBmcmFtZXJhdGUKLXIgMjMuOTc2ICAgICAgIyBGaWxtIHN0YW5kYXJkCi1yIDMwICAgICAgICAgICMgV2ViIHN0YW5kYXJkCi1yIDYwICAgICAgICAgICMgSGlnaCBtb3Rpb24KYGBgCgojIyMgRHJhd3RleHQgKFRleHQgT3ZlcmxheSkKCmBgYGJhc2gKLXZmICJkcmF3dGV4dD10ZXh0PSdUaXRsZSBIZXJlJzpmb250c2l6ZT00ODpmb250Y29sb3I9d2hpdGU6eD0ody10ZXh0X3cpLzI6eT1oLTEwMDplbmFibGU9J2JldHdlZW4odCwwLDUpJyIKYGBgCgotLS0KCiMjIHhmYWRlIFRyYW5zaXRpb25zCgpUaGUgYHhmYWRlYCBmaWx0ZXIgY3JlYXRlcyB0cmFuc2l0aW9ucyBiZXR3ZWVuIHR3byB2aWRlbyBjbGlwcy4KCiMjIyBTeW50YXgKCmBgYApbY2xpcDFdW2NsaXAyXXhmYWRlPXRyYW5zaXRpb249VFlQRTpkdXJhdGlvbj1TRUNPTkRTOm9mZnNldD1PRkZTRVRbb3V0cHV0XQpgYGAKCiMjIyBBdmFpbGFibGUgVHJhbnNpdGlvbiBUeXBlcwoKfCBDYXRlZ29yeSB8IFR5cGVzIHwKfC0tLS0tLS0tLS18LS0tLS0tLXwKfCBGYWRlIHwgYGZhZGVgLCBgZmFkZWJsYWNrYCwgYGZhZGV3aGl0ZWAsIGBmYWRlZ3JheXNgIHwKfCBEaXNzb2x2ZSB8IGBkaXNzb2x2ZWAsIGBwaXhlbGl6ZWAgfAp8IFdpcGUgfCBgd2lwZWxlZnRgLCBgd2lwZXJpZ2h0YCwgYHdpcGV1cGAsIGB3aXBlZG93bmAgfAp8IFNsaWRlIHwgYHNsaWRlbGVmdGAsIGBzbGlkZXJpZ2h0YCwgYHNsaWRldXBgLCBgc2xpZGVkb3duYCB8CnwgU21vb3RoIHwgYHNtb290aGxlZnRgLCBgc21vb3RocmlnaHRgLCBgc21vb3RodXBgLCBgc21vb3RoZG93bmAgfAp8IEdlb21ldHJpYyB8IGBjaXJjbGVjcm9wYCwgYHJlY3Rjcm9wYCwgYGNpcmNsZW9wZW5gLCBgY2lyY2xlY2xvc2VgIHwKfCBEaWFnb25hbCB8IGBkaWFndGxgLCBgZGlhZ3RyYCwgYGRpYWdibGAsIGBkaWFnYnJgIHwKfCBCYXJzIHwgYGhvcnpvcGVuYCwgYGhvcnpjbG9zZWAsIGB2ZXJ0b3BlbmAsIGB2ZXJ0Y2xvc2VgIHwKfCBTbGljZSB8IGBobHNsaWNlYCwgYGhyc2xpY2VgLCBgdnVzbGljZWAsIGB2ZHNsaWNlYCB8CnwgUmFkaWFsIHwgYHJhZGlhbGAsIGB6b29taW5gIHwKfCBEaXN0YW5jZSB8IGBkaXN0YW5jZWAgfAoKKipSZWNvbW1lbmRlZCBmb3IgcHJvZmVzc2lvbmFsIHVzZSoqOiBgZmFkZWAgKHN1YnRsZSksIGBkaXNzb2x2ZWAgKGNpbmVtYXRpYyksIGBmYWRlYmxhY2tgIChkcmFtYXRpYyBwYXVzZXMpLgoKIyMjIEN1bXVsYXRpdmUgT2Zmc2V0IEZvcm11bGEKCldoZW4gY2hhaW5pbmcgbXVsdGlwbGUgeGZhZGUgdHJhbnNpdGlvbnMsIGVhY2ggY3Jvc3NmYWRlIHNob3J0ZW5zIHRvdGFsIG91dHB1dCBkdXJhdGlvbi4gT2Zmc2V0cyBtdXN0IGJlIGNhbGN1bGF0ZWQgY3VtdWxhdGl2ZWx5OgoKYGBgcHl0aG9uCmNyb3NzZmFkZSA9IDAuNSAgIyBzZWNvbmRzCmN1bXVsYXRpdmUgPSBkdXJhdGlvbnNbMF0KCmZvciBpIGluIHJhbmdlKDEsIG4pOgogICAgb2Zmc2V0ID0gY3VtdWxhdGl2ZSAtIGNyb3NzZmFkZQogICAgIyBVc2Ugb2Zmc2V0IGluIHhmYWRlIGZpbHRlcgogICAgY3VtdWxhdGl2ZSA9IGN1bXVsYXRpdmUgKyBkdXJhdGlvbnNbaV0gLSBjcm9zc2ZhZGUKCiMgRmluYWwgb3V0cHV0IGR1cmF0aW9uID0gc3VtKGR1cmF0aW9ucykgLSAobi0xKSAqIGNyb3NzZmFkZQpgYGAKCioqV29ya2VkIEV4YW1wbGUqKiAoNyBjbGlwcywgMC41cyBjcm9zc2ZhZGUpOgpgYGAKRHVyYXRpb25zOiBbNiwgMjIsIDIyLCAzNiwgMjksIDMzLCAyMF0gPSAxNjhzIHRvdGFsCk9mZnNldHM6ICAgWzUuNSwgMjcuMCwgNDguNSwgODQuMCwgMTEyLjUsIDE0NS4wXQpGaW5hbCBkdXJhdGlvbjogMTY4IC0gNiowLjUgPSAxNjUuMHMgKDI6NDUpCmBgYAoKIyMjIENvbXBsZXRlIEZpbHRlciBDaGFpbiBFeGFtcGxlCgo3IGNsaXBzIHdpdGggZmFkZSBjcm9zc2ZhZGU6CgpgYGAKWzA6dl1bMTp2XXhmYWRlPXRyYW5zaXRpb249ZmFkZTpkdXJhdGlvbj0wLjU6b2Zmc2V0PTUuNVt2ZmFkZTFdOwpbdmZhZGUxXVsyOnZdeGZhZGU9dHJhbnNpdGlvbj1mYWRlOmR1cmF0aW9uPTAuNTpvZmZzZXQ9MjcuMFt2ZmFkZTJdOwpbdmZhZGUyXVszOnZdeGZhZGU9dHJhbnNpdGlvbj1mYWRlOmR1cmF0aW9uPTAuNTpvZmZzZXQ9NDguNVt2ZmFkZTNdOwpbdmZhZGUzXVs0OnZdeGZhZGU9dHJhbnNpdGlvbj1mYWRlOmR1cmF0aW9uPTAuNTpvZmZzZXQ9ODQuMFt2ZmFkZTRdOwpbdmZhZGU0XVs1OnZdeGZhZGU9dHJhbnNpdGlvbj1mYWRlOmR1cmF0aW9uPTAuNTpvZmZzZXQ9MTEyLjVbdmZhZGU1XTsKW3ZmYWRlNV1bNjp2XXhmYWRlPXRyYW5zaXRpb249ZmFkZTpkdXJhdGlvbj0wLjU6b2Zmc2V0PTE0NS4wW3ZvdXRdCmBgYAoKLS0tCgojIyBBdWRpbyBGaWx0ZXJzCgojIyMgYWNyb3NzZmFkZQoKQ3Jvc3NmYWRlIGJldHdlZW4gdHdvIGF1ZGlvIHN0cmVhbXM6CgpgYGAKWzA6YV1bMTphXWFjcm9zc2ZhZGU9ZD0wLjU6YzE9dHJpOmMyPXRyaVthb3V0XQpgYGAKCioqQ3VydmUgdHlwZXMqKjoKCnwgQ3VydmUgfCBTaGFwZSB8IEJlc3QgRm9yIHwKfC0tLS0tLS18LS0tLS0tLXwtLS0tLS0tLS0tfAp8IGB0cmlgIHwgVHJpYW5nbGUgKGxpbmVhcikgfCBNb3N0IHRyYW5zaXRpb25zIHwKfCBgcXNpbmAgfCBRdWFydGVyIHNpbmUgfCBTbW9vdGgsIG5hdHVyYWwgfAp8IGBoc2luYCB8IEhhbGYgc2luZSB8IENpbmVtYXRpYyB8CnwgYGxvZ2AgfCBMb2dhcml0aG1pYyB8IFNwZWVjaCBlbXBoYXNpcyB8CnwgYGlwYXJgIHwgSW52ZXJ0ZWQgcGFyYWJvbGEgfCBRdWljayB0cmFuc2l0aW9ucyB8CnwgYHBhcmAgfCBQYXJhYm9sYSB8IEdyYWR1YWwgfAp8IGBleHBgIHwgRXhwb25lbnRpYWwgfCBEcmFtYXRpYyB8CnwgYHNxdWAgfCBTcXVhcmUgcm9vdCB8IEV2ZW4gZW5lcmd5IHwKCiMjIyB2b2x1bWUKCkNvbnRyb2wgYXVkaW8gbGV2ZWwgd2l0aCBzdGF0aWMgb3IgZHluYW1pYyBleHByZXNzaW9uczoKCmBgYGJhc2gKIyBTdGF0aWMgdm9sdW1lCi1hZiAidm9sdW1lPTAuNSIgICAgICAgICAgIyA1MCUgdm9sdW1lCi1hZiAidm9sdW1lPTZkQiIgICAgICAgICAgIyArNmRCIGJvb3N0CgojIER5bmFtaWMgdm9sdW1lIGVudmVsb3BlICh0aW1lbGluZSBleHByZXNzaW9uKQotYWYgInZvbHVtZT0naWYobHQodCw1KSwwLjcsaWYobHQodCw4KSwwLjctMC41OCoodC01KS8zLDAuMTIpKSc6ZXZhbD1mcmFtZSIKYGBgCgojIyMgYWZhZGUKClNpbXBsZSBmYWRlIGluL291dDoKCmBgYGJhc2gKLWFmICJhZmFkZT10PWluOnN0PTA6ZD0yIiAgICAjIDJzIGZhZGUgaW4gZnJvbSBzdGFydAotYWYgImFmYWRlPXQ9b3V0OnN0PTE2MDpkPTUiICAjIDVzIGZhZGUgb3V0IHN0YXJ0aW5nIGF0IDE2MHMKYGBgCgojIyMgYW1peAoKTWl4IG11bHRpcGxlIGF1ZGlvIHN0cmVhbXM6CgpgYGBiYXNoCiMgTWl4IDIgaW5wdXRzLCBrZWVwIGR1cmF0aW9uIG9mIGZpcnN0IGlucHV0Ci1maWx0ZXJfY29tcGxleCAiWzA6YV1bMTphXWFtaXg9aW5wdXRzPTI6ZHVyYXRpb249Zmlyc3RbYW91dF0iCmBgYAoKIyMjIGxvdWRub3JtCgpFQlUgUjEyOCBsb3VkbmVzcyBub3JtYWxpemF0aW9uOgoKYGBgYmFzaAotYWYgImxvdWRub3JtPUk9LTE0OkxSQT0xMTpUUD0tMSIgICMgV2ViIHN0YW5kYXJkICgtMTQgTFVGUykKLWFmICJsb3Vkbm9ybT1JPS0xNjpMUkE9MTE6VFA9LTEiICAjIEJyb2FkY2FzdCBzdGFuZGFyZCAoLTE2IExVRlMpCmBgYAoKLS0tCgojIyBGaWx0ZXIgQ2hhaW4gU3ludGF4CgojIyMgQmFzaWNzCgotIEZpbHRlcnMgc2VwYXJhdGVkIGJ5IGA7YCBpbiBgLWZpbHRlcl9jb21wbGV4YAotIFN0cmVhbSBsYWJlbHMgaW4gYnJhY2tldHM6IGBbMDp2XWAsIGBbMTphXWAsIGBbY3VzdG9tX2xhYmVsXWAKLSBNdWx0aXBsZSBpbnB1dHM6IGBbbGFiZWwxXVtsYWJlbDJdZmlsdGVybmFtZT1wYXJhbXNbb3V0cHV0X2xhYmVsXWAKLSBGaW5hbCBvdXRwdXRzIG1hcHBlZCB3aXRoIGAtbWFwICJbbGFiZWxdImAKCiMjIyBUZW1wbGF0ZSBmb3IgTiBjbGlwcyB3aXRoIHhmYWRlICsgYWNyb3NzZmFkZQoKYGBgcHl0aG9uCnZpZGVvX2ZpbHRlcnMgPSBbXQphdWRpb19maWx0ZXJzID0gW10KY3VtdWxhdGl2ZSA9IGR1cmF0aW9uc1swXQoKZm9yIGkgaW4gcmFuZ2UoMSwgbik6CiAgICBvZmZzZXQgPSBjdW11bGF0aXZlIC0gY3Jvc3NmYWRlCiAgICBpbnYgPSBmIlt2ZmFkZXtpLTF9XSIgaWYgaSA+IDEgZWxzZSAiWzA6dl0iCiAgICBpbmEgPSBmIlthZmFkZXtpLTF9XSIgaWYgaSA+IDEgZWxzZSAiWzA6YV0iCiAgICBvdXR2ID0gIlt2b3V0XSIgaWYgaSA9PSBuLTEgZWxzZSBmIlt2ZmFkZXtpfV0iCiAgICBvdXRhID0gIlthb3V0XSIgaWYgaSA9PSBuLTEgZWxzZSBmIlthZmFkZXtpfV0iCgogICAgdmlkZW9fZmlsdGVycy5hcHBlbmQoZiJ7aW52fVt7aX06dl14ZmFkZT10cmFuc2l0aW9uPWZhZGU6ZHVyYXRpb249e2Nyb3NzZmFkZX06b2Zmc2V0PXtvZmZzZXR9e291dHZ9IikKICAgIGF1ZGlvX2ZpbHRlcnMuYXBwZW5kKGYie2luYX1be2l9OmFdYWNyb3NzZmFkZT1kPXtjcm9zc2ZhZGV9OmMxPXRyaTpjMj10cml7b3V0YX0iKQoKICAgIGN1bXVsYXRpdmUgKz0gZHVyYXRpb25zW2ldIC0gY3Jvc3NmYWRlCmBgYAoKLS0tCgojIyBFbmNvZGluZyBRdWFsaXR5IEd1aWRlCgojIyMgQ1JGIChDb25zdGFudCBSYXRlIEZhY3RvcikKCkxvd2VyIENSRiA9IGhpZ2hlciBxdWFsaXR5ID0gbGFyZ2VyIGZpbGUuIEguMjY0IHJhbmdlOiAwLTUxLgoKfCBDUkYgfCBRdWFsaXR5IHwgVXNlIENhc2UgfAp8LS0tLS18LS0tLS0tLS0tfC0tLS0tLS0tLS18CnwgMTUtMTggfCBWaXN1YWxseSBsb3NzbGVzcyB8IE1hc3RlciBjb3BpZXMsIGFyY2hpdmFsIHwKfCAxOS0yMyB8IEhpZ2ggcXVhbGl0eSB8IFlvdVR1YmUsIHBvcnRmb2xpbyB8CnwgMjQtMjggfCBHb29kIHF1YWxpdHkgfCBTb2NpYWwgbWVkaWEsIHNoYXJpbmcgfAp8IDI5LTM1IHwgQWNjZXB0YWJsZSB8IFByZXZpZXdzLCBkcmFmdHMgfAoKIyMjIFByZXNldCAoU3BlZWQgdnMgUXVhbGl0eSkKCnwgUHJlc2V0IHwgU3BlZWQgfCBRdWFsaXR5IHwgVXNlIENhc2UgfAp8LS0tLS0tLS18LS0tLS0tLXwtLS0tLS0tLS18LS0tLS0tLS0tLXwKfCB1bHRyYWZhc3QgfCBGYXN0ZXN0IHwgTG93ZXN0IHwgUXVpY2sgcHJldmlld3MgfAp8IGZhc3QgfCBGYXN0IHwgR29vZCB8IERyYWZ0IGV4cG9ydHMgfAp8IG1lZGl1bSB8IEJhbGFuY2VkIHwgVmVyeSBHb29kIHwgKipEZWZhdWx0IHJlY29tbWVuZGF0aW9uKiogfAp8IHNsb3cgfCBTbG93IHwgRXhjZWxsZW50IHwgRmluYWwgZXhwb3J0cyB8CnwgdmVyeXNsb3cgfCBTbG93ZXN0IHwgQmVzdCB8IEFyY2hpdmFsLCBtYXN0ZXJpbmcgfAoKIyMjIFJlY29tbWVuZGVkIFNldHRpbmdzCgpgYGBiYXNoCiMgSGlnaCBxdWFsaXR5IGZpbmFsIGV4cG9ydAotYzp2IGxpYngyNjQgLXByZXNldCBzbG93IC1jcmYgMTggLXBpeF9mbXQgeXV2NDIwcCAtbW92ZmxhZ3MgK2Zhc3RzdGFydAoKIyBRdWljayBwcmV2aWV3Ci1jOnYgbGlieDI2NCAtcHJlc2V0IGZhc3QgLWNyZiAyOCAtcGl4X2ZtdCB5dXY0MjBwCgojIERyYWZ0L3Byb3h5IGZvciBlZGl0aW5nCi1jOnYgbGlieDI2NCAtcHJlc2V0IHVsdHJhZmFzdCAtY3JmIDMyIC12ZiBzY2FsZT02NDA6MzYwCmBgYAo=
+# FFmpeg Filters Reference
+
+Use these examples for filter diagnostics on disposable copies only.
+All production renders go through the scripts and the mandatory gates.
+The standard vertical export uses aspect-preserving padding.
+
+## Video Filters
+
+### Scale
+
+Resize video while preserving aspect ratio:
+
+```bash
+# Scale to 1080p with aspect ratio preservation and letterboxing
+-vf "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2"
+
+# Scale to 1080p with Lanczos (highest quality downscale)
+-vf "scale=1920:1080:flags=lanczos"
+
+# Center-crop 16:9 to 9:16 vertical (for TikTok/Reels)
+-vf "crop=ih*9/16:ih,scale=1080:1920"
+```
+
+### Frame Rate
+
+```bash
+# Set output framerate
+-r 23.976      # Film standard
+-r 30          # Web standard
+-r 60          # High motion
+```
+
+### Drawtext (Text Overlay)
+
+```bash
+-vf "drawtext=text='Title Here':fontsize=48:fontcolor=white:x=(w-text_w)/2:y=h-100:enable='between(t,0,5)'"
+```
+
+---
+
+## xfade Transitions
+
+The `xfade` filter creates transitions between two video clips.
+
+### Syntax
+
+```
+[clip1][clip2]xfade=transition=TYPE:duration=SECONDS:offset=OFFSET[output]
+```
+
+### Available Transition Types
+
+| Category | Types |
+|----------|-------|
+| Fade | `fade`, `fadeblack`, `fadewhite`, `fadegrays` |
+| Dissolve | `dissolve`, `pixelize` |
+| Wipe | `wipeleft`, `wiperight`, `wipeup`, `wipedown` |
+| Slide | `slideleft`, `slideright`, `slideup`, `slidedown` |
+| Smooth | `smoothleft`, `smoothright`, `smoothup`, `smoothdown` |
+| Geometric | `circlecrop`, `rectcrop`, `circleopen`, `circleclose` |
+| Diagonal | `diagtl`, `diagtr`, `diagbl`, `diagbr` |
+| Bars | `horzopen`, `horzclose`, `vertopen`, `vertclose` |
+| Slice | `hlslice`, `hrslice`, `vuslice`, `vdslice` |
+| Radial | `radial`, `zoomin` |
+| Distance | `distance` |
+
+**Recommended for professional use**: `fade` (subtle), `dissolve` (cinematic), `fadeblack` (dramatic pauses).
+
+### Cumulative Offset Formula
+
+When chaining multiple xfade transitions, each crossfade shortens total output duration. Offsets must be calculated cumulatively:
+
+```python
+crossfade = 0.5  # seconds
+cumulative = durations[0]
+
+for i in range(1, n):
+    offset = cumulative - crossfade
+    # Use offset in xfade filter
+    cumulative = cumulative + durations[i] - crossfade
+
+# Final output duration = sum(durations) - (n-1) * crossfade
+```
+
+**Worked Example** (7 clips, 0.5s crossfade):
+```
+Durations: [6, 22, 22, 36, 29, 33, 20] = 168s total
+Offsets:   [5.5, 27.0, 48.5, 84.0, 112.5, 145.0]
+Final duration: 168 - 6*0.5 = 165.0s (2:45)
+```
+
+### Complete Filter Chain Example
+
+7 clips with fade crossfade:
+
+```
+[0:v][1:v]xfade=transition=fade:duration=0.5:offset=5.5[vfade1];
+[vfade1][2:v]xfade=transition=fade:duration=0.5:offset=27.0[vfade2];
+[vfade2][3:v]xfade=transition=fade:duration=0.5:offset=48.5[vfade3];
+[vfade3][4:v]xfade=transition=fade:duration=0.5:offset=84.0[vfade4];
+[vfade4][5:v]xfade=transition=fade:duration=0.5:offset=112.5[vfade5];
+[vfade5][6:v]xfade=transition=fade:duration=0.5:offset=145.0[vout]
+```
+
+---
+
+## Audio Filters
+
+### acrossfade
+
+Crossfade between two audio streams:
+
+```
+[0:a][1:a]acrossfade=d=0.5:c1=tri:c2=tri[aout]
+```
+
+**Curve types**:
+
+| Curve | Shape | Best For |
+|-------|-------|----------|
+| `tri` | Triangle (linear) | Most transitions |
+| `qsin` | Quarter sine | Smooth, natural |
+| `hsin` | Half sine | Cinematic |
+| `log` | Logarithmic | Speech emphasis |
+| `ipar` | Inverted parabola | Quick transitions |
+| `par` | Parabola | Gradual |
+| `exp` | Exponential | Dramatic |
+| `squ` | Square root | Even energy |
+
+### volume
+
+Control audio level with static or dynamic expressions:
+
+```bash
+# Static volume
+-af "volume=0.5"          # 50% volume
+-af "volume=6dB"          # +6dB boost
+
+# Dynamic volume envelope (timeline expression)
+-af "volume='if(lt(t,5),0.7,if(lt(t,8),0.7-0.58*(t-5)/3,0.12))':eval=frame"
+```
+
+### afade
+
+Simple fade in/out:
+
+```bash
+-af "afade=t=in:st=0:d=2"    # 2s fade in from start
+-af "afade=t=out:st=160:d=5"  # 5s fade out starting at 160s
+```
+
+### amix
+
+Mix multiple audio streams:
+
+```bash
+# Mix 2 inputs, keep duration of first input
+-filter_complex "[0:a][1:a]amix=inputs=2:duration=first[aout]"
+```
+
+### loudnorm
+
+EBU R128 loudness normalization:
+
+```bash
+-af "loudnorm=I=-14:LRA=11:TP=-1"  # Web standard (-14 LUFS)
+-af "loudnorm=I=-16:LRA=11:TP=-1"  # Broadcast standard (-16 LUFS)
+```
+
+---
+
+## Filter Chain Syntax
+
+### Basics
+
+- Filters separated by `;` in `-filter_complex`
+- Stream labels in brackets: `[0:v]`, `[1:a]`, `[custom_label]`
+- Multiple inputs: `[label1][label2]filtername=params[output_label]`
+- Final outputs mapped with `-map "[label]"`
+
+### Template for N clips with xfade + acrossfade
+
+```python
+video_filters = []
+audio_filters = []
+cumulative = durations[0]
+
+for i in range(1, n):
+    offset = cumulative - crossfade
+    inv = f"[vfade{i-1}]" if i > 1 else "[0:v]"
+    ina = f"[afade{i-1}]" if i > 1 else "[0:a]"
+    outv = "[vout]" if i == n-1 else f"[vfade{i}]"
+    outa = "[aout]" if i == n-1 else f"[afade{i}]"
+
+    video_filters.append(f"{inv}[{i}:v]xfade=transition=fade:duration={crossfade}:offset={offset}{outv}")
+    audio_filters.append(f"{ina}[{i}:a]acrossfade=d={crossfade}:c1=tri:c2=tri{outa}")
+
+    cumulative += durations[i] - crossfade
+```
+
+---
+
+## Encoding Quality Guide
+
+### CRF (Constant Rate Factor)
+
+Lower CRF = higher quality = larger file. H.264 range: 0-51.
+
+| CRF | Quality | Use Case |
+|-----|---------|----------|
+| 15-18 | Visually lossless | Master copies, archival |
+| 19-23 | High quality | YouTube, portfolio |
+| 24-28 | Good quality | Social media, sharing |
+| 29-35 | Acceptable | Previews, drafts |
+
+### Preset (Speed vs Quality)
+
+| Preset | Speed | Quality | Use Case |
+|--------|-------|---------|----------|
+| ultrafast | Fastest | Lowest | Quick previews |
+| fast | Fast | Good | Draft exports |
+| medium | Balanced | Very Good | **Default recommendation** |
+| slow | Slow | Excellent | Final exports |
+| veryslow | Slowest | Best | Archival, mastering |
+
+### Recommended Settings
+
+```bash
+# High quality final export
+-c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p -movflags +faststart
+
+# Quick preview
+-c:v libx264 -preset fast -crf 28 -pix_fmt yuv420p
+
+# Draft/proxy for editing
+-c:v libx264 -preset ultrafast -crf 32 -vf scale=640:360
+```

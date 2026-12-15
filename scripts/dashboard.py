@@ -1,1 +1,120 @@
-IiIiUHJvamVjdC1iYWNrZWQgZWRpdG9yIGNvbW1hbmRzLiBOZXZlciBhdXRob3JpemUgcHVibGljYXRpb24gaGVyZS4iIiIKaW1wb3J0IHJlLHVuaWNvZGVkYXRhCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcHJvZHVjdGlvbiBhcyBwcm9kLGVkaXRvcixhbmFseXplX211c2ljIGFzIG11c2ljCmZyb20gcHJvZHVjdGlvbiBpbXBvcnQgcmVxdWlyZSxyZWFkLHNoYSx3cml0ZQpGQU1JTElFUz1yZWFkKFBhdGgoX19maWxlX18pLndpdGhfbmFtZSgnbXVzaWMtc3R5bGVzLmpzb24nKSlbJ2ZhbWlsaWVzJ10KRkFNSUxZPXtzOmYgZm9yIGYsbmFtZXMgaW4gRkFNSUxJRVMuaXRlbXMoKSBmb3IgcyBpbiBuYW1lc30KTUVBU1VSRVM9ZGljdCh6aXAoRkFNSUxJRVMsKCdzb3VsJywnY291bnRyeScsJ2VsZWN0cm9uaWMnLCdoaXAgaG9wJywnamF6eicsJ2RhbmNlJywncm9jaycsJ2NpbmVtYXRpYycsJ3BvcCcsJ3NvdWwnLCdmdW5rJywncm9jaycsJ2NsYXNzaWNhbCcsJ2Fjb3VzdGljJyksc3RyaWN0PVRydWUpKQpkZWYgcHJvZmlsZShzdHlsZSk6CiAgICBpZiBzdHlsZS5sb3dlcigpIGluIG11c2ljLlNUWUxFX0xJTUlUUzpyZXR1cm4gc3R5bGUubG93ZXIoKQogICAgaWYgc3R5bGUgaW4gKCdEcm9uZScsJ05ldyBBZ2UnLCdDaGlsbG91dCAvIExvdW5nZScpOnJldHVybiAnYW1iaWVudCcKICAgIGlmIHN0eWxlIGluICgnSG91c2UnLCdUZWNobm8nLCdFRE0nLCdEaXNjbycsJ0RhbmNlLXBvcCcsJ1RyYW5jZScpOnJldHVybiAnZGFuY2UnCiAgICBpZiBzdHlsZSBpbiAoJ0ZvbGsnLCdTaW5nZXItc29uZ3dyaXRlcicsJ1RyYWRpdGlvbmFsIGZvbGsnLCdJbmRpZSBmb2xrJywnQm9zc2Egbm92YScpOnJldHVybiAnYWNvdXN0aWMnCiAgICByZXR1cm4gTUVBU1VSRVNbRkFNSUxZW3N0eWxlXV0KZGVmIHBsYWluKHRleHQpOgogICAgcmV0dXJuICcgJy5qb2luKHJlLmZpbmRhbGwoJ1thLXowLTldKycsdW5pY29kZWRhdGEubm9ybWFsaXplKCdORktEJyx0ZXh0LmNhc2Vmb2xkKCkpLmVuY29kZSgnYXNjaWknLCdpZ25vcmUnKS5kZWNvZGUoKSkpCmRlZiBtYXRjaGVzKHN0eWxlLG9ic2VydmF0aW9uKToKICAgIHJlcXVpcmUoc3R5bGUgaW4gRkFNSUxZLCd1bmtub3duIHN0eWxlJykKICAgIG5hbWVzPXN0eWxlLnNwbGl0KCcgLyAnKQogICAgaWYgJygnIGluIHN0eWxlOgogICAgICAgIGJhc2Usc3ViPXN0eWxlWzotMV0uc3BsaXQoJyAoJykKICAgICAgICBuYW1lcz1bc3R5bGUsc3ViXSBpZiBiYXNlPT0nSW5kaWFuIGNsYXNzaWNhbCcgZWxzZSBbc3R5bGUsYmFzZSwqc3ViLnNwbGl0KCcsICcpXQogICAgdGV4dD0nICcrcGxhaW4ob2JzZXJ2YXRpb24pKycgJwogICAgcmV0dXJuIGFueSgnICcrcGxhaW4obikrJyAnIGluIHRleHQgYW5kIG5vdCByZS5zZWFyY2gocidcYig/Om5vfG5vdHx3aXRob3V0fG5vbikgJytwbGFpbihuKStyJ1xiJyx0ZXh0KSBmb3IgbiBpbiBuYW1lcykKZGVmIGNoZWNrX3RyYWNrKGl0ZW0sbXApOgogICAgcmVxdWlyZShpdGVtWydzaGEyNTYnXSBub3QgaW4gbXAuZ2V0KCdleGNsdWRlZF90cmFja3MnLFtdKSwnYWxyZWFkeSB1c2VkJykKICAgIGc9bXAuZ2V0KCdnZW5yZScsJ0F1dG8nKQogICAgaWYgZyE9J0F1dG8nOnJlcXVpcmUoZyBpbiBGQU1JTFkgYW5kIHByb2ZpbGUoZykgaW4gbXAuZ2V0KCdzdHlsZXMnLFtdKSBhbmQgbWF0Y2hlcyhnLGl0ZW1bJ29ic2VydmF0aW9uJ10pLCdubyB0cmFjayBldmlkZW5jZSBmb3Igc3R5bGUnKQpkZWYgZGVzY3JpYmUoaXRlbSxlZGl0LG1wLGEpOgogICAgaWYgbXAuZ2V0KCdnZW5yZScsJ0F1dG8nKSE9J0F1dG8nOnJldHVybiBtcFsnZ2VucmUnXQogICAgZm9yIHMgaW4gc29ydGVkKEZBTUlMWSxrZXk9bGVuLHJldmVyc2U9VHJ1ZSk6CiAgICAgICAgaWYgbWF0Y2hlcyhzLGl0ZW1bJ29ic2VydmF0aW9uJ10pIGFuZCBtdXNpYy5tZWFzdXJlX3NlbGVjdGlvbihhLFtwcm9maWxlKHMpXSlbMF06cmV0dXJuIHMKICAgIHJldHVybiB7J2RyaXZpbmcnOidEcml2aW5nIGluc3RydW1lbnRhbCcsJ3JlZmxlY3RpdmUnOidSZWZsZWN0aXZlIGluc3RydW1lbnRhbCcsJ2N1cmlvdXMnOidSaHl0aG1pYyBpbnN0cnVtZW50YWwnfVtlZGl0Wyd0b25lJ10uc3BsaXQoKVswXV0KZGVmIGFwcGx5KHN0YXRlLG9wdHMpOgogICAgcmVxdWlyZSh0eXBlKG9wdHMpPT1kaWN0LCdpbnZhbGlkIHNldHRpbmdzJykKICAgIG1wLGNwPXN0YXRlWydtdXNpY19wcmVmZXJlbmNlcyddLHN0YXRlWydjYXB0aW9uX3ByZWZlcmVuY2VzJ10KICAgIGZvciBrLGRlc3QsYWxsb3dlZCBpbiBbKCdwbGF0Zm9ybScsc3RhdGUsKCdib3RoJywneW91dHViZScsJ2luc3RhZ3JhbScpKSwoJ3BsYWNlbWVudCcsY3AsKCdjZW50ZXInLCd0b3AnLCdib3R0b20nLCdsb3dlcl90aGlyZCcpKSwKICAgICAgICAgICAgKCdmb250X3NpemUnLGNwLHJhbmdlKDEzLDI2KSksKCdoaWdobGlnaHQnLGNwLCgnI0ZGRTM0RCcsJyM3MEZGRDUnLCcjRkZBMUNFJywnI0EzRDhGRicsJyNGRkIwNzUnLCcjRkZGRkZGJykpLAogICAgICAgICAgICAoJ2RlbnNpdHknLGNwLCgnZGVuc2UnLCdzcGFyc2UnLCdzdGFuZGFyZCcpKV06CiAgICAgICAgaWYgayBpbiBvcHRzIGFuZCBvcHRzW2tdIG5vdCBpbiAoTm9uZSwnJyk6CiAgICAgICAgICAgIHJlcXVpcmUob3B0c1trXSBpbiBhbGxvd2VkLCd1bmtub3duIHNldHRpbmcnKQogICAgICAgICAgICBkZXN0W2tdPW9wdHNba10KICAgIGlmICdnZW5yZScgaW4gb3B0czoKICAgICAgICBnPW9wdHNbJ2dlbnJlJ10KICAgICAgICByZXF1aXJlKGc9PSdBdXRvJyBvciBnIGluIEZBTUlMWSwndW5rbm93biBzdHlsZScpCiAgICAgICAgbXAudXBkYXRlKGdlbnJlPWcsc3R5bGVzPVtdIGlmIGc9PSdBdXRvJyBlbHNlIFtwcm9maWxlKGcpXSkKICAgIGlmICdkaXJlY3Rpb24nIGluIG9wdHM6CiAgICAgICAgZD1vcHRzWydkaXJlY3Rpb24nXQogICAgICAgIHJlcXVpcmUobm90IGQgb3IgZCBpbiBtdXNpYy5ESVJFQ1RJT05fTElNSVRTLCd1bmtub3duIGRpcmVjdGlvbicpCiAgICAgICAgbXBbJ2RpcmVjdGlvbnMnXT1bZF0gaWYgZCBlbHNlIFtdCiAgICBpZiAnb3duJyBpbiBvcHRzOgogICAgICAgIGg9b3B0c1snb3duJ10KICAgICAgICByZXF1aXJlKGg9PScnIG9yIHJlLmZ1bGxtYXRjaCgnW2EtZjAtOV17NjR9JyxoKSwnaW52YWxpZCBsb2NhbCBhdWRpbycpCiAgICAgICAgaWYgaDpzdGF0ZVsnb3duX2F1ZGlvJ109aAogICAgICAgIGVsc2U6c3RhdGUucG9wKCdvd25fYXVkaW8nLE5vbmUpCiAgICBpZiAndGVtcG8nIGluIG9wdHM6CiAgICAgICAgcmVxdWlyZShvcHRzWyd0ZW1wbyddIGluICgnJywnZmFzdGVyJywnc2xvd2VyJywnc2FtZScpLCdpbnZhbGlkIHRlbXBvJykKICAgICAgICBtcFsndGVtcG9fY2hvaWNlJ109b3B0c1sndGVtcG8nXSBvciAnc2FtZScKZGVmIHNldHRpbmdzKHN0YXRlKToKICAgIG1wLGNwPXN0YXRlLmdldCgnbXVzaWNfcHJlZmVyZW5jZXMnLHt9KSxzdGF0ZS5nZXQoJ2NhcHRpb25fcHJlZmVyZW5jZXMnLHt9KQogICAgcmV0dXJuIGRpY3QocGxhdGZvcm09c3RhdGUuZ2V0KCdwbGF0Zm9ybScsJ2JvdGgnKSxwbGFjZW1lbnQ9Y3AuZ2V0KCdwbGFjZW1lbnQnLCdib3R0b20nKSxmb250X3NpemU9Y3AuZ2V0KCdmb250X3NpemUnLDE3KSwKICAgICAgICBoaWdobGlnaHQ9Y3AuZ2V0KCdoaWdobGlnaHQnLCcjRkZFMzREJyksZGVuc2l0eT1jcC5nZXQoJ2RlbnNpdHknLCdzdGFuZGFyZCcpLGdlbnJlPW1wLmdldCgnZ2VucmUnLCdBdXRvJyksCiAgICAgICAgZGlyZWN0aW9uPW5leHQoaXRlcihtcC5nZXQoJ2RpcmVjdGlvbnMnLFtdKSksJycpKQpkZWYgb3JkZXJlZChlZGl0KToKICAgIHRhYmxlPXsoeFsnc291cmNlJ10seFsnbG8nXSx4WydoaSddKTp4IGZvciB4IGluIGVkaXRbJ3BpY2tlZCddfQogICAgcmV0dXJuIFt0YWJsZVtjWydzb3VyY2UnXSxyb3VuZChjWydzdGFydCddKjMwKSxyb3VuZChjWydlbmQnXSozMCldIGZvciBjIGluIGVkaXRbJ2NsaXBzJ11dCmRlZiByZWN1dChlZGl0LGNoYW5nZXMpOgogICAgb3JpZ2luYWw9b3JkZXJlZChlZGl0KQogICAgcmVxdWlyZShpc2luc3RhbmNlKGNoYW5nZXMsbGlzdCkgYW5kIDA8bGVuKGNoYW5nZXMpPD1sZW4ob3JpZ2luYWwpLCdlbXB0eSB0aW1lbGluZScpCiAgICBzZWVuPXNldCgpO3BpY2tlZD1bXQogICAgZm9yIG9wIGluIGNoYW5nZXM6CiAgICAgICAgaT1vcFsnaWQnXQogICAgICAgIHJlcXVpcmUodHlwZShpKT09aW50IGFuZCAwPD1pPGxlbihvcmlnaW5hbCkgYW5kIGkgbm90IGluIHNlZW4sJ2R1cGxpY2F0ZSBjbGlwJykKICAgICAgICBzZWVuLmFkZChpKQogICAgICAgIGM9b3JpZ2luYWxbaV0uY29weSgpCiAgICAgICAgYSxiPW9wLmdldCgnbGVmdCcsMCksb3AuZ2V0KCdyaWdodCcsMCkKICAgICAgICByZXF1aXJlKGFsbCh0eXBlKHQpPT1pbnQgYW5kIHQ+PTAgZm9yIHQgaW4gKGEsYikpIGFuZCBjWydoaSddLWNbJ2xvJ10tYS1iPj00NSwndHJpbSB0b28gZmFyJykKICAgICAgICBpZiBhIG9yIGI6CiAgICAgICAgICAgIGNbJ2xvJ10rPWE7Y1snaGknXS09YgogICAgICAgICAgICB3b3Jkcz1bdyBmb3Igc2VnIGluIHJlYWQoY1sndHJhbnNjcmlwdCddKVsnc2VnbWVudHMnXSBmb3IgdyBpbiBzZWdbJ3dvcmRzJ10gaWYgd1snZW5kJ10+Y1snbG8nXS8zMCBhbmQgd1snc3RhcnQnXTxjWydoaSddLzMwXQogICAgICAgICAgICByZXF1aXJlKHdvcmRzLCdubyB3b3JkcyBsZWZ0JykKICAgICAgICAgICAgYy51cGRhdGUocXVvdGU9JyAnLmpvaW4od1snd29yZCddLnN0cmlwKCkgZm9yIHcgaW4gd29yZHMpLHdoeT0nWW91ciB0cmltJyxsZWFkPTAgaWYgYSBlbHNlIGNbJ2xlYWQnXSx0YWlsPTAgaWYgYiBlbHNlIGNbJ3RhaWwnXSkKICAgICAgICBwaWNrZWQuYXBwZW5kKGMpCiAgICBjbGlwcyxmcmFtZXMsY2xlYW49ZWRpdG9yLmxheW91dChwaWNrZWQsbWFudWFsPVRydWUpCiAgICByZXR1cm4gZGljdChlZGl0LGNsaXBzPWNsaXBzLHBpY2tlZD1waWNrZWQsYm9keV9mcmFtZXM9ZnJhbWVzLGNsZWFuPWNsZWFuKQpkZWYgdmlldyhzdGF0ZSxlZGl0KToKICAgIHJldHVybiBkaWN0KHNldHRpbmdzPXNldHRpbmdzKHN0YXRlKSxzaG93PXN0YXRlWydzaG93J10sdGFyZ2V0PXN0YXRlWyd0YXJnZXRfZHVyYXRpb25fcyddLHZlcnNpb249c3RhdGVbJ3ZlcnNpb24nXSwKICAgICAgICBtYW5pZmVzdD1zaGEoJ2VkaXRfbWFuaWZlc3QuanNvbicpLHJlcXVlc3RlZD1ib29sKHN0YXRlLmdldCgnb3duX2F1ZGlvJykpLAogICAgICAgIGNsaXBzPVtkaWN0KGVwaXNvZGU9UGF0aChjWydzb3VyY2UnXSkubmFtZSxtZWRpYT1uZXh0KGkgZm9yIGksciBpbiBlbnVtZXJhdGUoc3RhdGVbJ2VwaXNvZGVzJ10pIGlmIHJbJ3BhdGgnXT09Y1snc291cmNlJ10pLAogICAgICAgICAgICAgICBzdGFydD1jWydzdGFydCddLGR1cmF0aW9uPWNbJ2VuZCddLWNbJ3N0YXJ0J10sYXQ9MitjWyd0aW1lbGluZV9zdGFydCddLHF1b3RlPWNbJ3F1b3RlJ10sd2h5PWNbJ3doeSddLAogICAgICAgICAgICAgICBmYWRlSW49eFsnbGVhZCddPj0zLjM1LzMwLGZhZGVPdXQ9eFsndGFpbCddPj0zLjM1LzMwKSBmb3IgYyx4IGluIHppcChlZGl0WydjbGlwcyddLG9yZGVyZWQoZWRpdCkpXSkKZGVmIGRldGFpbHMoc3RhdGUscGFja2FnZSx2ZXJpZmllZCk6CiAgICBmcm9tIG1ha2VfY2FwdGlvbnMgaW1wb3J0IHJlYWRfcmV2aWV3ZWRfc3J0CiAgICBmcm9tIHJpZ2h0cyBpbXBvcnQgYXNzZXNzCiAgICBlZGl0PXJlYWQoJ2VkaXRfbWFuaWZlc3QuanNvbicpCiAgICBpdGVtPXJlYWQoJ3RyYW5zZmVyLmpzb24nKVsncmVjb3JkaW5nJ10KICAgIGE9cmVhZCgnYW5hbHlzaXMuanNvbicpCiAgICByZXR1cm4gZGljdCgqKnZpZXcoc3RhdGUsZWRpdCksdHJhY2s9cGFja2FnZVsndHJhY2snXSxhcnRpc3Q9aXRlbVsnYXJ0aXN0J10sbGljZW5zZT1pdGVtWydsaWNlbnNlJ10sY3JlZGl0PWFzc2VzcyhpdGVtKSwKICAgICAgICB0aW1pbmc9cGFja2FnZVsndGltaW5nJ10scGVhaz1wYWNrYWdlWydwZWFrX3MnXSx0b25lPXN0YXRlWyd0b25lJ10sYnBtPWFbJ2JwbSddLG11c2ljU3RhcnQ9cGFja2FnZVsnbXVzaWNfc3RhcnRfcyddLAogICAgICAgIGNob3Nlbj1kZXNjcmliZShpdGVtLGVkaXQsc3RhdGVbJ211c2ljX3ByZWZlcmVuY2VzJ10sYSksb3duTWF0Y2hlZD1zdGF0ZS5nZXQoJ293bl9hdWRpbycpPT1pdGVtWydzaGEyNTYnXSwKICAgICAgICBkdXJhdGlvbj12ZXJpZmllZFsnZXhwb3J0cyddWzBdWyd0aW1lbGluZSddWydjb250YWluZXJfZHVyYXRpb25fcyddLAogICAgICAgIGN1ZXM9W2RpY3QodGltZT1hKzIsZW5kPWIrMix0ZXh0PXQpIGZvciBhLGIsdCBpbiByZWFkX3Jldmlld2VkX3NydChQYXRoKCd3b3JrJykvc3RhdGVbJ2NhcHRpb25fZmlsZSddKV0pCmRlZiBsaWJyYXJ5KHJvb3QpOgogICAgcmVlbHM9W10KICAgIGZvciBwIGluIChyb290LydSdW5zJykuZ2xvYignKi92WzAtOV0qJyk6CiAgICAgICAgaWYgbm90IHJlLmZ1bGxtYXRjaCgnW2EtZjAtOV17NjR9JyxwLnBhcmVudC5uYW1lKSBvciBub3QgcmUuZnVsbG1hdGNoKCd2WzEtOV1bMC05XSonLHAubmFtZSkgb3IgcC5yZXNvbHZlKCkhPXA6Y29udGludWUKICAgICAgICB0cnk6CiAgICAgICAgICAgIHM9cmVhZChwLydwcm9qZWN0X3N0YXRlLmpzb24nKQogICAgICAgICAgICBzdGF0dXM9KCdSZWFkeScgaWYgKHAvJ0FDQ0VQVEVELmpzb24nKS5leGlzdHMoKSBlbHNlICdXYWl0aW5nIGZvciB5b3VyIHJldmlldycpIGlmIChwLydSRUFEWS5qc29uJykuZXhpc3RzKCkgZWxzZSAnQnVpbGRpbmcnCiAgICAgICAgICAgIGNoYW5nZXM9cy5nZXQoJ3ZlcnNpb25fbm90ZScsJ0F1dG9tYXRpYyBlZGl0JykKICAgICAgICAgICAgaWYgKHAvJ1JFVklFVy5qc29uJykuaXNfZmlsZSgpOgogICAgICAgICAgICAgICAgZm9yIHggaW4gcmVhZChwLydSRVZJRVcuanNvbicpWydyb3VuZHMnXToKICAgICAgICAgICAgICAgICAgICBmYXVsdHM9W3snbXVzaWNfY2xpcHBpbmdfcGxhY2VtZW50JzondGltaW5nJ30uZ2V0KGssaykgZm9yIGssdiBpbiAoeC5nZXQoJ2Fuc3dlcnMnKSBvciB7fSkuaXRlbXMoKSBpZiBub3QgdlsnaGFwcHknXV0KICAgICAgICAgICAgICAgICAgICBpZiBmYXVsdHM6Y2hhbmdlcys9JyDCtyBVcGRhdGVkICcrJywgJy5qb2luKGZhdWx0cykKICAgICAgICAgICAga2V5PXAucGFyZW50Lm5hbWUrJy8nK3AubmFtZQogICAgICAgICAgICB0aHVtYj1yb290LydUaWxlcycvcHJvZC5kaWdlc3Qoa2V5KQogICAgICAgICAgICByZWVscy5hcHBlbmQoZGljdChpZD1rZXksbmFtZT1zLmdldCgndGl0bGUnKSBvciBzLmdldCgnc2hvdycsJ05ldyByZWVsJyksdmVyc2lvbj1pbnQocC5uYW1lWzE6XSksdGh1bWI9dGh1bWIucmVhZF90ZXh0KCkgaWYgdGh1bWIuZXhpc3RzKCkgZWxzZSAnJywKICAgICAgICAgICAgICAgIHN0YXR1cz1zdGF0dXMsZGF0ZT1pbnQoKHAvJ3JlcXVlc3QuanNvbicpLnN0YXQoKS5zdF9tdGltZSoxMDAwKSxsZW5ndGg9cy5nZXQoJ3RhcmdldF9kdXJhdGlvbl9zJywwKSxjaGFuZ2VzPWNoYW5nZXMpKQogICAgICAgIGV4Y2VwdCAoT1NFcnJvcixLZXlFcnJvcixWYWx1ZUVycm9yKTpjb250aW51ZQogICAgcmV0dXJuIHNvcnRlZChyZWVscyxrZXk9bGFtYmRhIHI6LXJbJ2RhdGUnXSkK
+"""Project-backed editor commands. Never authorize publication here."""
+import re,unicodedata
+from pathlib import Path
+import production as prod,editor,analyze_music as music
+from production import require,read,sha,write
+FAMILIES=read(Path(__file__).with_name('music-styles.json'))['families']
+FAMILY={s:f for f,names in FAMILIES.items() for s in names}
+MEASURES=dict(zip(FAMILIES,('soul','country','electronic','hip hop','jazz','dance','rock','cinematic','pop','soul','funk','rock','classical','acoustic'),strict=True))
+def profile(style):
+    if style.lower() in music.STYLE_LIMITS:return style.lower()
+    if style in ('Drone','New Age','Chillout / Lounge'):return 'ambient'
+    if style in ('House','Techno','EDM','Disco','Dance-pop','Trance'):return 'dance'
+    if style in ('Folk','Singer-songwriter','Traditional folk','Indie folk','Bossa nova'):return 'acoustic'
+    return MEASURES[FAMILY[style]]
+def plain(text):
+    return ' '.join(re.findall('[a-z0-9]+',unicodedata.normalize('NFKD',text.casefold()).encode('ascii','ignore').decode()))
+def matches(style,observation):
+    require(style in FAMILY,'unknown style')
+    names=style.split(' / ')
+    if '(' in style:
+        base,sub=style[:-1].split(' (')
+        names=[style,sub] if base=='Indian classical' else [style,base,*sub.split(', ')]
+    text=' '+plain(observation)+' '
+    return any(' '+plain(n)+' ' in text and not re.search(r'\b(?:no|not|without|non) '+plain(n)+r'\b',text) for n in names)
+def check_track(item,mp):
+    require(item['sha256'] not in mp.get('excluded_tracks',[]),'already used')
+    g=mp.get('genre','Auto')
+    if g!='Auto':require(g in FAMILY and profile(g) in mp.get('styles',[]) and matches(g,item['observation']),'no track evidence for style')
+def describe(item,edit,mp,a):
+    if mp.get('genre','Auto')!='Auto':return mp['genre']
+    for s in sorted(FAMILY,key=len,reverse=True):
+        if matches(s,item['observation']) and music.measure_selection(a,[profile(s)])[0]:return s
+    return {'driving':'Driving instrumental','reflective':'Reflective instrumental','curious':'Rhythmic instrumental'}[edit['tone'].split()[0]]
+def apply(state,opts):
+    require(type(opts)==dict,'invalid settings')
+    mp,cp=state['music_preferences'],state['caption_preferences']
+    for k,dest,allowed in [('platform',state,('both','youtube','instagram')),('placement',cp,('center','top','bottom','lower_third')),
+            ('font_size',cp,range(13,26)),('highlight',cp,('#FFE34D','#70FFD5','#FFA1CE','#A3D8FF','#FFB075','#FFFFFF')),
+            ('density',cp,('dense','sparse','standard'))]:
+        if k in opts and opts[k] not in (None,''):
+            require(opts[k] in allowed,'unknown setting')
+            dest[k]=opts[k]
+    if 'genre' in opts:
+        g=opts['genre']
+        require(g=='Auto' or g in FAMILY,'unknown style')
+        mp.update(genre=g,styles=[] if g=='Auto' else [profile(g)])
+    if 'direction' in opts:
+        d=opts['direction']
+        require(not d or d in music.DIRECTION_LIMITS,'unknown direction')
+        mp['directions']=[d] if d else []
+    if 'own' in opts:
+        h=opts['own']
+        require(h=='' or re.fullmatch('[a-f0-9]{64}',h),'invalid local audio')
+        if h:state['own_audio']=h
+        else:state.pop('own_audio',None)
+    if 'tempo' in opts:
+        require(opts['tempo'] in ('','faster','slower','same'),'invalid tempo')
+        mp['tempo_choice']=opts['tempo'] or 'same'
+def settings(state):
+    mp,cp=state.get('music_preferences',{}),state.get('caption_preferences',{})
+    return dict(platform=state.get('platform','both'),placement=cp.get('placement','bottom'),font_size=cp.get('font_size',17),
+        highlight=cp.get('highlight','#FFE34D'),density=cp.get('density','standard'),genre=mp.get('genre','Auto'),
+        direction=next(iter(mp.get('directions',[])),''))
+def ordered(edit):
+    table={(x['source'],x['lo'],x['hi']):x for x in edit['picked']}
+    return [table[c['source'],round(c['start']*30),round(c['end']*30)] for c in edit['clips']]
+def recut(edit,changes):
+    original=ordered(edit)
+    require(isinstance(changes,list) and 0<len(changes)<=len(original),'empty timeline')
+    seen=set();picked=[]
+    for op in changes:
+        i=op['id']
+        require(type(i)==int and 0<=i<len(original) and i not in seen,'duplicate clip')
+        seen.add(i)
+        c=original[i].copy()
+        a,b=op.get('left',0),op.get('right',0)
+        require(all(type(t)==int and t>=0 for t in (a,b)) and c['hi']-c['lo']-a-b>=45,'trim too far')
+        if a or b:
+            c['lo']+=a;c['hi']-=b
+            words=[w for seg in read(c['transcript'])['segments'] for w in seg['words'] if w['end']>c['lo']/30 and w['start']<c['hi']/30]
+            require(words,'no words left')
+            c.update(quote=' '.join(w['word'].strip() for w in words),why='Your trim',lead=0 if a else c['lead'],tail=0 if b else c['tail'])
+        picked.append(c)
+    clips,frames,clean=editor.layout(picked,manual=True)
+    return dict(edit,clips=clips,picked=picked,body_frames=frames,clean=clean)
+def view(state,edit):
+    return dict(settings=settings(state),show=state['show'],target=state['target_duration_s'],version=state['version'],
+        manifest=sha('edit_manifest.json'),requested=bool(state.get('own_audio')),
+        clips=[dict(episode=Path(c['source']).name,media=next(i for i,r in enumerate(state['episodes']) if r['path']==c['source']),
+               start=c['start'],duration=c['end']-c['start'],at=2+c['timeline_start'],quote=c['quote'],why=c['why'],
+               fadeIn=x['lead']>=3.35/30,fadeOut=x['tail']>=3.35/30) for c,x in zip(edit['clips'],ordered(edit))])
+def details(state,package,verified):
+    from make_captions import read_reviewed_srt
+    from rights import assess
+    edit=read('edit_manifest.json')
+    item=read('transfer.json')['recording']
+    a=read('analysis.json')
+    return dict(**view(state,edit),track=package['track'],artist=item['artist'],license=item['license'],credit=assess(item),
+        timing=package['timing'],peak=package['peak_s'],tone=state['tone'],bpm=a['bpm'],musicStart=package['music_start_s'],
+        chosen=describe(item,edit,state['music_preferences'],a),ownMatched=state.get('own_audio')==item['sha256'],
+        duration=verified['exports'][0]['timeline']['container_duration_s'],
+        cues=[dict(time=a+2,end=b+2,text=t) for a,b,t in read_reviewed_srt(Path('work')/state['caption_file'])])
+def library(root):
+    reels=[]
+    for p in (root/'Runs').glob('*/v[0-9]*'):
+        if not re.fullmatch('[a-f0-9]{64}',p.parent.name) or not re.fullmatch('v[1-9][0-9]*',p.name) or p.resolve()!=p:continue
+        try:
+            s=read(p/'project_state.json')
+            status=('Ready' if (p/'ACCEPTED.json').exists() else 'Waiting for your review') if (p/'READY.json').exists() else 'Building'
+            changes=s.get('version_note','Automatic edit')
+            if (p/'REVIEW.json').is_file():
+                for x in read(p/'REVIEW.json')['rounds']:
+                    faults=[{'music_clipping_placement':'timing'}.get(k,k) for k,v in (x.get('answers') or {}).items() if not v['happy']]
+                    if faults:changes+=' · Updated '+', '.join(faults)
+            key=p.parent.name+'/'+p.name
+            thumb=root/'Tiles'/prod.digest(key)
+            reels.append(dict(id=key,name=s.get('title') or s.get('show','New reel'),version=int(p.name[1:]),thumb=thumb.read_text() if thumb.exists() else '',
+                status=status,date=int((p/'request.json').stat().st_mtime*1000),length=s.get('target_duration_s',0),changes=changes))
+        except (OSError,KeyError,ValueError):continue
+    return sorted(reels,key=lambda r:-r['date'])

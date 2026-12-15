@@ -1,1 +1,32 @@
-IiIiTG9jYWwgZGVza3RvcCB0cmFuc2l0aW9ucywgbm8gbmV0d29yayBvciBtb2RlbCBkb3dubG9hZHMuIiIiCmZyb20gd29ya2Zsb3cgaW1wb3J0ICoKZGVmIHRlc3QoaG9tZSk6CiAgICByb290LHNyYz1maXh0dXJlKGhvbWUpCiAgICBkZWYgY2FsbChhY3Rpb24sKipwYXlsb2FkKToKICAgICAgICB3aXRoIGNvbnRleHRsaWIuY2hkaXIocm9vdCk6cmV0dXJuIGVuZ2luZS5wcm9jZXNzKHJvb3QsZGljdChhY3Rpb249YWN0aW9uLCoqcGF5bG9hZCkpCiAgICB3aXRoIHBhdGNoLm9iamVjdChlbmdpbmUudHJhbnNjcmliZSwnbG9hZF9tb2RlbCcscmV0dXJuX3ZhbHVlPW9iamVjdCgpKSxwYXRjaC5vYmplY3QoZW5naW5lLnRyYW5zY3JpYmUsJ3RyYW5zY3JpYmUnLHNpZGVfZWZmZWN0PXNwZWVjaCkgYXMgdHJhbnM6CiAgICAgICAgYmxvY2tlZChsYW1iZGE6Y2FsbCgnc3RhcnQnLGVwaXNvZGVzPVtzdHIoc3JjKV0sbGVuZ3RoPScnKSkKICAgICAgICBhc3NlcnQgbm90IChyb290LydhY3RpdmUuanNvbicpLmV4aXN0cygpCiAgICAgICAgYmxvY2tlZChsYW1iZGE6Y2FsbCgnc3RhcnQnLGVwaXNvZGVzPVtzdHIoc3JjKV0sbGVuZ3RoPSdVc2UgdGhlIHR3by1taW51dGUgZGVmYXVsdCcpKQogICAgICAgIHA9UGF0aChsb2FkKHJvb3QvJ2FjdGl2ZS5qc29uJylbJ3BhdGgnXSkKICAgICAgICBpbnRha2U9cHJvZC5yZWFkKHAvJ0lOVEFLRS5qc29uJykKICAgICAgICBhc3NlcnQgaW50YWtlWyd0YXJnZXRfZHVyYXRpb25fc291cmNlJ109PSdkZWZhdWx0ZWQnIGFuZCBpbnRha2VbJ293bmVyX3R1cm4nXT09J1VzZSB0aGUgdHdvLW1pbnV0ZSBkZWZhdWx0JyBhbmQgaW50YWtlWyd0YXJnZXRfZHVyYXRpb25fcyddPT0xMjAKICAgICAgICBlPWNhbGwoJ2xlbmd0aCcsbGVuZ3RoPScxNS4zIHNlY29uZHMnKQogICAgICAgIGFzc2VydCBlWyd0eXBlJ109PSdtb21lbnRzJwogICAgICAgIGFzc2VydCBwcm9kLnJlYWQocC8nSU5UQUtFLmpzb24nKVsndGFyZ2V0X2R1cmF0aW9uX3NvdXJjZSddPT0nYXNrZWQnCiAgICAgICAgYXNzZXJ0IHByb2QucmVhZChwLydwcm9qZWN0X3N0YXRlLmpzb24nKVsnb3duZXJfdHVybiddPT0nMTUuMyBzZWNvbmRzJwogICAgICAgIG09Y2FsbCgnY2hhbmdlJyxtYW5pZmVzdD1lWydtYW5pZmVzdCddLHN3YXA9WzBdLG5vdGU9J2NoaWxkcmVuJykKICAgICAgICBhc3NlcnQgbVsnbWFuaWZlc3QnXSE9ZVsnbWFuaWZlc3QnXSBhbmQgbT09Y2FsbCgncmVzdW1lJykKICAgICAgICBhc3NlcnQgbm90IChwLydNT01FTlRTLmpzb24nKS5leGlzdHMoKQogICAgICAgIGFzc2VydCB0cmFucy5jYWxsX2NvdW50PT0xCiAgICAgICAgcHJpbnQoJ1BBU1Mgc2lsZW5jZSBibG9ja2VkLCBleHBsaWNpdCBkZWZhdWx0LCBsZW5ndGggY2hhbmdlIGFmdGVyIGluc3VmZmljaWVudCBtYXRlcmlhbCwgb25lIHN3YXAsIG9uZSB0cmFuc2NyaXB0aW9uJykKICAgICAgICB3aXRoIGNvbnRleHRsaWIuY2hkaXIocCk6CiAgICAgICAgICAgIHJlcT1kaWN0KG9wdGlvbnM9e30sYW5zd2Vycz17azpkaWN0KGhhcHB5PWsgbm90IGluICgnb3ZlcmFsbCcsJ2NhcHRpb25zJywnbXVzaWMnLCdtdXNpY19jbGlwcGluZ19wbGFjZW1lbnQnKSxub3Rlcz0nJykgZm9yIGsgaW4gcmV2aWV3X21vZHVsZS5RVUVTVElPTl9LRVlTfSkKICAgICAgICAgICAgc3RhdGU9bG9hZCgncHJvamVjdF9zdGF0ZS5qc29uJykKICAgICAgICAgICAgc2F2ZSgnTVVTSUNfUExBTi5qc29uJyxkaWN0KHRyYWNrX3BlYWtfYXRfcmVlbF9zPTEwLHJlZWxfZHVyYXRpb25fcz0xNS4zKSkKICAgICAgICAgICAgY2hhbmdlcz1lbmdpbmUuZmVlZGJhY2sucmV2aXNpb25zKHN0YXRlLHJlcSxkaWN0KHJvdW5kPTEpLGRpY3QoaGFzaD0nYWJjJyxwYXRoPSd4JyxicG09MTM1KSkKICAgICAgICAgICAgYXNzZXJ0IGNoYW5nZXNbJ2NhcHRpb25fcHJlZmVyZW5jZXMnXVsncGxhY2VtZW50J109PSdsb3dlcl90aGlyZCcgYW5kIGNoYW5nZXNbJ3JlcGljayddCiAgICAgICAgICAgIGFzc2VydCBjaGFuZ2VzWydtdXNpY19wcmVmZXJlbmNlcyddWydwbGFjZW1lbnQnXVsndGFyZ2V0X3BlYWtfcyddPDEwIGFuZCBjaGFuZ2VzWyd0cmVhdG1lbnQnXT09MQogICAgICAgICAgICBwcmludCgnUEFTUyBhdXRvbm9tb3VzIHJldmlzaW9uIGZvciBhbGwgZm91ciBmYXVsdHMgd2l0aCBubyBhZGRpdGlvbmFsIHN0ZWVyaW5nJykKaWYgX19uYW1lX189PSdfX21haW5fXyc6CiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeSgpIGFzIHRtcDp0ZXN0KFBhdGgodG1wKS5yZXNvbHZlKCkpCg==
+"""Local desktop transitions, no network or model downloads."""
+from workflow import *
+def test(home):
+    root,src=fixture(home)
+    def call(action,**payload):
+        with contextlib.chdir(root):return engine.process(root,dict(action=action,**payload))
+    with patch.object(engine.transcribe,'load_model',return_value=object()),patch.object(engine.transcribe,'transcribe',side_effect=speech) as trans:
+        blocked(lambda:call('start',episodes=[str(src)],length=''))
+        assert not (root/'active.json').exists()
+        blocked(lambda:call('start',episodes=[str(src)],length='Use the two-minute default'))
+        p=Path(load(root/'active.json')['path'])
+        intake=prod.read(p/'INTAKE.json')
+        assert intake['target_duration_source']=='defaulted' and intake['owner_turn']=='Use the two-minute default' and intake['target_duration_s']==120
+        e=call('length',length='15.3 seconds')
+        assert e['type']=='moments'
+        assert prod.read(p/'INTAKE.json')['target_duration_source']=='asked'
+        assert prod.read(p/'project_state.json')['owner_turn']=='15.3 seconds'
+        m=call('change',manifest=e['manifest'],swap=[0],note='children')
+        assert m['manifest']!=e['manifest'] and m==call('resume')
+        assert not (p/'MOMENTS.json').exists()
+        assert trans.call_count==1
+        print('PASS silence blocked, explicit default, length change after insufficient material, one swap, one transcription')
+        with contextlib.chdir(p):
+            req=dict(options={},answers={k:dict(happy=k not in ('overall','captions','music','music_clipping_placement'),notes='') for k in review_module.QUESTION_KEYS})
+            state=load('project_state.json')
+            save('MUSIC_PLAN.json',dict(track_peak_at_reel_s=10,reel_duration_s=15.3))
+            changes=engine.feedback.revisions(state,req,dict(round=1),dict(hash='abc',path='x',bpm=135))
+            assert changes['caption_preferences']['placement']=='lower_third' and changes['repick']
+            assert changes['music_preferences']['placement']['target_peak_s']<10 and changes['treatment']==1
+            print('PASS autonomous revision for all four faults with no additional steering')
+if __name__=='__main__':
+    with tempfile.TemporaryDirectory() as tmp:test(Path(tmp).resolve())

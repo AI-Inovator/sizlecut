@@ -1,1 +1,58 @@
-IiIiQ3JlYXRlIGxvY2FsIGRpc3BsYXkgZGVyaXZhdGl2ZXMgb25seS4gTmV2ZXIgdXNlZCB0byBhdXRob3JpemUgZGVsaXZlcnkuIiIiCmltcG9ydCBiYXNlNjQsanNvbixzeXMsc3VicHJvY2Vzcyxvcwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IG51bXB5IGFzIG5wCmZyb20gcHJvZHVjdGlvbiBpbXBvcnQgcmVhZCxkaWdlc3QKZnJvbSBlZGl0b3IgaW1wb3J0IGludmVudG9yeV90aXRsZQpmcm9tIGRhc2hib2FyZCBpbXBvcnQgc2V0dGluZ3MKZGVmIGNtZChmLHQ9MCk6CiAgICByZXR1cm4gWydmZm1wZWcnLCctdicsJ2Vycm9yJywnLW5vc3RkaW4nLCctdGhyZWFkcycsJzInLCctcHJvdG9jb2xfd2hpdGVsaXN0JywnZmlsZScsJy1mb3JtYXRfd2hpdGVsaXN0JywKICAgICAgICAnbW92LG1hdHJvc2thLHdlYm0sYXZpLG1wZWcsbXBlZ3RzLG9nZyxmbGFjLHdhdixtcDMsYWFjLGFzZixmbHYnLCctc3MnLHN0cihtYXgodCwwKSksJy1pJyxzdHIoZildCmRlZiBjYXB0dXJlKGYsdD0wLG49MSxkPTEpOgogICAgdmY9J3NjYWxlPTE3NjoxMDA6Zm9yY2Vfb3JpZ2luYWxfYXNwZWN0X3JhdGlvPWRlY3JlYXNlLHBhZD0xNzY6MTAwOihvdy1pdykvMjoob2gtaWgpLzInCiAgICBpZiBuPjE6dmY9ZidmcHM9e24vZH0sJyt2ZitmJyx0aWxlPXtufXgxJwogICAgcmF3PXN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KGNtZChmLHQpK1snLWFuJywnLXZmJyx2ZiwnLWZyYW1lczp2JywnMScsJy1xOnYnLCc1JywnLWYnLCdtanBlZycsJy0nXSx0aW1lb3V0PTQ1KQogICAgaWYgcmF3OnJldHVybiAnZGF0YTppbWFnZS9qcGVnO2Jhc2U2NCwnK2Jhc2U2NC5iNjRlbmNvZGUocmF3KS5kZWNvZGUoKQogICAgcmV0dXJuIGNhcHR1cmUoZix0KSBpZiBuPjEgZWxzZSBOb25lCmRlZiB3YXZlZm9ybShmLHQsZCxwb2ludHMscmVwZWF0PUZhbHNlKToKICAgIGFyZ3M9Y21kKGYsMCBpZiByZXBlYXQgZWxzZSB0KQogICAgaWYgbm90IHJlcGVhdDphcmdzKz1bJy10JyxzdHIoZCldCiAgICByYXc9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoYXJncytbJy12bicsJy1hYycsJzEnLCctYXInLCc0MDAwJywnLWYnLCdzMTZsZScsJy0nXSx0aW1lb3V0PTkwKQogICAgYT1ucC5mcm9tYnVmZmVyKHJhdyxkdHlwZT0nPGkyJykuYXN0eXBlKGZsb2F0KQogICAgaWYgcmVwZWF0OmE9bnAucmVzaXplKG5wLnJvbGwoYSwtcm91bmQodCo0MDAwKSkscm91bmQoZCo0MDAwKSkKICAgIHJldHVybiBbaW50KG1heChhYnMocGFydCksZGVmYXVsdD0wKSkgZm9yIHBhcnQgaW4gbnAuYXJyYXlfc3BsaXQoYSxwb2ludHMpXQpkZWYgcHJvYmUocGF0aCk6CiAgICBkYXRhPWpzb24ubG9hZHMoc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydmZnByb2JlJywnLXYnLCdlcnJvcicsJy1wcm90b2NvbF93aGl0ZWxpc3QnLCdmaWxlJywKICAgICAgICAnLWZvcm1hdF93aGl0ZWxpc3QnLCdtb3YsbWF0cm9za2Esd2VibSxhdmksbXBlZyxtcGVndHMsYXNmLGZsdixvZ2cnLCctc2hvd19mb3JtYXQnLCctc2hvd19zdHJlYW1zJywnLW9mJywnanNvbicsc3RyKHBhdGgpXSx0aW1lb3V0PTQ1KSkKICAgIHY9bmV4dChzIGZvciBzIGluIGRhdGFbJ3N0cmVhbXMnXSBpZiBzWydjb2RlY190eXBlJ109PSd2aWRlbycgYW5kIG5vdCBzLmdldCgnZGlzcG9zaXRpb24nLHt9KS5nZXQoJ2F0dGFjaGVkX3BpYycpKQogICAgdGFncz1kYXRhWydmb3JtYXQnXS5nZXQoJ3RhZ3MnLHt9KQogICAgcmV0dXJuIGRpY3QocGF0aD1wYXRoLGR1cmF0aW9uPWZsb2F0KGRhdGFbJ2Zvcm1hdCddWydkdXJhdGlvbiddKSx3aWR0aD12Wyd3aWR0aCddLGhlaWdodD12WydoZWlnaHQnXSxyYXRlPXZbJ3JfZnJhbWVfcmF0ZSddLHRhZ3M9e2subG93ZXIoKTp2IGZvciBrLHYgaW4gdGFncy5pdGVtcygpfSkKZGVmIGdlbmVyYXRlKHJvb3QsZGF0YSk6CiAgICByb3dzPWRhdGEuZ2V0KCdyb3dzJykgb3IgW3Byb2JlKHApIGZvciBwIGluIGRhdGFbJ3BhdGhzJ11dCiAgICB0aWxlcz1yb290LydUaWxlcycKICAgIHRpbGVzLm1rZGlyKG1vZGU9MG83MDAsZXhpc3Rfb2s9VHJ1ZSkKICAgIGRlZiBjYWNoZWQoZix0PTAsbj0xLGQ9MSk6CiAgICAgICAgdGlsZT10aWxlcy9kaWdlc3QoW3N0cihmKSxvcy5zdGF0KGYpLnN0X210aW1lX25zLHQsbixkXSkKICAgICAgICBpZiB0aWxlLmV4aXN0cygpOnJldHVybiB0aWxlLnJlYWRfdGV4dCgpCiAgICAgICAgcmVzdWx0PWNhcHR1cmUoZix0LG4sZCkKICAgICAgICBpZiByZXN1bHQ6dGlsZS53cml0ZV90ZXh0KHJlc3VsdCkKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICBtZWRpYT1bZGljdChuYW1lPVBhdGgoclsncGF0aCddKS5uYW1lLHRodW1iPWNhY2hlZChyWydwYXRoJ10sbWluKDIsclsnZHVyYXRpb24nXS8zKSksCiAgICAgICAgd2lkdGg9clsnd2lkdGgnXSxoZWlnaHQ9clsnaGVpZ2h0J10scmF0ZT1yWydyYXRlJ10sZHVyYXRpb249clsnZHVyYXRpb24nXSkgZm9yIHIgaW4gcm93c10KICAgIHNob3c9aW52ZW50b3J5X3RpdGxlKHJvd3MpCiAgICBhbGJ1bT1uZXh0KChyb3dzWzBdWyd0YWdzJ11ba10gZm9yIGsgaW4gKCdzaG93Jywnc2VyaWVzJywnYWxidW0nKSBpZiByb3dzWzBdWyd0YWdzJ10uZ2V0KGspKSxOb25lKQogICAgc2NvcGU9ZGlnZXN0KGFsYnVtLmNhc2Vmb2xkKCkgaWYgYWxidW0gZWxzZSAoc2hvdy5jYXNlZm9sZCgpIGlmIHNob3chPSdFcGlzb2RlIGhpZ2hsaWdodHMnIGVsc2Ugc29ydGVkKHtzdHIoUGF0aChyWydwYXRoJ10pLnBhcmVudCkgZm9yIHIgaW4gcm93c30pKSkKICAgIHByZWZzPXJvb3QvJ1ByZWZlcmVuY2VzJy9zY29wZQogICAgZXZlbnQ9ZGljdCh0eXBlPSdtZWRpYScsbWVkaWE9bWVkaWEsc2hvdz1zaG93LGRlZmF1bHRzPXNldHRpbmdzKHJlYWQocHJlZnMpIGlmIHByZWZzLmV4aXN0cygpIGVsc2Uge30pKQogICAgc3RyaXBzPVtdO3dhdmU9W10KICAgIGZvciBjIGluIGRhdGEuZ2V0KCdjbGlwcycsW10pOgogICAgICAgIHNyYz1yb3dzW2NbJ21lZGlhJ11dWydwYXRoJ10KICAgICAgICBzdHJpcHMuYXBwZW5kKGNhY2hlZChzcmMsY1snc3RhcnQnXSw2LGNbJ2R1cmF0aW9uJ10pKQogICAgICAgIGlmIG5vdCBkYXRhLmdldCgnc29uZycpOndhdmUuZXh0ZW5kKHdhdmVmb3JtKHNyYyxjWydzdGFydCddLGNbJ2R1cmF0aW9uJ10sbWF4KDMwLHJvdW5kKGNbJ2R1cmF0aW9uJ10qNDApKSkpCiAgICBpZiBkYXRhLmdldCgnc29uZycpOndhdmU9d2F2ZWZvcm0oZGF0YVsnc29uZyddLGRhdGFbJ29mZnNldCddLGRhdGFbJ2R1cmF0aW9uJ10sNDA5NixUcnVlKQogICAgaWYgZGF0YS5nZXQoJ2tleScpIGFuZCBtZWRpYToKICAgICAgICB0aHVtYj1jYWNoZWQoZGF0YVsnb3V0cHV0J10sbWluKDMsZGF0YVsnZHVyYXRpb24nXS8yKSkgaWYgZGF0YS5nZXQoJ291dHB1dCcpIGVsc2UgbWVkaWFbMF1bJ3RodW1iJ10KICAgICAgICBpZiB0aHVtYjoodGlsZXMvZGlnZXN0KGRhdGFbJ2tleSddKSkud3JpdGVfdGV4dCh0aHVtYikKICAgICAgICBldmVudFsndGh1bWInXT10aHVtYgogICAgcmV0dXJuIGRpY3QoZXZlbnQsc3RyaXBzPXN0cmlwcyx3YXZlPXdhdmUpCmlmIF9fbmFtZV9fPT0nX19tYWluX18nOnByaW50KGpzb24uZHVtcHMoZ2VuZXJhdGUoUGF0aC5jd2QoKSxqc29uLmxvYWQoc3lzLnN0ZGluKSkpKQo=
+"""Create local display derivatives only. Never used to authorize delivery."""
+import base64,json,sys,subprocess,os
+from pathlib import Path
+import numpy as np
+from production import read,digest
+from editor import inventory_title
+from dashboard import settings
+def cmd(f,t=0):
+    return ['ffmpeg','-v','error','-nostdin','-threads','2','-protocol_whitelist','file','-format_whitelist',
+        'mov,matroska,webm,avi,mpeg,mpegts,ogg,flac,wav,mp3,aac,asf,flv','-ss',str(max(t,0)),'-i',str(f)]
+def capture(f,t=0,n=1,d=1):
+    vf='scale=176:100:force_original_aspect_ratio=decrease,pad=176:100:(ow-iw)/2:(oh-ih)/2'
+    if n>1:vf=f'fps={n/d},'+vf+f',tile={n}x1'
+    raw=subprocess.check_output(cmd(f,t)+['-an','-vf',vf,'-frames:v','1','-q:v','5','-f','mjpeg','-'],timeout=45)
+    if raw:return 'data:image/jpeg;base64,'+base64.b64encode(raw).decode()
+    return capture(f,t) if n>1 else None
+def waveform(f,t,d,points,repeat=False):
+    args=cmd(f,0 if repeat else t)
+    if not repeat:args+=['-t',str(d)]
+    raw=subprocess.check_output(args+['-vn','-ac','1','-ar','4000','-f','s16le','-'],timeout=90)
+    a=np.frombuffer(raw,dtype='<i2').astype(float)
+    if repeat:a=np.resize(np.roll(a,-round(t*4000)),round(d*4000))
+    return [int(max(abs(part),default=0)) for part in np.array_split(a,points)]
+def probe(path):
+    data=json.loads(subprocess.check_output(['ffprobe','-v','error','-protocol_whitelist','file',
+        '-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg','-show_format','-show_streams','-of','json',str(path)],timeout=45))
+    v=next(s for s in data['streams'] if s['codec_type']=='video' and not s.get('disposition',{}).get('attached_pic'))
+    tags=data['format'].get('tags',{})
+    return dict(path=path,duration=float(data['format']['duration']),width=v['width'],height=v['height'],rate=v['r_frame_rate'],tags={k.lower():v for k,v in tags.items()})
+def generate(root,data):
+    rows=data.get('rows') or [probe(p) for p in data['paths']]
+    tiles=root/'Tiles'
+    tiles.mkdir(mode=0o700,exist_ok=True)
+    def cached(f,t=0,n=1,d=1):
+        tile=tiles/digest([str(f),os.stat(f).st_mtime_ns,t,n,d])
+        if tile.exists():return tile.read_text()
+        result=capture(f,t,n,d)
+        if result:tile.write_text(result)
+        return result
+    media=[dict(name=Path(r['path']).name,thumb=cached(r['path'],min(2,r['duration']/3)),
+        width=r['width'],height=r['height'],rate=r['rate'],duration=r['duration']) for r in rows]
+    show=inventory_title(rows)
+    album=next((rows[0]['tags'][k] for k in ('show','series','album') if rows[0]['tags'].get(k)),None)
+    scope=digest(album.casefold() if album else (show.casefold() if show!='Episode highlights' else sorted({str(Path(r['path']).parent) for r in rows})))
+    prefs=root/'Preferences'/scope
+    event=dict(type='media',media=media,show=show,defaults=settings(read(prefs) if prefs.exists() else {}))
+    strips=[];wave=[]
+    for c in data.get('clips',[]):
+        src=rows[c['media']]['path']
+        strips.append(cached(src,c['start'],6,c['duration']))
+        if not data.get('song'):wave.extend(waveform(src,c['start'],c['duration'],max(30,round(c['duration']*40))))
+    if data.get('song'):wave=waveform(data['song'],data['offset'],data['duration'],4096,True)
+    if data.get('key') and media:
+        thumb=cached(data['output'],min(3,data['duration']/2)) if data.get('output') else media[0]['thumb']
+        if thumb:(tiles/digest(data['key'])).write_text(thumb)
+        event['thumb']=thumb
+    return dict(event,strips=strips,wave=wave)
+if __name__=='__main__':print(json.dumps(generate(Path.cwd(),json.load(sys.stdin))))

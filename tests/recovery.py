@@ -1,1 +1,68 @@
-IiIiSW5qZWN0IGludGVycnVwdGlvbnMgYmV0d2VlbiB2ZXJpZmllciwgcHVibGljYXRpb24gYW5kIHJldmlldyBjb21taXRzLiIiIgpmcm9tIHJlZ3Jlc3Npb24gaW1wb3J0ICoKZnJvbSB1bml0dGVzdC5tb2NrIGltcG9ydCBwYXRjaApmcm9tIHR5cGVzIGltcG9ydCBTaW1wbGVOYW1lc3BhY2UKCmRlZiByZWNvdmVyX3Rlc3RzKCk6CiAgICBzdGFydCgpCiAgICBwaWNrKCJhLndhdiIpCiAgICBwbGFuKCJhLndhdiIpCiAgICBydW4oIm1peF9hdWRpbyIsIndvcmsvcHJlLm1wNCIsImEud2F2Iiwid29yay9tYXN0ZXIubXA0IikKICAgIHJlbmRlcigpCiAgICBwPVBhdGguY3dkKCkKICAgIG1hc3Rlcj1wLyJ3b3JrL21hc3Rlci5tcDQiCiAgICBiZWZvcmU9cHJvZC5maW5nZXJwcmludHMoW21hc3RlcixwLyJ3b3JrL3ByZS5tcDQiXSkKICAgIGZvciB0YXJnZXQgaW4gKDEwLDE0KToKICAgICAgICBjaG9pY2U9eyoqbG9hZCgiSU5UQUtFLmpzb24iKSwidGFyZ2V0X2R1cmF0aW9uX3MiOnRhcmdldCwib3duZXJfdHVybiI6ZiJ7dGFyZ2V0fSBzZWNvbmRzIn0KICAgICAgICB3aXRoIGNoYW5nZSgiSU5UQUtFLmpzb24iLGNob2ljZSksY2hhbmdlKCJwcm9qZWN0X3N0YXRlLmpzb24iLHsqKmxvYWQoInByb2plY3Rfc3RhdGUuanNvbiIpLCoqY2hvaWNlfSk6CiAgICAgICAgICAgIGZvciBuYW1lIGluIChtYXN0ZXIsKmxpc3QoKHAvIndvcmsvY2FuZGlkYXRlcyIpLmdsb2IoIioubXA0IikpKToKICAgICAgICAgICAgICAgIGJsb2NrZWQoZXhwb3J0ZXIuY2hlY2tfZGVsaXZlcnlfZHVyYXRpb24sbmFtZSxwKQogICAgcHJpbnQoIlBBU1MgbWVhc3VyZWQgZmlsZSByZWZ1c2FscyBhYm92ZSBhbmQgYmVsb3cgdG9sZXJhbmNlIikKICAgIGRlZiBzdG9wKCphcmdzLCoqa3dhcmdzKToKICAgICAgICByYWlzZSBLZXlib2FyZEludGVycnVwdAogICAgZGVmIGludGVycnVwdGVkKGZuLCphcmdzKToKICAgICAgICB0cnk6IGZuKCphcmdzKQogICAgICAgIGV4Y2VwdCBLZXlib2FyZEludGVycnVwdDpyZXR1cm4KICAgICAgICByYWlzZSBBc3NlcnRpb25FcnJvcigiaW50ZXJydXB0aW9uIGluamVjdGlvbiBkaWQgbm90IHJ1biIpCiAgICByZWFsPXN1YnByb2Nlc3MucnVuCiAgICBkZWYgaW50ZXJjZXB0KCphcmdzLCoqa3dhcmdzKToKICAgICAgICBpZiBhbnkoUGF0aChzdHIoeCkpLm5hbWU9PSJ2ZXJpZnlfbXVzaWMucHkiIGZvciB4IGluIGFyZ3NbMF0pOgogICAgICAgICAgICBpbnRlcmNlcHQuc2Vlbj1UcnVlCiAgICAgICAgICAgIHJldHVybiBTaW1wbGVOYW1lc3BhY2UocmV0dXJuY29kZT0wLHN0ZG91dD0iIixzdGRlcnI9IiIpCiAgICAgICAgcmV0dXJuIHJlYWwoKmFyZ3MsKiprd2FyZ3MpCiAgICBpbnRlcmNlcHQuc2Vlbj1GYWxzZQogICAgc2F2ZSgiTVVTSUNfVkVSSUZJQ0FUSU9OLmpzb24iLGRpY3QoZGVsaXZlcnlfcmVhZHk9VHJ1ZSwqKnsicGFzcyI6VHJ1ZX0pKQogICAgd2l0aCBwYXRjaC5vYmplY3QoZXhwb3J0ZXIuc3VicHJvY2VzcywicnVuIixzaWRlX2VmZmVjdD1pbnRlcmNlcHQpOgogICAgICAgIGJsb2NrZWQoZXhwb3J0ZXIuZGVsaXZlcixwLG1hc3RlcikKICAgICAgICBhc3NlcnQgaW50ZXJjZXB0LnNlZW4sICJ0aGUgdmVyaWZpZXIgY2FsbCB3YXMgbm90IGludGVyY2VwdGVkIgogICAgYXNzZXJ0IG5vdCBsaXN0KFBhdGgoImV4cG9ydHMiKS5nbG9iKCJyb3VuZC0qIikpCiAgICBwcmludCgiUEFTUyBza2lwcGVkIHZlcmlmaWVyIHdpdGggaGFuZHdyaXR0ZW4gcGFzcyBhbmQgZXhpdCB6ZXJvIGJsb2NrZWQiKQogICAgd2l0aCBwYXRjaC5vYmplY3QoZXhwb3J0ZXIub3MsInJlbmFtZSIsc2lkZV9lZmZlY3Q9c3RvcCk6CiAgICAgICAgaW50ZXJydXB0ZWQoZXhwb3J0ZXIuZGVsaXZlcixwLG1hc3RlcikKICAgIGFzc2VydCBub3QgbGlzdChQYXRoKCJleHBvcnRzIikuZ2xvYigicm91bmQtKiIpKQogICAgcmV2aWV3KCJiZWdpbiIsZmFpbD1UcnVlKQogICAgcHJpbnQoIlBBU1MgaW50ZXJydXB0ZWQgYmVmb3JlIHB1Ymxpc2gsIG5vIHBhcnRpYWwgcGFpciIpCiAgICB3aXRoIHBhdGNoLm9iamVjdChyZXYsImJlZ2luIixzaWRlX2VmZmVjdD1zdG9wKToKICAgICAgICBpbnRlcnJ1cHRlZChleHBvcnRlci5kZWxpdmVyLHAsbWFzdGVyKQogICAgYXNzZXJ0IGxlbihsaXN0KFBhdGgoImV4cG9ydHMvcm91bmQtMDAwMSIpLmdsb2IoIioubXA0IikpKT09MgogICAgYXNzZXJ0IG5vdCBQYXRoKCJSRVZJRVcuanNvbiIpLmV4aXN0cygpCiAgICByZXZpZXcoImNoZWNrIixmYWlsPVRydWUpCiAgICBhc3NlcnQgIkFyZSB5b3UgaGFwcHkiIGluIHJldmlldygiYmVnaW4iKQogICAgZD1sb2FkKCJSRVZJRVcuanNvbiIpWyJyb3VuZHMiXVswXVsiZGVsaXZlcnlfaWQiXQogICAgd2l0aCBwYXRjaC5vYmplY3QocmV2LCJyZWNvdmVyIixzaWRlX2VmZmVjdD1zdG9wKToKICAgICAgICBpbnRlcnJ1cHRlZChyZXYuYWR2YW5jZSxwLFNpbXBsZU5hbWVzcGFjZShjb21tYW5kPSJwcmVzZW50ZWQiLGRlbGl2ZXJ5X2lkPWQpKQogICAgcmV2aWV3KCJjaGVjayIsZmFpbD1UcnVlKQogICAgYXNzZXJ0ICJhd2FpdGluZ19hbnN3ZXJzIiBpbiByZXZpZXcoImJlZ2luIikKICAgIHByaW50KCJQQVNTIHJlc3VtZWQgYm90aCBhZnRlciBwdWJsaWNhdGlvbiBhbmQgZHVyaW5nIHJldmlldyBqb3VybmFsIGNvbW1pdCIpCiAgICBzYXZlKCJoYXBweS5qc29uIixkaWN0KHJvdW5kPTEsZGVsaXZlcnlfaWQ9ZCxvd25lcl90dXJuPSJBbGwgZ29vZCIsYW5zd2Vycz17azpkaWN0KGhhcHB5PVRydWUpIGZvciBrIGluIHJldi5RVUVTVElPTl9LRVlTfSkpCiAgICB3aXRoIGNoYW5nZSgiTVVTSUNfTElDRU5TRS5tZCIsTm9uZSk6cmV2aWV3KCJyZWNvcmQiLCItLWFuc3dlcnMiLCJoYXBweS5qc29uIixmYWlsPVRydWUpCiAgICBhc3NlcnQgbG9hZCgicHJvamVjdF9zdGF0ZS5qc29uIilbInByb2R1Y3Rpb25fc3RhdHVzIl0hPSJjb21wbGV0ZSIKICAgIHJldmlldygicmVjb3JkIiwiLS1hbnN3ZXJzIiwiaGFwcHkuanNvbiIpCiAgICByZXZpZXcoImNoZWNrIikKICAgIHByb2QudW5jaGFuZ2VkKGJlZm9yZSkKICAgIHByaW50KCJQQVNTIGludGVycnVwdGlvbiByZWNvdmVyeSBhbmQgY2xvc3VyZSIpCgppZiBfX25hbWVfXz09Il9fbWFpbl9fIjoKICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkgYXMgdG1wOgogICAgICAgIG9zLmNoZGlyKHRtcCkKICAgICAgICByZWNvdmVyX3Rlc3RzKCkK
+"""Inject interruptions between verifier, publication and review commits."""
+from regression import *
+from unittest.mock import patch
+from types import SimpleNamespace
+
+def recover_tests():
+    start()
+    pick("a.wav")
+    plan("a.wav")
+    run("mix_audio","work/pre.mp4","a.wav","work/master.mp4")
+    render()
+    p=Path.cwd()
+    master=p/"work/master.mp4"
+    before=prod.fingerprints([master,p/"work/pre.mp4"])
+    for target in (10,14):
+        choice={**load("INTAKE.json"),"target_duration_s":target,"owner_turn":f"{target} seconds"}
+        with change("INTAKE.json",choice),change("project_state.json",{**load("project_state.json"),**choice}):
+            for name in (master,*list((p/"work/candidates").glob("*.mp4"))):
+                blocked(exporter.check_delivery_duration,name,p)
+    print("PASS measured file refusals above and below tolerance")
+    def stop(*args,**kwargs):
+        raise KeyboardInterrupt
+    def interrupted(fn,*args):
+        try: fn(*args)
+        except KeyboardInterrupt:return
+        raise AssertionError("interruption injection did not run")
+    real=subprocess.run
+    def intercept(*args,**kwargs):
+        if any(Path(str(x)).name=="verify_music.py" for x in args[0]):
+            intercept.seen=True
+            return SimpleNamespace(returncode=0,stdout="",stderr="")
+        return real(*args,**kwargs)
+    intercept.seen=False
+    save("MUSIC_VERIFICATION.json",dict(delivery_ready=True,**{"pass":True}))
+    with patch.object(exporter.subprocess,"run",side_effect=intercept):
+        blocked(exporter.deliver,p,master)
+        assert intercept.seen, "the verifier call was not intercepted"
+    assert not list(Path("exports").glob("round-*"))
+    print("PASS skipped verifier with handwritten pass and exit zero blocked")
+    with patch.object(exporter.os,"rename",side_effect=stop):
+        interrupted(exporter.deliver,p,master)
+    assert not list(Path("exports").glob("round-*"))
+    review("begin",fail=True)
+    print("PASS interrupted before publish, no partial pair")
+    with patch.object(rev,"begin",side_effect=stop):
+        interrupted(exporter.deliver,p,master)
+    assert len(list(Path("exports/round-0001").glob("*.mp4")))==2
+    assert not Path("REVIEW.json").exists()
+    review("check",fail=True)
+    assert "Are you happy" in review("begin")
+    d=load("REVIEW.json")["rounds"][0]["delivery_id"]
+    with patch.object(rev,"recover",side_effect=stop):
+        interrupted(rev.advance,p,SimpleNamespace(command="presented",delivery_id=d))
+    review("check",fail=True)
+    assert "awaiting_answers" in review("begin")
+    print("PASS resumed both after publication and during review journal commit")
+    save("happy.json",dict(round=1,delivery_id=d,owner_turn="All good",answers={k:dict(happy=True) for k in rev.QUESTION_KEYS}))
+    with change("MUSIC_LICENSE.md",None):review("record","--answers","happy.json",fail=True)
+    assert load("project_state.json")["production_status"]!="complete"
+    review("record","--answers","happy.json")
+    review("check")
+    prod.unchanged(before)
+    print("PASS interruption recovery and closure")
+
+if __name__=="__main__":
+    with tempfile.TemporaryDirectory() as tmp:
+        os.chdir(tmp)
+        recover_tests()

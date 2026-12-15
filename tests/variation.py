@@ -1,1 +1,37 @@
-IiIiQ29tcGxldGUgdGhlIGV4dHJhIHZlcnNpb24gcHJvcG9zZWQgYnkgd29ya2Zsb3cucHkuIE5vIGxpdmUgcGFnZXMgb3Igb3duZXIgbWF0ZXJpYWwuIiIiCmZyb20gd29ya2Zsb3cgaW1wb3J0ICoKaW1wb3J0IGRhc2hib2FyZApkZWYgZXhlcmNpc2VfdmFyaWF0aW9uKGhvbWUpOgogICAgcm9vdCxzcmM9Zml4dHVyZShob21lKQogICAgaWYgbm90IChyb290LydhY3RpdmUuanNvbicpLmV4aXN0cygpOmV4ZXJjaXNlKGhvbWUpCiAgICBkZWYgY2FsbChhY3Rpb24sKiprdyk6CiAgICAgICAgd2l0aCBjb250ZXh0bGliLmNoZGlyKHJvb3QpOnJldHVybiBlbmdpbmUucHJvY2Vzcyhyb290LGRpY3QoYWN0aW9uPWFjdGlvbiwqKmt3KSkKICAgIHA9UGF0aChsb2FkKHJvb3QvJ2FjdGl2ZS5qc29uJylbJ3BhdGgnXSkKICAgIGFzc2VydCBwLm5hbWU9PSd2MicKICAgIGZpcnN0PXAucGFyZW50Lyd2MScKICAgIG9yaWdpbmFsPXByb2Quc2hhKGZpcnN0Lydwcm9qZWN0X3N0YXRlLmpzb24nKQogICAgd2l0aCBwYXRjaC5vYmplY3QoZW5naW5lLnRyYW5zY3JpYmUsJ2xvYWRfbW9kZWwnLHJldHVybl92YWx1ZT1vYmplY3QoKSkscGF0Y2gub2JqZWN0KGVuZ2luZS50cmFuc2NyaWJlLCd0cmFuc2NyaWJlJyxzaWRlX2VmZmVjdD1zcGVlY2gpLHBhdGNoLm9iamVjdChlbmdpbmUsJ2Jyb3dzZScsc2lkZV9lZmZlY3Q9c291cmNlKSxwYXRjaC5vYmplY3QoZW5naW5lLCdpbnN0cnVtZW50YWwnLHJldHVybl92YWx1ZT1UcnVlKToKICAgICAgICBldmVudD1jYWxsKCdyZXN1bWUnKQogICAgICAgIGlmIGV2ZW50Wyd0eXBlJ109PSdtb21lbnRzJzoKICAgICAgICAgICAgIyBUaGUgb25seSB1bnVzZWQgZWxpZ2libGUgcmVjb3JkaW5nIGluIHRoaXMgZml4dHVyZSBpcyB0aGUgMTQ1IEJQTSBpbnN0cnVtZW50YWwuCiAgICAgICAgICAgIGF1ZGlvKHN0cihob21lLydwcmVmZXJyZWQud2F2JyksMTQ1KQogICAgICAgICAgICB3aXRoIHdhdmUub3BlbihzdHIoaG9tZS8ncHJlZmVycmVkLndhdicpLCdyYicpIGFzIGlucDpwY209bnAuZnJvbWJ1ZmZlcihpbnAucmVhZGZyYW1lcyhpbnAuZ2V0bmZyYW1lcygpKSwnPGkyJykKICAgICAgICAgICAgd2l0aCB3YXZlLm9wZW4oc3RyKGhvbWUvJ3ByZWZlcnJlZC53YXYnKSwnd2InKSBhcyBvdXQ6CiAgICAgICAgICAgICAgICBvdXQuc2V0cGFyYW1zKCgxLDIsNDgwMDAsMCwnTk9ORScsJycpKQogICAgICAgICAgICAgICAgb3V0LndyaXRlZnJhbWVzKG5wLmNsaXAocGNtKjEuNDUsLTMyMDAwLDMyMDAwKS5hc3R5cGUoJzxpMicpLnRvYnl0ZXMoKSkKICAgICAgICAgICAgc2V0dGluZ3M9ZGljdChldmVudFsnc2V0dGluZ3MnXSxvd249cHJvZC5zaGEoaG9tZS8ncHJlZmVycmVkLndhdicpKQogICAgICAgICAgICBldmVudD1jYWxsKCdhcHByb3ZlJyxtYW5pZmVzdD1ldmVudFsnbWFuaWZlc3QnXSx0dXJuPSdBcHByb3ZlIHRoZXNlIG1vbWVudHMnLHNldHRpbmdzPXNldHRpbmdzKQogICAgICAgIGFzc2VydCBldmVudFsndmVyc2lvbiddPT0yCiAgICAgICAgYXNzZXJ0IGV2ZW50Wydvd25NYXRjaGVkJ10gYW5kIGV2ZW50Wyd0eXBlJ109PSdyZXZpZXcnCiAgICAgICAgYXNzZXJ0IGV2ZW50WydjcmVkaXQnXSBhbmQgbG9hZChwLydNVVNJQ19WRVJJRklDQVRJT04uanNvbicpWydwYXNzJ10KICAgICAgICBzZWNvbmQ9bG9hZChwLydSRVZJRVcuanNvbicpWydyb3VuZHMnXVswXQogICAgICAgIGZvciBwcmV2IGluIGxvYWQoZmlyc3QvJ1JFVklFVy5qc29uJylbJ3JvdW5kcyddOgogICAgICAgICAgICBhc3NlcnQgcHJldlsndHJhY2tfc2hhMjU2J10hPXNlY29uZFsndHJhY2tfc2hhMjU2J10KICAgICAgICAgICAgYXNzZXJ0IHByZXZbJ2NhcHRpb25zJ11bMF0hPXNlY29uZFsnY2FwdGlvbnMnXVswXQogICAgICAgIGFzc2VydCBub3QgYW55KGVuZ2luZS5lZGl0b3Iub3ZlcmxhcChhLGIpIGZvciBhIGluIGxvYWQoZmlyc3QvJ2VkaXRfbWFuaWZlc3QuanNvbicpWydwaWNrZWQnXSBmb3IgYiBpbiBsb2FkKHAvJ2VkaXRfbWFuaWZlc3QuanNvbicpWydwaWNrZWQnXSkKICAgICAgICBhc3NlcnQgb3JpZ2luYWw9PXByb2Quc2hhKGZpcnN0Lydwcm9qZWN0X3N0YXRlLmpzb24nKQogICAgICAgIHByaW50KCdQQVNTIHZlcnNpb24gMiByZW5kZXJlZCB3aXRoIGRpc3RpbmN0IHJlY29yZGluZywgY2FwdGlvbnMgYW5kIGNsaXBzLCBwb3NpdGl2ZSBvcHRpb25hbCBleGFjdC1maWxlIG1hdGNoLCB1bnRvdWNoZWQgdmVyc2lvbiAxJykKaWYgX19uYW1lX189PSdfX21haW5fXyc6CiAgICBpZiBsZW4oc3lzLmFyZ3YpPjE6ZXhlcmNpc2VfdmFyaWF0aW9uKFBhdGgoc3lzLmFyZ3ZbMV0pLnJlc29sdmUoKSkKICAgIGVsc2U6CiAgICAgICAgd2l0aCB0ZW1wZmlsZS5UZW1wb3JhcnlEaXJlY3RvcnkoKSBhcyB0bXA6ZXhlcmNpc2VfdmFyaWF0aW9uKFBhdGgodG1wKS5yZXNvbHZlKCkpCg==
+"""Complete the extra version proposed by workflow.py. No live pages or owner material."""
+from workflow import *
+import dashboard
+def exercise_variation(home):
+    root,src=fixture(home)
+    if not (root/'active.json').exists():exercise(home)
+    def call(action,**kw):
+        with contextlib.chdir(root):return engine.process(root,dict(action=action,**kw))
+    p=Path(load(root/'active.json')['path'])
+    assert p.name=='v2'
+    first=p.parent/'v1'
+    original=prod.sha(first/'project_state.json')
+    with patch.object(engine.transcribe,'load_model',return_value=object()),patch.object(engine.transcribe,'transcribe',side_effect=speech),patch.object(engine,'browse',side_effect=source),patch.object(engine,'instrumental',return_value=True):
+        event=call('resume')
+        if event['type']=='moments':
+            # The only unused eligible recording in this fixture is the 145 BPM instrumental.
+            audio(str(home/'preferred.wav'),145)
+            with wave.open(str(home/'preferred.wav'),'rb') as inp:pcm=np.frombuffer(inp.readframes(inp.getnframes()),'<i2')
+            with wave.open(str(home/'preferred.wav'),'wb') as out:
+                out.setparams((1,2,48000,0,'NONE',''))
+                out.writeframes(np.clip(pcm*1.45,-32000,32000).astype('<i2').tobytes())
+            settings=dict(event['settings'],own=prod.sha(home/'preferred.wav'))
+            event=call('approve',manifest=event['manifest'],turn='Approve these moments',settings=settings)
+        assert event['version']==2
+        assert event['ownMatched'] and event['type']=='review'
+        assert event['credit'] and load(p/'MUSIC_VERIFICATION.json')['pass']
+        second=load(p/'REVIEW.json')['rounds'][0]
+        for prev in load(first/'REVIEW.json')['rounds']:
+            assert prev['track_sha256']!=second['track_sha256']
+            assert prev['captions'][0]!=second['captions'][0]
+        assert not any(engine.editor.overlap(a,b) for a in load(first/'edit_manifest.json')['picked'] for b in load(p/'edit_manifest.json')['picked'])
+        assert original==prod.sha(first/'project_state.json')
+        print('PASS version 2 rendered with distinct recording, captions and clips, positive optional exact-file match, untouched version 1')
+if __name__=='__main__':
+    if len(sys.argv)>1:exercise_variation(Path(sys.argv[1]).resolve())
+    else:
+        with tempfile.TemporaryDirectory() as tmp:exercise_variation(Path(tmp).resolve())

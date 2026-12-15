@@ -1,1 +1,91 @@
-IiIiT2JqZWN0aXZlIHNhbXBsZSBjaGVja3MuIFRoZXNlIG1lYXN1cmVtZW50cyBkbyBub3QgaW1wbHkgaHVtYW4gdmlld2luZy4iIiIKaW1wb3J0IHN1YnByb2Nlc3MsanNvbgppbXBvcnQgbnVtcHkgYXMgbnAKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gcHJvZHVjdGlvbiBpbXBvcnQgcmVhZCwgcmVxdWlyZQpmcm9tIG1ha2VfY2FwdGlvbnMgaW1wb3J0IHJlYWRfcmV2aWV3ZWRfc3J0CmZyb20gYW5hbHl6ZV9tdXNpYyBpbXBvcnQgd2F2ZWZvcm0sIE1BVENIX1JBVEUKZnJvbSBlZGl0b3IgaW1wb3J0IElOVFJPCgpkZWYgZnJhbWUocGF0aCx0LGNyb3A9RmFsc2Usem9vbT1GYWxzZSk6CiAgICBmaWx0ZXJzPVtdCiAgICBpZiBjcm9wOmZpbHRlcnMuYXBwZW5kKCdjcm9wPTEwODA6NjA4OjA6NjU2JykKICAgIGlmIHpvb206CiAgICAgICAgZmlsdGVycy5hcHBlbmQoJ2Nyb3A9JWQ6JWQnJShyb3VuZCgxOTIwL3pvb20vMikqMixyb3VuZCgxMDgwL3pvb20vMikqMikpCiAgICBmaWx0ZXJzLmFwcGVuZCgnc2NhbGU9NDgwOjI3MDpmbGFncz1hcmVhJykKICAgIHJhdz1zdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2ZmbXBlZycsJy1ub3N0ZGluJywnLXYnLCdlcnJvcicsJy10aHJlYWRzJywnMicsJy1zcycsZid7dDouNWZ9JywKICAgICAgICAnLWknLHN0cihwYXRoKSwnLW1hcCcsJzA6djowJywnLWZyYW1lczp2JywnMScsJy12ZicsJywnLmpvaW4oZmlsdGVycyksJy1waXhfZm10JywnZ3JheScsJy1mJywncmF3dmlkZW8nLCctJ10sCiAgICAgICAgIHRpbWVvdXQ9NDUpCiAgICByZXR1cm4gbnAuZnJvbWJ1ZmZlcihyYXcsZHR5cGU9bnAudWludDgpLmFzdHlwZShmbG9hdCkucmVzaGFwZSgyNzAsNDgwKQoKZGVmIGluc3BlY3QoZmlsZXMpOgogICAgZWRpdD1yZWFkKCdlZGl0X21hbmlmZXN0Lmpzb24nKQogICAgY2ZnPXJlYWQoJ3dvcmsvZmluaXNoLmpzb24nKQogICAgaW5mbz1yZWFkKCd3b3JrL3ByZS5tcDQuZmluaXNoLmpzb24nKQogICAgaXRlbT1yZWFkKCd0cmFuc2Zlci5qc29uJylbJ3JlY29yZGluZyddCiAgICBmcm9tIGVkaXRvciBpbXBvcnQgZmluaXNoX3NwZWMKICAgIHJlcXVpcmUoY2ZnPT1maW5pc2hfc3BlYyhlZGl0KSwnYnJhbmRpbmcgb3IgY2FwdGlvbiBzdHlsaW5nIGRpZmZlcnMnKQogICAgaW50cm89aW5mb1snaW50cm9fcyddCiAgICBzYW1wbGVzPXsnaW50cm8nOmludHJvLzIsJ291dHJvJzppbmZvWydkdXJhdGlvbl9zJ10taW5mb1snb3V0cm9fcyddLzJ9CiAgICBmb3IgaSxyIGluIGVudW1lcmF0ZShlZGl0WydjbGlwcyddWzE6M10pOgogICAgICAgIHNhbXBsZXNbJ2N1dCcrc3RyKGkrMSldPWludHJvK3JbJ3RpbWVsaW5lX3N0YXJ0J10rLjE1CiAgICBwdW5jaGVzPWNmZ1sncHVuY2hfaW5zJ10KICAgIHA9cHVuY2hlc1swXQogICAgc2FtcGxlc1sncHVuY2gnXT1pbnRybysocFsnc3RhcnQnXStwWydlbmQnXSkvMgogICAgY2FwdGlvbnM9cmVhZF9yZXZpZXdlZF9zcnQoUGF0aCgnd29yaycpL2NmZ1snY2FwdGlvbnNfc3J0J10pCiAgICBzdGF0ZT1yZWFkKCdwcm9qZWN0X3N0YXRlLmpzb24nKQogICAgcmVxdWlyZShjYXB0aW9ucywnZW1wdHkgY2FwdGlvbnMnKQogICAgZGVsZXRpb25zPXN0YXRlLmdldCgnY2FwdGlvbl9kZWxldGlvbnMnLFtdKQogICAgcmVxdWlyZShsZW4oY2FwdGlvbnMpPj1sZW4oZWRpdFsnY2xpcHMnXSktbGVuKGRlbGV0aW9ucyksJ21pc3NpbmcgdGltZWQgc3BlZWNoJykKICAgIGZvciByb3cgaW4gZWRpdFsnY2xpcHMnXToKICAgICAgICBhPXJvd1sndGltZWxpbmVfc3RhcnQnXQogICAgICAgIHJlcXVpcmUoYW55KGE8PWxvPGErcm93WydlbmQnXS1yb3dbJ3N0YXJ0J10gZm9yIGxvLGhpLHQgaW4gY2FwdGlvbnMpCiAgICAgICAgICAgICAgICBvciBhbnkoYTw9dDxhK3Jvd1snZW5kJ10tcm93WydzdGFydCddIGZvciB0IGluIGRlbGV0aW9ucyksJ3VuY2FwdGlvbmVkIGNsaXAnKQogICAgZm9yIGxvLGhpLHR4dCBpbiBzb3J0ZWQoY2FwdGlvbnMsa2V5PWxhbWJkYSBjOmxlbihjWzJdKSxyZXZlcnNlPVRydWUpOgogICAgICAgIGZvciBmcmFjIGluICguNSwuOCwuMiwuOSwuMSk6CiAgICAgICAgICAgIG1pZD1sbysoaGktbG8pKmZyYWMKICAgICAgICAgICAgaWYgbWlkLWxvPi4wOCBhbmQgaGktbWlkPi4wOCBhbmQgbm90IGFueShxWydzdGFydCddLS4xPD1taWQ8PXFbJ2VuZCddKy4xIGZvciBxIGluIHB1bmNoZXMpOgogICAgICAgICAgICAgICAgc2FtcGxlc1snY2FwdGlvbnMnXT1pbnRybyttaWQKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgJ2NhcHRpb25zJyBpbiBzYW1wbGVzOmJyZWFrCiAgICByZXF1aXJlKCdjYXB0aW9ucycgaW4gc2FtcGxlcywnbm8gcmVhZGFibGUgY2FwdGlvbiB3aW5kb3cnKQogICAgYmFzZT17azpmcmFtZSgnd29yay9tYXN0ZXIubXA0Jyx0KSBmb3Igayx0IGluIHNhbXBsZXMuaXRlbXMoKX0KICAgIGJlZm9yZT1mcmFtZSgnd29yay9ib2R5Lm1wNCcsc2FtcGxlc1snY2FwdGlvbnMnXS1pbnRybykKICAgIHpvb209ZnJhbWUoJ3dvcmsvYm9keS5tcDQnLHNhbXBsZXNbJ3B1bmNoJ10taW50cm8sem9vbT1wWyd6b29tJ10pCiAgICBzb3VyY2U9ZnJhbWUoJ3dvcmsvYm9keS5tcDQnLHNhbXBsZXNbJ3B1bmNoJ10taW50cm8pCiAgICBkZWYgZXJyKHgseSk6cmV0dXJuIG5wLmFicyh4LXkpLm1lYW4oKQogICAgcHVuY2g9YmFzZVsncHVuY2gnXVs6MTU1XQogICAgcmVxdWlyZShlcnIocHVuY2gsem9vbVs6MTU1XSk8ZXJyKHB1bmNoLHNvdXJjZVs6MTU1XSksJ3pvb20gYWJzZW50IGZyb20gc2FtcGxlZCBwaWN0dXJlJykKICAgIHZvaWNlPXdhdmVmb3JtKCd3b3JrL3ByZS5tcDQnKQogICAgb3V0PXt9CiAgICBmb3Iga2V5LGZpbGUgaW4gZmlsZXMuaXRlbXMoKToKICAgICAgICB2ZXJ0aWNhbD1rZXk9PSdpbnN0YWdyYW0tcmVlbHMnCiAgICAgICAgY29tbWVudHM9e30KICAgICAgICBtZXRhZGF0YT1qc29uLmxvYWRzKHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsnZmZwcm9iZScsJy12JywnZXJyb3InLCctb2YnLCdqc29uJywnLXNob3dfZm9ybWF0JyxzdHIoZmlsZSldKSkKICAgICAgICBjcmVkaXQ9bWV0YWRhdGFbJ2Zvcm1hdCddWyd0YWdzJ11bJ2NvbW1lbnQnXQogICAgICAgIHJlcXVpcmUoYWxsKHRhZyBpbiBjcmVkaXQgZm9yIHRhZyBpbiAoaXRlbVsndGl0bGUnXSxpdGVtWydhcnRpc3QnXSxpdGVtWydwYWdlJ10sCiAgICAgICAgICAgIF9faW1wb3J0X18oJ3JpZ2h0cycpLmFzc2VzcyhpdGVtKSkpLCdtaXNzaW5nIGVtYmVkZGVkIGNyZWRpdCcpCiAgICAgICAgZm9yIG5hbWUsdCBpbiBzYW1wbGVzLml0ZW1zKCk6CiAgICAgICAgICAgIGE9ZnJhbWUoZmlsZSx0LHZlcnRpY2FsKQogICAgICAgICAgICBkZWx0YT1lcnIoYSxiYXNlW25hbWVdKQogICAgICAgICAgICByZXF1aXJlKGRlbHRhPDEyIGFuZCBhLnN0ZCgpPjMsJ2VtcHR5IG9yIG1pc21hdGNoZWQgc2FtcGxlICcrbmFtZSkKICAgICAgICAgICAgY29tbWVudHNbbmFtZV09Zid7dDouMmZ9cywgbHVtYSBTRCB7YS5zdGQoKTouMWZ9LCBtZWFuIGVycm9yIHtkZWx0YTouMmZ9LzI1NSB2cyBtYXN0ZXInCiAgICAgICAgICAgIGlmIG5hbWUgaW4gKCdpbnRybycsJ291dHJvJyk6CiAgICAgICAgICAgICAgICBicmlnaHQ9aW50KChhWzYwOjIyNSwyMDo0NjBdPjE4NSkuc3VtKCkpCiAgICAgICAgICAgICAgICByZXF1aXJlKGJyaWdodD42MCwnZW1wdHkgdGl0bGUgY2FyZCcpCiAgICAgICAgICAgICAgICBjb21tZW50c1tuYW1lXSs9ZicsIHticmlnaHR9IGJyaWdodCB0aXRsZSBwaXhlbHMnCiAgICAgICAgICAgIGlmIG5hbWU9PSdjYXB0aW9ucyc6CiAgICAgICAgICAgICAgICBiYW5kPXsndG9wJzpzbGljZSgwLDExMCksJ2NlbnRlcic6c2xpY2UoNzQsMjAwKSwnbG93ZXJfdGhpcmQnOnNsaWNlKDExNSxOb25lKSwnYm90dG9tJzpzbGljZSgxNTUsTm9uZSl9W2NmZ1snY2FwdGlvbnMnXVsncGxhY2VtZW50J11dCiAgICAgICAgICAgICAgICBnbHlwaHM9aW50KCgoYVtiYW5kXT4xODApJihhW2JhbmRdLWJlZm9yZVtiYW5kXT4zNikpLnN1bSgpKQogICAgICAgICAgICAgICAgcmVxdWlyZShnbHlwaHM+NDUsJ25vIHZpc2libGUgY2FwdGlvbiBkaWZmZXJlbmNlJykKICAgICAgICAgICAgICAgIGNvbW1lbnRzW25hbWVdKz1mJywge2dseXBoc30gYnJpZ2h0IGFkZGVkIHBpeGVscywge2xlbihjYXB0aW9ucyl9IGN1ZXMnCiAgICAgICAgICAgIGlmIG5hbWU9PSdwdW5jaCc6Y29tbWVudHNbbmFtZV0rPScsIGNsb3NlciB0byBjZW50ZXJlZCBjcm9wIHRoYW4gb3JpZ2luYWwnCiAgICAgICAgY29tbWVudHNbJ2JvdW5kYXJpZXMnXT0nLCAnLmpvaW4oY29tbWVudHMucG9wKGspIGZvciBrIGluIGxpc3QoY29tbWVudHMpIGlmIGsuc3RhcnRzd2l0aCgnY3V0JykpIG9yICdTaW5nbGUgc2hvdCBiZXR3ZWVuIGNhcmRzJwogICAgICAgIG1peD13YXZlZm9ybShmaWxlKQogICAgICAgIG49bWluKGxlbih2b2ljZSksbGVuKG1peCkpCiAgICAgICAgeCx5PXZvaWNlWzpuXSxtaXhbOm5dCiAgICAgICAgY29ycj1mbG9hdChucC5kb3QoeCx5KS9tYXgoMWUtMTIsbnAubGluYWxnLm5vcm0oeCkqbnAubGluYWxnLm5vcm0oeSkpKQogICAgICAgIHJlcXVpcmUoY29ycj4uNDUsJ3dlYWsgc3BlZWNoIGNvcnJlbGF0aW9uJykKICAgICAgICBjb21tZW50c1snc3BlZWNoJ109ZidTcGVlY2ggY29ycmVsYXRpb24ge2NvcnI6LjNmfSwgMTYga0h6IG1vbm8gYW5hbHlzaXMgcGVhayB7bnAubWF4KG5wLmFicyh5KSk6LjNmfS4gSW5kZXBlbmRlbnQgd2luZG93IGNoZWNrcyBmb2xsb3cuJwogICAgICAgIG91dFtrZXldPWNvbW1lbnRzCiAgICByZXR1cm4gb3V0Cg==
+"""Objective sample checks. These measurements do not imply human viewing."""
+import subprocess,json
+import numpy as np
+from pathlib import Path
+from production import read, require
+from make_captions import read_reviewed_srt
+from analyze_music import waveform, MATCH_RATE
+from editor import INTRO
+
+def frame(path,t,crop=False,zoom=False):
+    filters=[]
+    if crop:filters.append('crop=1080:608:0:656')
+    if zoom:
+        filters.append('crop=%d:%d'%(round(1920/zoom/2)*2,round(1080/zoom/2)*2))
+    filters.append('scale=480:270:flags=area')
+    raw=subprocess.check_output(['ffmpeg','-nostdin','-v','error','-threads','2','-ss',f'{t:.5f}',
+        '-i',str(path),'-map','0:v:0','-frames:v','1','-vf',','.join(filters),'-pix_fmt','gray','-f','rawvideo','-'],
+         timeout=45)
+    return np.frombuffer(raw,dtype=np.uint8).astype(float).reshape(270,480)
+
+def inspect(files):
+    edit=read('edit_manifest.json')
+    cfg=read('work/finish.json')
+    info=read('work/pre.mp4.finish.json')
+    item=read('transfer.json')['recording']
+    from editor import finish_spec
+    require(cfg==finish_spec(edit),'branding or caption styling differs')
+    intro=info['intro_s']
+    samples={'intro':intro/2,'outro':info['duration_s']-info['outro_s']/2}
+    for i,r in enumerate(edit['clips'][1:3]):
+        samples['cut'+str(i+1)]=intro+r['timeline_start']+.15
+    punches=cfg['punch_ins']
+    p=punches[0]
+    samples['punch']=intro+(p['start']+p['end'])/2
+    captions=read_reviewed_srt(Path('work')/cfg['captions_srt'])
+    state=read('project_state.json')
+    require(captions,'empty captions')
+    deletions=state.get('caption_deletions',[])
+    require(len(captions)>=len(edit['clips'])-len(deletions),'missing timed speech')
+    for row in edit['clips']:
+        a=row['timeline_start']
+        require(any(a<=lo<a+row['end']-row['start'] for lo,hi,t in captions)
+                or any(a<=t<a+row['end']-row['start'] for t in deletions),'uncaptioned clip')
+    for lo,hi,txt in sorted(captions,key=lambda c:len(c[2]),reverse=True):
+        for frac in (.5,.8,.2,.9,.1):
+            mid=lo+(hi-lo)*frac
+            if mid-lo>.08 and hi-mid>.08 and not any(q['start']-.1<=mid<=q['end']+.1 for q in punches):
+                samples['captions']=intro+mid
+                break
+        if 'captions' in samples:break
+    require('captions' in samples,'no readable caption window')
+    base={k:frame('work/master.mp4',t) for k,t in samples.items()}
+    before=frame('work/body.mp4',samples['captions']-intro)
+    zoom=frame('work/body.mp4',samples['punch']-intro,zoom=p['zoom'])
+    source=frame('work/body.mp4',samples['punch']-intro)
+    def err(x,y):return np.abs(x-y).mean()
+    punch=base['punch'][:155]
+    require(err(punch,zoom[:155])<err(punch,source[:155]),'zoom absent from sampled picture')
+    voice=waveform('work/pre.mp4')
+    out={}
+    for key,file in files.items():
+        vertical=key=='instagram-reels'
+        comments={}
+        metadata=json.loads(subprocess.check_output(['ffprobe','-v','error','-of','json','-show_format',str(file)]))
+        credit=metadata['format']['tags']['comment']
+        require(all(tag in credit for tag in (item['title'],item['artist'],item['page'],
+            __import__('rights').assess(item))),'missing embedded credit')
+        for name,t in samples.items():
+            a=frame(file,t,vertical)
+            delta=err(a,base[name])
+            require(delta<12 and a.std()>3,'empty or mismatched sample '+name)
+            comments[name]=f'{t:.2f}s, luma SD {a.std():.1f}, mean error {delta:.2f}/255 vs master'
+            if name in ('intro','outro'):
+                bright=int((a[60:225,20:460]>185).sum())
+                require(bright>60,'empty title card')
+                comments[name]+=f', {bright} bright title pixels'
+            if name=='captions':
+                band={'top':slice(0,110),'center':slice(74,200),'lower_third':slice(115,None),'bottom':slice(155,None)}[cfg['captions']['placement']]
+                glyphs=int(((a[band]>180)&(a[band]-before[band]>36)).sum())
+                require(glyphs>45,'no visible caption difference')
+                comments[name]+=f', {glyphs} bright added pixels, {len(captions)} cues'
+            if name=='punch':comments[name]+=', closer to centered crop than original'
+        comments['boundaries']=', '.join(comments.pop(k) for k in list(comments) if k.startswith('cut')) or 'Single shot between cards'
+        mix=waveform(file)
+        n=min(len(voice),len(mix))
+        x,y=voice[:n],mix[:n]
+        corr=float(np.dot(x,y)/max(1e-12,np.linalg.norm(x)*np.linalg.norm(y)))
+        require(corr>.45,'weak speech correlation')
+        comments['speech']=f'Speech correlation {corr:.3f}, 16 kHz mono analysis peak {np.max(np.abs(y)):.3f}. Independent window checks follow.'
+        out[key]=comments
+    return out

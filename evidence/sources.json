@@ -1,1 +1,265 @@
-ewogICJkYXRlIjogIjIwMjYtMTItMTMiLAogICJtZXRob2QiOiAiU2VxdWVudGlhbCBhbm9ueW1vdXMgdmlzaXRzIG9uIExpbnV4LiBEaXN0aW5jdCBydW5zIGFyZSByZWNvcmRlZCBzZXBhcmF0ZWx5LiBUcmFuc2ZlcnMgZGVzY3JpYmUgb2JzZXJ2ZWQgYWNjZXNzIG9ubHkuIiwKICAic291cmNlcyI6IFsKICAgIHsKICAgICAgInNsb3QiOiAwLAogICAgICAibmFtZSI6ICJNaXhraXQiLAogICAgICAidGllciI6IDEsCiAgICAgICJyb3V0ZSI6ICJkaXJlY3QiLAogICAgICAiZG93bmxvYWRzIjogWwogICAgICAgIHsKICAgICAgICAgICJ0aXRsZSI6ICJIaXAgSG9wIDAyIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vbWl4a2l0LmNvL2ZyZWUtc3RvY2stbXVzaWMvIiwKICAgICAgICAgICJzaGEyNTYiOiAiNGI3YmM0NWFlZGQzOGJmNDNlNjdkNTUwMTc3YWVhYWZhMzY3ZWMzMmEzYTY0OThmOGZmZDllYzUxMzJlMjY4ZSIsCiAgICAgICAgICAiY29kZWMiOiAibXAzIiwKICAgICAgICAgICJkdXJhdGlvbiI6IDExNS4wMTcxLAogICAgICAgICAgImJ5dGVzIjogNDYwMDY4NCwKICAgICAgICAgICJ0cmFuc3BvcnQiOiAiZGlyZWN0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInRpdGxlIjogIlN1biBhbmQgSGlzIERhdWdodGVyIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vbWl4a2l0LmNvL2ZyZWUtc3RvY2stbXVzaWMvIiwKICAgICAgICAgICJzaGEyNTYiOiAiZDk2ZjQ4N2RjMzQ3YzExZDBiMjNjNDMxYWI4ZjAxNzMzMmM4NWMzZjY5YzlhZmE4MmVmYmU5YjQ4Mjg0NjM4MyIsCiAgICAgICAgICAiY29kZWMiOiAibXAzIiwKICAgICAgICAgICJkdXJhdGlvbiI6IDE2Ny44MTA2MTIsCiAgICAgICAgICAiYnl0ZXMiOiA1MzcwNzc0LAogICAgICAgICAgInRyYW5zcG9ydCI6ICJkaXJlY3QiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAidGl0bGUiOiAiSGF6eSBBZnRlciBIb3VycyIsCiAgICAgICAgICAicGFnZSI6ICJodHRwczovL21peGtpdC5jby9mcmVlLXN0b2NrLW11c2ljLyIsCiAgICAgICAgICAic2hhMjU2IjogIjVhMzBkMDQyZGM1MWY1MTdkYzY0YjVkNDA5ZTFhYzBiOWRiYTJhODAyNDFmODk1NWY0MTI1NzU4NWU3Nzg5MGYiLAogICAgICAgICAgImNvZGVjIjogIm1wMyIsCiAgICAgICAgICAiZHVyYXRpb24iOiAxMjcuMjI0LAogICAgICAgICAgImJ5dGVzIjogNDA3MTIzOCwKICAgICAgICAgICJ0cmFuc3BvcnQiOiAiZGlyZWN0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInRpdGxlIjogIkhpcCBIb3AgMDIiLAogICAgICAgICAgInBhZ2UiOiAiaHR0cHM6Ly9taXhraXQuY28vZnJlZS1zdG9jay1tdXNpYy8iLAogICAgICAgICAgInNoYTI1NiI6ICI0YjdiYzQ1YWVkZDM4YmY0M2U2N2Q1NTAxNzdhZWFhZmEzNjdlYzMyYTNhNjQ5OGY4ZmZkOWVjNTEzMmUyNjhlIiwKICAgICAgICAgICJjb2RlYyI6ICJtcDMiLAogICAgICAgICAgImR1cmF0aW9uIjogMTE1LjAxNzEsCiAgICAgICAgICAiYnl0ZXMiOiA0NjAwNjg0LAogICAgICAgICAgInRyYW5zcG9ydCI6ICJkaXJlY3QiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAidGl0bGUiOiAiU3VuIGFuZCBIaXMgRGF1Z2h0ZXIiLAogICAgICAgICAgInBhZ2UiOiAiaHR0cHM6Ly9taXhraXQuY28vZnJlZS1zdG9jay1tdXNpYy8iLAogICAgICAgICAgInNoYTI1NiI6ICJkOTZmNDg3ZGMzNDdjMTFkMGIyM2M0MzFhYjhmMDE3MzMyYzg1YzNmNjljOWFmYTgyZWZiZTliNDgyODQ2MzgzIiwKICAgICAgICAgICJjb2RlYyI6ICJtcDMiLAogICAgICAgICAgImR1cmF0aW9uIjogMTY3LjgxMDYxMiwKICAgICAgICAgICJieXRlcyI6IDUzNzA3NzQsCiAgICAgICAgICAidHJhbnNwb3J0IjogImRpcmVjdCIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJ0aXRsZSI6ICJIYXp5IEFmdGVyIEhvdXJzIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vbWl4a2l0LmNvL2ZyZWUtc3RvY2stbXVzaWMvIiwKICAgICAgICAgICJzaGEyNTYiOiAiNWEzMGQwNDJkYzUxZjUxN2RjNjRiNWQ0MDllMWFjMGI5ZGJhMmE4MDI0MWY4OTU1ZjQxMjU3NTg1ZTc3ODkwZiIsCiAgICAgICAgICAiY29kZWMiOiAibXAzIiwKICAgICAgICAgICJkdXJhdGlvbiI6IDEyNy4yMjQsCiAgICAgICAgICAiYnl0ZXMiOiA0MDcxMjM4LAogICAgICAgICAgInRyYW5zcG9ydCI6ICJkaXJlY3QiCiAgICAgICAgfQogICAgICBdLAogICAgICAicmVzdWx0IjogIkNvbXBsZXRlZCB0cmFuc2ZlcnMgaW4gdHdvIHNlc3Npb25zLiBObyBwcm9kdWN0aW9uIHNlbGVjdGlvbi4iCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDEsCiAgICAgICJuYW1lIjogIk5DUyIsCiAgICAgICJ0aWVyIjogMSwKICAgICAgInJvdXRlIjogImJsb2NrZWQiLAogICAgICAiZG93bmxvYWRzIjogW10sCiAgICAgICJyZXN1bHQiOiAiRXhjbHVkZWQgYmVmb3JlIGRpc3BhdGNoLiBObyBsaXZlIGRvd25sb2FkIGF0dGVtcHRlZC4iLAogICAgICAicG9saWN5IjogImh0dHBzOi8vbmNzLmlvL3VzYWdlLXBvbGljeS90ZXJtcyIKICAgIH0sCiAgICB7CiAgICAgICJzbG90IjogMiwKICAgICAgIm5hbWUiOiAiSW5jb21wZXRlY2giLAogICAgICAidGllciI6IDEsCiAgICAgICJyb3V0ZSI6ICJkaXJlY3QiLAogICAgICAiZG93bmxvYWRzIjogWwogICAgICAgIHsKICAgICAgICAgICJ0aXRsZSI6ICJCcmFpbiBEYW5jZSIsCiAgICAgICAgICAicGFnZSI6ICJodHRwczovL2luY29tcGV0ZWNoLmNvbS9tdXNpYy9yb3lhbHR5LWZyZWUvbXVzaWMuaHRtbCIsCiAgICAgICAgICAic2hhMjU2IjogIjU5ZGFhNjQyM2M5ZDYxMjM4ZGQ5YzMxZjcxMzk2MDYyNjcyMzhiNmU0NDhkYzQyZTEyZTBkNmQ3N2Q2NjNiOGUiLAogICAgICAgICAgImNvZGVjIjogIm1wMyIsCiAgICAgICAgICAiZHVyYXRpb24iOiAyMTQuOTA5NDA2LAogICAgICAgICAgImJ5dGVzIjogNjg4MTE5NywKICAgICAgICAgICJ0cmFuc3BvcnQiOiAiZGlyZWN0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInRpdGxlIjogIldlcnEiLAogICAgICAgICAgInBhZ2UiOiAiaHR0cHM6Ly9pbmNvbXBldGVjaC5jb20vbXVzaWMvcm95YWx0eS1mcmVlL211c2ljLmh0bWwiLAogICAgICAgICAgInNoYTI1NiI6ICJlMDNiYzJkODlhMTkxM2JhNjhkMTIwYzgwNjE0MTk1MmJlYTA5ZDkzY2YxMWZjYzBjYWM3YzJkMzc4MDE0ZDEzIiwKICAgICAgICAgICJjb2RlYyI6ICJtcDMiLAogICAgICAgICAgImR1cmF0aW9uIjogMTYyLjI5ODc4MSwKICAgICAgICAgICJieXRlcyI6IDUxOTU4MTAsCiAgICAgICAgICAidHJhbnNwb3J0IjogImRpcmVjdCIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJ0aXRsZSI6ICJSZWFsaXplciIsCiAgICAgICAgICAicGFnZSI6ICJodHRwczovL2luY29tcGV0ZWNoLmNvbS9tdXNpYy9yb3lhbHR5LWZyZWUvbXVzaWMuaHRtbCIsCiAgICAgICAgICAic2hhMjU2IjogIjZlYzQxY2JkNWZlZjk2MmVjMjU4NDkyNjkzYzZjYzA1MGM2YjI3NDAzZGJiY2ExZjQyZGQ0OGFmOGViYTQwOWUiLAogICAgICAgICAgImNvZGVjIjogIm1wMyIsCiAgICAgICAgICAiZHVyYXRpb24iOiAzMTAuMTUxODUsCiAgICAgICAgICAiYnl0ZXMiOiAxMjQxMDE3MCwKICAgICAgICAgICJ0cmFuc3BvcnQiOiAiZGlyZWN0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInRpdGxlIjogIkJyYWluIERhbmNlIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vaW5jb21wZXRlY2guY29tL211c2ljL3JveWFsdHktZnJlZS9tdXNpYy5odG1sIiwKICAgICAgICAgICJzaGEyNTYiOiAiNTlkYWE2NDIzYzlkNjEyMzhkZDljMzFmNzEzOTYwNjI2NzIzOGI2ZTQ0OGRjNDJlMTJlMGQ2ZDc3ZDY2M2I4ZSIsCiAgICAgICAgICAiY29kZWMiOiAibXAzIiwKICAgICAgICAgICJkdXJhdGlvbiI6IDIxNC45MDk0MDYsCiAgICAgICAgICAiYnl0ZXMiOiA2ODgxMTk3LAogICAgICAgICAgInRyYW5zcG9ydCI6ICJkaXJlY3QiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAidGl0bGUiOiAiV2VycSIsCiAgICAgICAgICAicGFnZSI6ICJodHRwczovL2luY29tcGV0ZWNoLmNvbS9tdXNpYy9yb3lhbHR5LWZyZWUvbXVzaWMuaHRtbCIsCiAgICAgICAgICAic2hhMjU2IjogImUwM2JjMmQ4OWExOTEzYmE2OGQxMjBjODA2MTQxOTUyYmVhMDlkOTNjZjExZmNjMGNhYzdjMmQzNzgwMTRkMTMiLAogICAgICAgICAgImNvZGVjIjogIm1wMyIsCiAgICAgICAgICAiZHVyYXRpb24iOiAxNjIuMjk4NzgxLAogICAgICAgICAgImJ5dGVzIjogNTE5NTgxMCwKICAgICAgICAgICJ0cmFuc3BvcnQiOiAiZGlyZWN0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInRpdGxlIjogIlJlYWxpemVyIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vaW5jb21wZXRlY2guY29tL211c2ljL3JveWFsdHktZnJlZS9tdXNpYy5odG1sIiwKICAgICAgICAgICJzaGEyNTYiOiAiNmVjNDFjYmQ1ZmVmOTYyZWMyNTg0OTI2OTNjNmNjMDUwYzZiMjc0MDNkYmJjYTFmNDJkZDQ4YWY4ZWJhNDA5ZSIsCiAgICAgICAgICAiY29kZWMiOiAibXAzIiwKICAgICAgICAgICJkdXJhdGlvbiI6IDMxMC4xNTE4NSwKICAgICAgICAgICJieXRlcyI6IDEyNDEwMTcwLAogICAgICAgICAgInRyYW5zcG9ydCI6ICJkaXJlY3QiCiAgICAgICAgfQogICAgICBdLAogICAgICAicmVzdWx0IjogIlR3byBpbmRlcGVuZGVudCBzZXNzaW9ucy4gU2VsZWN0ZWQgV2VycSBpbiBwcm9kdWN0aW9uLiIsCiAgICAgICJlYXJsaWVyX2F0dGVtcHQiOiAiQW4gZWFybGllciBsYXJnZXIgYmF0Y2ggZW5kZWQgb24gYW4gSFRUUCBlcnJvciBhbmQgd2FzIGRpc2NhcmRlZC4iCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDMsCiAgICAgICJuYW1lIjogIlRla25vQVhFIiwKICAgICAgInRpZXIiOiAxLAogICAgICAicm91dGUiOiAiZGlyZWN0IiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gb2ZmLXNpdGUsIGZvcm0gb3Igc2lnbi1pbiBuYXZpZ2F0aW9uIgogICAgfSwKICAgIHsKICAgICAgInNsb3QiOiA0LAogICAgICAibmFtZSI6ICJTY290dCBCdWNrbGV5IiwKICAgICAgInRpZXIiOiAxLAogICAgICAicm91dGUiOiAiZGlyZWN0IiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gdmlzaWJsZSBwcm9tcHQiCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDUsCiAgICAgICJuYW1lIjogIkF1ZGlvbmF1dGl4IiwKICAgICAgInRpZXIiOiAxLAogICAgICAicm91dGUiOiAiZGlyZWN0IiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gdHJhY2sgaXMgbm90IHNjb3BlZCIKICAgIH0sCiAgICB7CiAgICAgICJzbG90IjogNiwKICAgICAgIm5hbWUiOiAiU2lsdmVybWFuIFNvdW5kIFN0dWRpb3MiLAogICAgICAidGllciI6IDEsCiAgICAgICJyb3V0ZSI6ICJkaXJlY3QiLAogICAgICAiZG93bmxvYWRzIjogW10sCiAgICAgICJyZXN1bHQiOiAiQWJhbmRvbmVkLiB2aXNpYmxlIHByb21wdCIKICAgIH0sCiAgICB7CiAgICAgICJzbG90IjogNywKICAgICAgIm5hbWUiOiAiUGl4YWJheSBNdXNpYyIsCiAgICAgICJ0aWVyIjogMiwKICAgICAgInJvdXRlIjogImxpdmUiLAogICAgICAiZG93bmxvYWRzIjogW10sCiAgICAgICJyZXN1bHQiOiAiQWJhbmRvbmVkLiBzaXRlIHJlZnVzZWQgYWNjZXNzIgogICAgfSwKICAgIHsKICAgICAgInNsb3QiOiA4LAogICAgICAibmFtZSI6ICJGcmVlIE11c2ljIEFyY2hpdmUiLAogICAgICAidGllciI6IDIsCiAgICAgICJyb3V0ZSI6ICJsaXZlIiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIlRyYWNrIHBhZ2UgZm91bmQgYWZ0ZXIgbmF2aWdhdGlvbiBmaXguIFN0b3BwZWQgb24gb3ZlcmxheS4iCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDksCiAgICAgICJuYW1lIjogIlN0cmVhbUJlYXRzIiwKICAgICAgInRpZXIiOiAyLAogICAgICAicm91dGUiOiAibGl2ZSIsCiAgICAgICJkb3dubG9hZHMiOiBbXSwKICAgICAgInJlc3VsdCI6ICJHZW5yZSBhbmQgYWxidW0gZXhwbG9yYXRpb24gc3RvcHBlZCBieSB0aGUgb2ZmLXNpdGUsIGZvcm0gb3Igc2lnbi1pbiBuYXZpZ2F0aW9uIGd1YXJkLiIKICAgIH0sCiAgICB7CiAgICAgICJzbG90IjogMTAsCiAgICAgICJuYW1lIjogIkZyZWUgU3RvY2sgTXVzaWMiLAogICAgICAidGllciI6IDIsCiAgICAgICJyb3V0ZSI6ICJsaXZlIiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gb3ZlcmxheSIKICAgIH0sCiAgICB7CiAgICAgICJzbG90IjogMTEsCiAgICAgICJuYW1lIjogIlB1cnBsZSBQbGFuZXQgTXVzaWMiLAogICAgICAidGllciI6IDIsCiAgICAgICJyb3V0ZSI6ICJsaXZlIiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gcGFnZSBhc2tzIGZvciBhY3Rpb24iCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDEyLAogICAgICAibmFtZSI6ICJTZXJwZW50IFNvdW5kIFN0dWRpb3MiLAogICAgICAidGllciI6IDIsCiAgICAgICJyb3V0ZSI6ICJsaXZlIiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gbm8gY2F0YWxvZyBsaW5rIgogICAgfSwKICAgIHsKICAgICAgInNsb3QiOiAxMywKICAgICAgIm5hbWUiOiAiY2NNaXh0ZXIiLAogICAgICAidGllciI6IDIsCiAgICAgICJyb3V0ZSI6ICJsaXZlIiwKICAgICAgImRvd25sb2FkcyI6IFtdLAogICAgICAicmVzdWx0IjogIkFiYW5kb25lZC4gRXJyb3IiCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDE0LAogICAgICAibmFtZSI6ICJMb3lhbHR5IEZyZWFrIE11c2ljIiwKICAgICAgInRpZXIiOiAyLAogICAgICAicm91dGUiOiAibGl2ZSIsCiAgICAgICJkb3dubG9hZHMiOiBbXSwKICAgICAgInJlc3VsdCI6ICJBYmFuZG9uZWQuIHNpdGUgcmVmdXNlZCBhY2Nlc3MiCiAgICB9LAogICAgewogICAgICAic2xvdCI6IDE1LAogICAgICAibmFtZSI6ICJPcGVuIE11c2ljIEFyY2hpdmUiLAogICAgICAidGllciI6IDIsCiAgICAgICJyb3V0ZSI6ICJsaXZlIiwKICAgICAgImRvd25sb2FkcyI6IFsKICAgICAgICB7CiAgICAgICAgICAidGl0bGUiOiAiQXByaWwgS2lzc2VzIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vd3d3Lm9wZW5tdXNpY2FyY2hpdmUub3JnL2Jyb3dzZV90YWcucGhwP3RhZz1pbnN0cnVtZW50YWwiLAogICAgICAgICAgInNoYTI1NiI6ICJkMWNjNTY2ODBhYTgwYmYxNDRkN2U1MjMxNzljZDRkMWU5MzEyMDg5MGYxNWY2OWVkMjQ2MGE3Yjk3ODgyNGFiIiwKICAgICAgICAgICJjb2RlYyI6ICJtcDMiLAogICAgICAgICAgImR1cmF0aW9uIjogMTg2LjU2NjUzMSwKICAgICAgICAgICJieXRlcyI6IDM2MzI4MDQsCiAgICAgICAgICAidHJhbnNwb3J0IjogImJyb3dzZXItZG93bmxvYWQiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAidGl0bGUiOiAiQXByaWwgS2lzc2VzIiwKICAgICAgICAgICJwYWdlIjogImh0dHBzOi8vd3d3Lm9wZW5tdXNpY2FyY2hpdmUub3JnL2Jyb3dzZV90YWcucGhwP3RhZz1pbnN0cnVtZW50YWwiLAogICAgICAgICAgInNoYTI1NiI6ICJkMWNjNTY2ODBhYTgwYmYxNDRkN2U1MjMxNzljZDRkMWU5MzEyMDg5MGYxNWY2OWVkMjQ2MGE3Yjk3ODgyNGFiIiwKICAgICAgICAgICJjb2RlYyI6ICJtcDMiLAogICAgICAgICAgImR1cmF0aW9uIjogMTg2LjU2NjUzMSwKICAgICAgICAgICJieXRlcyI6IDM2MzI4MDQsCiAgICAgICAgICAidHJhbnNwb3J0IjogImJyb3dzZXItZG93bmxvYWQiCiAgICAgICAgfQogICAgICBdLAogICAgICAicmVzdWx0IjogIlR3byBjb21wbGV0ZWQgbmF0aXZlIGRvd25sb2FkcyBvZiB0aGUgc2FtZSByZWNvcmRpbmcuIE5vdCBzZWxlY3RlZC4iCiAgICB9CiAgXQp9Cg==
+{
+  "date": "2026-12-13",
+  "method": "Sequential anonymous visits on Linux. Distinct runs are recorded separately. Transfers describe observed access only.",
+  "sources": [
+    {
+      "slot": 0,
+      "name": "Mixkit",
+      "tier": 1,
+      "route": "direct",
+      "downloads": [
+        {
+          "title": "Hip Hop 02",
+          "page": "https://mixkit.co/free-stock-music/",
+          "sha256": "4b7bc45aedd38bf43e67d550177aeaafa367ec32a3a6498f8ffd9ec5132e268e",
+          "codec": "mp3",
+          "duration": 115.0171,
+          "bytes": 4600684,
+          "transport": "direct"
+        },
+        {
+          "title": "Sun and His Daughter",
+          "page": "https://mixkit.co/free-stock-music/",
+          "sha256": "d96f487dc347c11d0b23c431ab8f017332c85c3f69c9afa82efbe9b482846383",
+          "codec": "mp3",
+          "duration": 167.810612,
+          "bytes": 5370774,
+          "transport": "direct"
+        },
+        {
+          "title": "Hazy After Hours",
+          "page": "https://mixkit.co/free-stock-music/",
+          "sha256": "5a30d042dc51f517dc64b5d409e1ac0b9dba2a80241f8955f41257585e77890f",
+          "codec": "mp3",
+          "duration": 127.224,
+          "bytes": 4071238,
+          "transport": "direct"
+        },
+        {
+          "title": "Hip Hop 02",
+          "page": "https://mixkit.co/free-stock-music/",
+          "sha256": "4b7bc45aedd38bf43e67d550177aeaafa367ec32a3a6498f8ffd9ec5132e268e",
+          "codec": "mp3",
+          "duration": 115.0171,
+          "bytes": 4600684,
+          "transport": "direct"
+        },
+        {
+          "title": "Sun and His Daughter",
+          "page": "https://mixkit.co/free-stock-music/",
+          "sha256": "d96f487dc347c11d0b23c431ab8f017332c85c3f69c9afa82efbe9b482846383",
+          "codec": "mp3",
+          "duration": 167.810612,
+          "bytes": 5370774,
+          "transport": "direct"
+        },
+        {
+          "title": "Hazy After Hours",
+          "page": "https://mixkit.co/free-stock-music/",
+          "sha256": "5a30d042dc51f517dc64b5d409e1ac0b9dba2a80241f8955f41257585e77890f",
+          "codec": "mp3",
+          "duration": 127.224,
+          "bytes": 4071238,
+          "transport": "direct"
+        }
+      ],
+      "result": "Completed transfers in two sessions. No production selection."
+    },
+    {
+      "slot": 1,
+      "name": "NCS",
+      "tier": 1,
+      "route": "blocked",
+      "downloads": [],
+      "result": "Excluded before dispatch. No live download attempted.",
+      "policy": "https://ncs.io/usage-policy/terms"
+    },
+    {
+      "slot": 2,
+      "name": "Incompetech",
+      "tier": 1,
+      "route": "direct",
+      "downloads": [
+        {
+          "title": "Brain Dance",
+          "page": "https://incompetech.com/music/royalty-free/music.html",
+          "sha256": "59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e",
+          "codec": "mp3",
+          "duration": 214.909406,
+          "bytes": 6881197,
+          "transport": "direct"
+        },
+        {
+          "title": "Werq",
+          "page": "https://incompetech.com/music/royalty-free/music.html",
+          "sha256": "e03bc2d89a1913ba68d120c806141952bea09d93cf11fcc0cac7c2d378014d13",
+          "codec": "mp3",
+          "duration": 162.298781,
+          "bytes": 5195810,
+          "transport": "direct"
+        },
+        {
+          "title": "Realizer",
+          "page": "https://incompetech.com/music/royalty-free/music.html",
+          "sha256": "6ec41cbd5fef962ec258492693c6cc050c6b27403dbbca1f42dd48af8eba409e",
+          "codec": "mp3",
+          "duration": 310.15185,
+          "bytes": 12410170,
+          "transport": "direct"
+        },
+        {
+          "title": "Brain Dance",
+          "page": "https://incompetech.com/music/royalty-free/music.html",
+          "sha256": "59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e",
+          "codec": "mp3",
+          "duration": 214.909406,
+          "bytes": 6881197,
+          "transport": "direct"
+        },
+        {
+          "title": "Werq",
+          "page": "https://incompetech.com/music/royalty-free/music.html",
+          "sha256": "e03bc2d89a1913ba68d120c806141952bea09d93cf11fcc0cac7c2d378014d13",
+          "codec": "mp3",
+          "duration": 162.298781,
+          "bytes": 5195810,
+          "transport": "direct"
+        },
+        {
+          "title": "Realizer",
+          "page": "https://incompetech.com/music/royalty-free/music.html",
+          "sha256": "6ec41cbd5fef962ec258492693c6cc050c6b27403dbbca1f42dd48af8eba409e",
+          "codec": "mp3",
+          "duration": 310.15185,
+          "bytes": 12410170,
+          "transport": "direct"
+        }
+      ],
+      "result": "Two independent sessions. Selected Werq in production.",
+      "earlier_attempt": "An earlier larger batch ended on an HTTP error and was discarded."
+    },
+    {
+      "slot": 3,
+      "name": "TeknoAXE",
+      "tier": 1,
+      "route": "direct",
+      "downloads": [],
+      "result": "Abandoned. off-site, form or sign-in navigation"
+    },
+    {
+      "slot": 4,
+      "name": "Scott Buckley",
+      "tier": 1,
+      "route": "direct",
+      "downloads": [],
+      "result": "Abandoned. visible prompt"
+    },
+    {
+      "slot": 5,
+      "name": "Audionautix",
+      "tier": 1,
+      "route": "direct",
+      "downloads": [],
+      "result": "Abandoned. track is not scoped"
+    },
+    {
+      "slot": 6,
+      "name": "Silverman Sound Studios",
+      "tier": 1,
+      "route": "direct",
+      "downloads": [],
+      "result": "Abandoned. visible prompt"
+    },
+    {
+      "slot": 7,
+      "name": "Pixabay Music",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Abandoned. site refused access"
+    },
+    {
+      "slot": 8,
+      "name": "Free Music Archive",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Track page found after navigation fix. Stopped on overlay."
+    },
+    {
+      "slot": 9,
+      "name": "StreamBeats",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Genre and album exploration stopped by the off-site, form or sign-in navigation guard."
+    },
+    {
+      "slot": 10,
+      "name": "Free Stock Music",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Abandoned. overlay"
+    },
+    {
+      "slot": 11,
+      "name": "Purple Planet Music",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Abandoned. page asks for action"
+    },
+    {
+      "slot": 12,
+      "name": "Serpent Sound Studios",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Abandoned. no catalog link"
+    },
+    {
+      "slot": 13,
+      "name": "ccMixter",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Abandoned. Error"
+    },
+    {
+      "slot": 14,
+      "name": "Loyalty Freak Music",
+      "tier": 2,
+      "route": "live",
+      "downloads": [],
+      "result": "Abandoned. site refused access"
+    },
+    {
+      "slot": 15,
+      "name": "Open Music Archive",
+      "tier": 2,
+      "route": "live",
+      "downloads": [
+        {
+          "title": "April Kisses",
+          "page": "https://www.openmusicarchive.org/browse_tag.php?tag=instrumental",
+          "sha256": "d1cc56680aa80bf144d7e523179cd4d1e93120890f15f69ed2460a7b978824ab",
+          "codec": "mp3",
+          "duration": 186.566531,
+          "bytes": 3632804,
+          "transport": "browser-download"
+        },
+        {
+          "title": "April Kisses",
+          "page": "https://www.openmusicarchive.org/browse_tag.php?tag=instrumental",
+          "sha256": "d1cc56680aa80bf144d7e523179cd4d1e93120890f15f69ed2460a7b978824ab",
+          "codec": "mp3",
+          "duration": 186.566531,
+          "bytes": 3632804,
+          "transport": "browser-download"
+        }
+      ],
+      "result": "Two completed native downloads of the same recording. Not selected."
+    }
+  ]
+}

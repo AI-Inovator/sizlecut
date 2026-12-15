@@ -1,1 +1,169 @@
-IiIiRGV0ZXJtaW5pc3RpYyBsb2NhbCBlZGl0b3IuIFJhbmsgY29tcGxldGUgc3Bva2VuIHRob3VnaHRzLCB0aGVuIGJ1ZGdldCB3aG9sZSBjbGlwcyBpbiBmcmFtZXMuIiIiCmltcG9ydCByZSxtYXRoLHN0YXRpc3RpY3MKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHByb2R1Y3Rpb24gYXMgcHJvZAoKRlBTPTMwCklOVFJPPTIKT1VUUk89MwpGSUxMPXJlLmNvbXBpbGUocidcYihzcG9uc29yKD86ZWQpP3xzdWJzY3JpYmV8ZGlzY291bnR8cHJvbW8gY29kZXxicm91Z2h0IHRvIHlvdXx3ZWxjb21lICg/OnRvfGJhY2spfHRoYW5rIHlvdSBmb3IgbGlzdGVuaW5nfHRoaXMgZXBpc29kZXx0b2RheS5zIGd1ZXN0fG91ciB3ZWJzaXRlfGZvbGxvdyB1c3xqb2luIHVzIG5leHR8dGhhbmtzIGZvcnxhdWRpbyBjaGVja3x2aXNpdCB1c3xsaWtlIGFuZCBzaGFyZSlcYicscmUuSSkKSE9PSz1yZS5jb21waWxlKHInXGIoaW1hZ2luZXxuZXZlcnxub2JvZHl8ZXZlcnlib2R5fHN1cnByaXNcdyp8Y2hhbmdlXHcqfGRpc2NvdmVyXHcqfHdoeXx3aGF0IGlmfGFjdHVhbGx5fGZpcnN0fHNlY3JldHxtaXN0YWtlfHRoaW5rfGRpZmZlcmVudHxiZWxpZXZlfHByb2JsZW18dHJ1dGh8cmVhbGx5fGV4YWN0bHl8YmlnZ2VzdHxtaWxsaW9ufG5vYm9keXxpbXBvc3NpYmxlfGFtYXppbmd8aW5zdGVhZHxpbXBvcnRhbnR8bG92ZXxyaXNrKVxiJyxyZS5JKQpkZWYgaW52ZW50b3J5X3RpdGxlKGVudHJpZXMpOgogICAgZm9yIGtleSBpbiAoJ3Nob3cnLCdhbGJ1bScsJ3NlcmllcycsJ3RpdGxlJyk6CiAgICAgICAgbGFiZWxzPXt4Wyd0YWdzJ10uZ2V0KGtleSwnJykuc3RyaXAoKSBmb3IgeCBpbiBlbnRyaWVzfQogICAgICAgIGlmIGxlbihsYWJlbHMpPT0xIGFuZCBuZXh0KGl0ZXIobGFiZWxzKSk6CiAgICAgICAgICAgIHJldHVybiBuZXh0KGl0ZXIobGFiZWxzKSlbOjM4XQogICAgIyBSZXRhaW4gYSBzaGFyZWQgc2hvdyB0aXRsZSBpZiBhdmFpbGFibGUuIERvbid0IGludmVudCBhbiBvZmZpY2lhbCBpZGVudGl0eS4KICAgIGltcG9ydCBvcwogICAgbmFtZXM9W3JlLnNwbGl0KHInXHMrKD86Wy3igJPigJR8XXxbRWVdcCg/Omlzb2RlKT9cLj9ccypcZCt8W1NzXVxkK1tFZV1cZCspJyxQYXRoKHJbJ3BhdGgnXSkuc3RlbSlbMF0gZm9yIHIgaW4gZW50cmllc10KICAgIGNvbW1vbj1vcy5wYXRoLmNvbW1vbnByZWZpeChuYW1lcykuc3RyaXAoJyAuLV8wMTIzNDU2Nzg5JykKICAgIHJldHVybiBjb21tb25bOjM2XS5yZXBsYWNlKCdfJywnICcpIGlmIGxlbihjb21tb24pPjMgYW5kIG5vdCByZS5mdWxsbWF0Y2gocicoPzp2aWRlb3xyZWNvcmRpbmd8ZXBpc29kZXxJTUd8RFNDKScsY29tbW9uLHJlLkkpIGVsc2UgJ0VwaXNvZGUgaGlnaGxpZ2h0cycKCmRlZiB0b2tlbnModCk6CiAgICByZXR1cm4gc2V0KHJlLmZpbmRhbGwociJbYS16J117NCx9Iix0Lmxvd2VyKCkpKS1zZXQoJ3RoYXQgdGhlcmUgdGhpcyB3aGF0IGp1c3QgaGF2ZSB3aGVuIHdoaWNoIHRoZXkgbGlrZSB3b3VsZCBtb3JlIGJlZW4gYWJvdXQgZnJvbSBzb21lIHJlYWxseSB0aGVuIGtub3cgeW91ciB2ZXJ5IHdpdGggaW50byBjb3VsZCBnb2luZyB3ZXJlIHRoaW5rIHJpZ2h0IHdhbnQnLnNwbGl0KCkpCgpkZWYgY2FuZGlkYXRlcyhlbnRyeSk6CiAgICB0PXByb2QucmVhZChlbnRyeVsndHJhbnNjcmlwdCddKQogICAgd29yZHM9W3cgZm9yIHMgaW4gdFsnc2VnbWVudHMnXSBmb3IgdyBpbiBzWyd3b3JkcyddIGlmIHdbJ3dvcmQnXS5zdHJpcCgpXQogICAgcGFydHM9W107c3RhcnQ9MAogICAgZm9yIGksdyBpbiBlbnVtZXJhdGUod29yZHMpOgogICAgICAgIG54dD13b3Jkc1tpKzFdIGlmIGkrMTxsZW4od29yZHMpIGVsc2UgTm9uZQogICAgICAgIGdhcD1ueHRbJ3N0YXJ0J10td1snZW5kJ10gaWYgbnh0IGVsc2UgMQogICAgICAgIGlmIGdhcD49LjU1IG9yIHJlLnNlYXJjaChyJ1s/IS5dWyLigJ1ceDI3XSokJyx3Wyd3b3JkJ10uc3RyaXAoKSkgb3Igbm90IG54dDoKICAgICAgICAgICAgaWYgd1snZW5kJ10+d29yZHNbc3RhcnRdWydzdGFydCddOnBhcnRzLmFwcGVuZCgoc3RhcnQsaSkpCiAgICAgICAgICAgIHN0YXJ0PWkrMQogICAgaW5kZXhlZD1bXQogICAgZm9yIGssKGEsXykgaW4gZW51bWVyYXRlKHBhcnRzKToKICAgICAgICBmb3IgXyxiIGluIHBhcnRzW2s6ays0XToKICAgICAgICAgICAgcyxlPXdvcmRzW2FdWydzdGFydCddLHdvcmRzW2JdWydlbmQnXQogICAgICAgICAgICBpZiBlLXM+MTUuNTpicmVhawogICAgICAgICAgICBpZiBlLXM8NC4yIG9yIGItYTw5OmNvbnRpbnVlCiAgICAgICAgICAgIHNwYW49d29yZHNbYTpiKzFdCiAgICAgICAgICAgIHRleHQ9JyAnLmpvaW4od1snd29yZCddLnN0cmlwKCkgZm9yIHcgaW4gc3BhbikKICAgICAgICAgICAgaWYgRklMTC5zZWFyY2godGV4dCkgb3IgbGVuKHRva2Vucyh0ZXh0KSk8NDpjb250aW51ZQogICAgICAgICAgICBpZiBhbnkodlsnc3RhcnQnXS11WydlbmQnXT4xIGZvciB1LHYgaW4gemlwKHNwYW4sc3BhblsxOl0pKTpicmVhawogICAgICAgICAgICBjb25maWRlbmNlPXN0YXRpc3RpY3MubWVhbih3Wydwcm9iYWJpbGl0eSddIGZvciB3IGluIHNwYW4pCiAgICAgICAgICAgIGlmIGNvbmZpZGVuY2U8LjU5IG9yIGxlbihzZXQodGV4dC5sb3dlcigpLnNwbGl0KCkpKTxsZW4oc3BhbikqLjUyOmNvbnRpbnVlCiAgICAgICAgICAgIGxlZnQ9bWF4KDAsd29yZHNbYS0xXVsnZW5kJ10gaWYgYSBlbHNlIDApCiAgICAgICAgICAgIHJpZ2h0PW1pbihlbnRyeVsnZHVyYXRpb24nXSx3b3Jkc1tiKzFdWydzdGFydCddIGlmIGIrMTxsZW4od29yZHMpIGVsc2UgZW50cnlbJ2R1cmF0aW9uJ10pCiAgICAgICAgICAgIGxvPW1heCgwLHJvdW5kKChzLW1pbiguMTIsbWF4KDAscy1sZWZ0KS8yKSkqRlBTKSkKICAgICAgICAgICAgaGk9bWluKG1hdGguZmxvb3IoZW50cnlbJ2R1cmF0aW9uJ10qRlBTKSxyb3VuZCgoZSttaW4oLjE4LG1heCgwLHJpZ2h0LWUpLzIpKSpGUFMpKQogICAgICAgICAgICByZWFzb25zPVtdCiAgICAgICAgICAgIGlmICc/JyBpbiB0ZXh0OnJlYXNvbnMuYXBwZW5kKCdxdWVzdGlvbicpCiAgICAgICAgICAgIGlmIEhPT0suc2VhcmNoKHRleHQpOnJlYXNvbnMuYXBwZW5kKCdlbXBoYXNpcycpCiAgICAgICAgICAgIGlmIHJlLnNlYXJjaChyJ1xkJyx0ZXh0KTpyZWFzb25zLmFwcGVuZCgnc3BlY2lmaWMgZmlndXJlJykKICAgICAgICAgICAgaWYgZS1zPDEwIGFuZCB0ZXh0Wy0xXSBpbiAnLiE/JzpyZWFzb25zLmFwcGVuZCgnc2hvcnQgY29tcGxldGUgdGhvdWdodCcpCiAgICAgICAgICAgIHNjb3JlPShjb25maWRlbmNlKjQrbWluKDIsbGVuKHRva2Vucyh0ZXh0KSkvOCkrLjcyKmxlbihyZWFzb25zKQogICAgICAgICAgICAgICAgK21pbigxLChyaWdodC1lK3MtbGVmdCkqMS4yKS1hYnMoOS0oZS1zKSkqLjEzCiAgICAgICAgICAgICAgICAtKDEuNCBpZiByZS5tYXRjaChyJ14oYW5kfGJ1dHxzb3x0aGVufG9yfHllYWh8eWVzfG9rYXl8eW91IGtub3d8aXR8dGhhdHx0aGV5KVxiJyx0ZXh0LHJlLkkpIGVsc2UgMCkKICAgICAgICAgICAgICAgIC0oMSBpZiB0ZXh0Wy0xXSBub3QgaW4gJy4hPycgZWxzZSAwKSkKICAgICAgICAgICAgY29udGV4dD0nICcuam9pbih3Wyd3b3JkJ10uc3RyaXAoKSBmb3IgdyBpbiB3b3Jkc1ttYXgoMCxhLTEyKTphXSt3b3Jkc1tiKzE6YisxM10pCiAgICAgICAgICAgIGlmIHJlLnNlYXJjaChyIlxiKD86YmVjYXVzZXx1bnRpbHxpbnN0ZWFkfGJ1dCB0aGVufHR1cm5lZCBvdXR8cmVhbGl6ZWQpXGIiLHRleHQscmUuSSk6CiAgICAgICAgICAgICAgICBzY29yZSs9MS4xCiAgICAgICAgICAgICAgICByZWFzb25zLmFwcGVuZCgndHVybmluZyBwb2ludCcpCiAgICAgICAgICAgIGlmIHJlLnNlYXJjaChyIlxiKD86bG9zdHx0ZXJyaWZpZWR8bGF1Z2h8Y3J5fGxvdmVkfGFmcmFpZHxqb3l8cHJvdWR8c2NhcmVkKVxiIix0ZXh0LHJlLkkpOgogICAgICAgICAgICAgICAgc2NvcmUrPS44CiAgICAgICAgICAgICAgICByZWFzb25zLmFwcGVuZCgnZW1vdGlvbmFsIGRldGFpbCcpCiAgICAgICAgICAgIGlmIHRleHRbLTFdIG5vdCBpbiAnLiE/4oCdJyBhbmQgcmlnaHQtZTwuNTU6Y29udGludWUKICAgICAgICAgICAgaWYgcmUuc2VhcmNoKHIiXGIoPzphbmR8b3J8dGhlfGJlY2F1c2V8c298d2l0aHx0aGVufG9mfHRvKVssLiBdKiQiLHRleHQscmUuSSk6Y29udGludWUKICAgICAgICAgICAgbGVhZD1zLWxvL0ZQUwogICAgICAgICAgICB0YWlsPWhpL0ZQUy1lCiAgICAgICAgICAgIGluZGV4ZWQuYXBwZW5kKGRpY3QobG89bG8saGk9aGksc291cmNlPWVudHJ5WydwYXRoJ10sdHJhbnNjcmlwdD1lbnRyeVsndHJhbnNjcmlwdCddLHF1b3RlPXRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgc2NvcmU9cm91bmQoc2NvcmUsNCksbGVhZD1sZWFkLHRhaWw9dGFpbCxjb250ZXh0PWNvbnRleHQsdG9uZT0nZXhwcmVzc2l2ZScgaWYgbGVuKHJlYXNvbnMpPjEgZWxzZSAnY29udmVyc2F0aW9uYWwnLHdoeT0nLCAnLmpvaW4ocmVhc29ucykgb3IgJ2NsZWFyIHN0YXRlbWVudCcpKQogICAgcmV0dXJuIHNvcnRlZChpbmRleGVkLGtleT1sYW1iZGEgYzotY1snc2NvcmUnXSkKCkZBREU9MwpkZWYgb3ZlcmxhcChjLHIpOgogICAgcmV0dXJuIGNbJ3NvdXJjZSddPT1yWydzb3VyY2UnXSBhbmQgY1snbG8nXTxyWydoaSddKzggYW5kIHJbJ2xvJ108Y1snaGknXSs4CgpkZWYgbGF5b3V0KHBpY2tlZCxtYW51YWw9RmFsc2UpOgogICAgdG9wPXNvcnRlZChwaWNrZWQsa2V5PWxhbWJkYSByOi1yWydzY29yZSddKQogICAgb3JkZXJlZD1bdG9wWzBdLCp0b3BbMjo6Ml0sKnJldmVyc2VkKHRvcFszOjoyXSksdG9wWzFdXSBpZiBsZW4odG9wKT4xIGVsc2UgdG9wCiAgICBpZiBtYW51YWw6b3JkZXJlZD1waWNrZWQKICAgIGNsaXBzPVtdO2ZyYW1lPTA7Y2xlYW49W10KICAgIGZvciBpLGMgaW4gZW51bWVyYXRlKG9yZGVyZWQpOgogICAgICAgIGlmIGk6CiAgICAgICAgICAgIGlmIG1pbihvcmRlcmVkW2ktMV1bJ3RhaWwnXSxjWydsZWFkJ10pPj0oRkFERSsuMzUpL0ZQUzpmcmFtZS09RkFERQogICAgICAgICAgICBlbHNlOmNsZWFuLmFwcGVuZChpKQogICAgICAgIGNsaXBzLmFwcGVuZChkaWN0KHNvdXJjZT1jWydzb3VyY2UnXSx0cmFuc2NyaXB0PWNbJ3RyYW5zY3JpcHQnXSxzdGFydD1jWydsbyddL0ZQUyxlbmQ9Y1snaGknXS9GUFMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZWxpbmVfc3RhcnQ9ZnJhbWUvRlBTLHF1b3RlPWNbJ3F1b3RlJ10sd2h5PWNbJ3doeSddKSkKICAgICAgICBmcmFtZSs9Y1snaGknXS1jWydsbyddCiAgICByZXR1cm4gY2xpcHMsZnJhbWUsY2xlYW4KCmRlZiBjaG9vc2UoaW52ZW50b3J5LHRhcmdldCxleGNsdWRlPSgpLHRoZW1lPScnLGtlZXA9KCkpOgogICAgaW5kZXg9cHJvZC5yZWFkKCdtb21lbnRzLWluZGV4Lmpzb24nKQogICAgdGVybXM9dG9rZW5zKHRoZW1lKQogICAgZG9jdW1lbnRzPUNvdW50ZXIoKQogICAgZm9yIGNhbmRpZGF0ZXNfZm9yX2VwaXNvZGUgaW4gaW5kZXgudmFsdWVzKCk6CiAgICAgICAgdm9jYWJ1bGFyeT1zZXQoKQogICAgICAgIGZvciBjIGluIGNhbmRpZGF0ZXNfZm9yX2VwaXNvZGU6dm9jYWJ1bGFyeS51cGRhdGUodG9rZW5zKGNbJ3F1b3RlJ10pKQogICAgICAgIGRvY3VtZW50cy51cGRhdGUodm9jYWJ1bGFyeSkKICAgIHBvb2w9W10KICAgIGZvciBzb3VyY2UsaXRlbXMgaW4gaW5kZXguaXRlbXMoKToKICAgICAgICBmb3IgaXRlbSBpbiBpdGVtczoKICAgICAgICAgICAgaWYgYW55KG92ZXJsYXAoaXRlbSxyKSBmb3IgciBpbiBleGNsdWRlKTpjb250aW51ZQogICAgICAgICAgICBjPWRpY3QoaXRlbSkKICAgICAgICAgICAga2V5cz10b2tlbnMoY1sncXVvdGUnXSkKICAgICAgICAgICAgY1snc2NvcmUnXSs9c3VtKG1hdGgubG9nKChsZW4oaW5kZXgpKzEpL2RvY3VtZW50c1trXSkgZm9yIGsgaW4ga2V5cykvbWF4KDEsbGVuKGtleXMpKQogICAgICAgICAgICBpZiB0ZXJtcyZrZXlzOgogICAgICAgICAgICAgICAgY1snc2NvcmUnXSs9NAogICAgICAgICAgICAgICAgY1snd2h5J10rPScsIG1hdGNoZXMgJytzb3J0ZWQodGVybXMma2V5cylbMF0KICAgICAgICAgICAgY1snX2tleXMnXT1rZXlzCiAgICAgICAgICAgIHBvb2wuYXBwZW5kKGMpCiAgICBnb2FsPXJvdW5kKCh0YXJnZXQtSU5UUk8tT1VUUk8pKkZQUykKICAgIHRvbD1taW4oNSwuMDUqdGFyZ2V0KSpGUFMtMgogICAgcGlja2VkPWxpc3Qoa2VlcCkKICAgIHVzZT1Db3VudGVyKGNbJ3NvdXJjZSddIGZvciBjIGluIHBpY2tlZCkKICAgICMgUmVzZXJ2ZSBzcGVlY2gtZnJlZSBoYW5kbGVzIGluIGZyYW1lIHVuaXRzLiBSZS1ldmFsdWF0ZSB0aGUgYWN0dWFsIG9yZGVyZWQKICAgICMgb3ZlcmxhcHMgYmVmb3JlIGNvbW1pdHRpbmcgYSBjaG9pY2UsIGluY2x1ZGluZyBhZnRlciBhIGNoYW5nZSByZXF1ZXN0LgogICAgd2hpbGUgVHJ1ZToKICAgICAgICByZW1haW5pbmc9Z29hbC0obGF5b3V0KHBpY2tlZClbMV0gaWYgcGlja2VkIGVsc2UgMCkKICAgICAgICBpZiBwaWNrZWQgYW5kIGFicyhyZW1haW5pbmcpPD1taW4odG9sLDE4KTpicmVhawogICAgICAgIGJlc3Q9Tm9uZQogICAgICAgIHByaW9yPVt0b2tlbnMoY1sncXVvdGUnXSkgZm9yIGMgaW4gcGlja2VkXQogICAgICAgIGZvciBjIGluIHBvb2w6CiAgICAgICAgICAgIGxlbmd0aD1jWydoaSddLWNbJ2xvJ10KICAgICAgICAgICAgbGVmdD1yZW1haW5pbmctbGVuZ3RoCiAgICAgICAgICAgIGlmIGxlZnQgPCAtdG9sLUZBREUqMzpjb250aW51ZQogICAgICAgICAgICBpZiBhbnkob3ZlcmxhcChjLGIpIGZvciBiIGluIHBpY2tlZCk6Y29udGludWUKICAgICAgICAgICAga2V5cz1jWydfa2V5cyddCiAgICAgICAgICAgIHJlcGVhdGVkPW1heCgobGVuKGtleXMgJiB2KS9tYXgoMSxsZW4oa2V5cykpIGZvciB2IGluIHByaW9yKSxkZWZhdWx0PTApCiAgICAgICAgICAgIGlmIHJlcGVhdGVkPi43NTpjb250aW51ZQogICAgICAgICAgICBpZiBsZWZ0PDE0NToKICAgICAgICAgICAgICAgIGxlZnQ9Z29hbC1sYXlvdXQocGlja2VkK1tjXSlbMV0KICAgICAgICAgICAgICAgIGlmIGxlZnQgPCAtdG9sOmNvbnRpbnVlCiAgICAgICAgICAgIHJhbms9Y1snc2NvcmUnXS1yZXBlYXRlZCozLTEuOCp1c2VbY1snc291cmNlJ11dCiAgICAgICAgICAgIGlmIGFicyhsZWZ0KTw9dG9sOnJhbmsrPTEyLWFicyhsZWZ0KSouMTMKICAgICAgICAgICAgZWxpZiBsZWZ0PDEzMDpyYW5rLT0yMAogICAgICAgICAgICBpZiBiZXN0IGlzIE5vbmUgb3IgcmFuaz5iZXN0WzBdOmJlc3Q9KHJhbmssYykKICAgICAgICBpZiBub3QgYmVzdDpicmVhawogICAgICAgIGM9YmVzdFsxXTtwaWNrZWQuYXBwZW5kKGMpO3VzZVtjWydzb3VyY2UnXV0rPTEKICAgICAgICBpZiBhYnMoZ29hbC1sYXlvdXQocGlja2VkKVsxXSk8PXRvbDpicmVhawogICAgZm9yIGMgaW4gcGlja2VkOmMucG9wKCdfa2V5cycsTm9uZSkKICAgIGNsaXBzLGZyYW1lLGNsZWFuPWxheW91dChwaWNrZWQpCiAgICBwcm9kLnJlcXVpcmUoY2xpcHMgYW5kIGFicyhnb2FsLWZyYW1lKTw9dG9sLCdOb3QgZW5vdWdoIGRpc3RpbmN0IGNvbXBsZXRlIHNwZWVjaCBmb3IgdGhlIGNob3NlbiBsZW5ndGgnKQogICAgdGV4dD0nICcuam9pbihjWydxdW90ZSddIGZvciBjIGluIGNsaXBzKQogICAgc3BlZWQ9bGVuKHRleHQuc3BsaXQoKSkvKGZyYW1lL0ZQUykKICAgIG1vb2Q9J2RyaXZpbmcnIGlmIHNwZWVkPjIuOCBlbHNlICdyZWZsZWN0aXZlJyBpZiBzcGVlZDwyLjEgZWxzZSAnY3VyaW91cycKICAgIGZsYXZvcj0ncGVyc29uYWwgc3Rvcnl0ZWxsaW5nJyBpZiByZS5zZWFyY2gocidcYig/OmxvdmV8ZmFtaWx5fG15fGZlZWx8YWZyYWlkKVxiJyx0ZXh0LHJlLkkpIGVsc2UgJ3F1ZXN0aW9uLWxlZCBkaXNjdXNzaW9uJyBpZiAnPycgaW4gdGV4dCBlbHNlICdjb252ZXJzYXRpb24nCiAgICByZXR1cm4gZGljdChjbGlwcz1jbGlwcyx0b25lPW1vb2QrJyAnK2ZsYXZvcixpZGVhbF9icG09eydkcml2aW5nJzoxMzIsJ3JlZmxlY3RpdmUnOjExMCwnY3VyaW91cyc6MTIyfVttb29kXSwKICAgICAgICAgICAgICAgIGJvZHlfZnJhbWVzPWZyYW1lLHNob3c9aW52ZW50b3J5X3RpdGxlKGludmVudG9yeSksY2xlYW49Y2xlYW4sZmFkZT1GQURFL0ZQUyxwaWNrZWQ9cGlja2VkKQoKZGVmIGZpbmlzaF9zcGVjKGVkaXQpOgogICAgc3RhdGU9cHJvZC5yZWFkKCdwcm9qZWN0X3N0YXRlLmpzb24nKQogICAgcHJlZnM9c3RhdGVbJ2NhcHRpb25fcHJlZmVyZW5jZXMnXQogICAgYnJhbmQ9cHJvZC5yZWFkKCdicmFuZGluZy5qc29uJykKICAgIHJvd3M9ZWRpdFsnY2xpcHMnXQogICAgcHVuY2g9W10KICAgIGZvciBpIGluIHNvcnRlZCh7MCxsZW4ocm93cykvLzIsbGVuKHJvd3MpLTF9KToKICAgICAgICBjPXJvd3NbaV0KICAgICAgICB0PWNbJ3RpbWVsaW5lX3N0YXJ0J10rLjc1K3N0YXRlLmdldCgndHJlYXRtZW50JywwKSU0Ki4yCiAgICAgICAgcHVuY2guYXBwZW5kKGRpY3Qoc3RhcnQ9dCxlbmQ9bWluKHQrMi4yLGNbJ3RpbWVsaW5lX3N0YXJ0J10rY1snZW5kJ10tY1snc3RhcnQnXS0uMSksem9vbT1zdGF0ZS5nZXQoJ3pvb20nLDEuMTApKSkKICAgIGNhcmQ9ZGljdCh0aXRsZT1zdGF0ZS5nZXQoJ3RpdGxlJyxlZGl0WydzaG93J10pLGNvbG9yPWJyYW5kWydjb2xvciddKQogICAgaWYgYnJhbmQuZ2V0KCdsb2dvJyk6Y2FyZFsnbG9nbyddPWJyYW5kWydsb2dvJ10KICAgIHN0eWxlPWRpY3QoaGlnaGxpZ2h0PXByZWZzLmdldCgnaGlnaGxpZ2h0JywnI0ZGRTM0RCcpLHBsYWNlbWVudD1wcmVmcy5nZXQoJ3BsYWNlbWVudCcsJ2JvdHRvbScpLGZvbnRfc2l6ZT1wcmVmcy5nZXQoJ2ZvbnRfc2l6ZScsMTcpKQogICAgaWYgc3R5bGVbJ3BsYWNlbWVudCddPT0nYm90dG9tJzpzdHlsZVsnbWFyZ2luX3YnXT05NAogICAgcmV0dXJuIGRpY3QoaW50cm89ZGljdCgqKmNhcmQsZHVyYXRpb249SU5UUk8sc3VidGl0bGU9c3RhdGUuZ2V0KCd0YWdsaW5lJywnU2VsZWN0ZWQgbW9tZW50cycpKSwKICAgICAgICAgICAgICAgIG91dHJvPWRpY3QoKipjYXJkLGR1cmF0aW9uPU9VVFJPLGxpbmVzPVtzdGF0ZS5nZXQoJ291dHJvJywnV2F0Y2ggdGhlIGZ1bGwgY29udmVyc2F0aW9uJyldKSwKICAgICAgICAgICAgICAgIGNhcHRpb25zX3NydD1zdGF0ZVsnY2FwdGlvbl9maWxlJ10sY2FwdGlvbnM9c3R5bGUscHVuY2hfaW5zPXB1bmNoKQo=
+"""Deterministic local editor. Rank complete spoken thoughts, then budget whole clips in frames."""
+import re,math,statistics
+from collections import Counter
+from pathlib import Path
+import production as prod
+
+FPS=30
+INTRO=2
+OUTRO=3
+FILL=re.compile(r'\b(sponsor(?:ed)?|subscribe|discount|promo code|brought to you|welcome (?:to|back)|thank you for listening|this episode|today.s guest|our website|follow us|join us next|thanks for|audio check|visit us|like and share)\b',re.I)
+HOOK=re.compile(r'\b(imagine|never|nobody|everybody|surpris\w*|change\w*|discover\w*|why|what if|actually|first|secret|mistake|think|different|believe|problem|truth|really|exactly|biggest|million|nobody|impossible|amazing|instead|important|love|risk)\b',re.I)
+def inventory_title(entries):
+    for key in ('show','album','series','title'):
+        labels={x['tags'].get(key,'').strip() for x in entries}
+        if len(labels)==1 and next(iter(labels)):
+            return next(iter(labels))[:38]
+    # Retain a shared show title if available. Don't invent an official identity.
+    import os
+    names=[re.split(r'\s+(?:[-–—|]|[Ee]p(?:isode)?\.?\s*\d+|[Ss]\d+[Ee]\d+)',Path(r['path']).stem)[0] for r in entries]
+    common=os.path.commonprefix(names).strip(' .-_0123456789')
+    return common[:36].replace('_',' ') if len(common)>3 and not re.fullmatch(r'(?:video|recording|episode|IMG|DSC)',common,re.I) else 'Episode highlights'
+
+def tokens(t):
+    return set(re.findall(r"[a-z']{4,}",t.lower()))-set('that there this what just have when which they like would more been about from some really then know your very with into could going were think right want'.split())
+
+def candidates(entry):
+    t=prod.read(entry['transcript'])
+    words=[w for s in t['segments'] for w in s['words'] if w['word'].strip()]
+    parts=[];start=0
+    for i,w in enumerate(words):
+        nxt=words[i+1] if i+1<len(words) else None
+        gap=nxt['start']-w['end'] if nxt else 1
+        if gap>=.55 or re.search(r'[?!.]["”\x27]*$',w['word'].strip()) or not nxt:
+            if w['end']>words[start]['start']:parts.append((start,i))
+            start=i+1
+    indexed=[]
+    for k,(a,_) in enumerate(parts):
+        for _,b in parts[k:k+4]:
+            s,e=words[a]['start'],words[b]['end']
+            if e-s>15.5:break
+            if e-s<4.2 or b-a<9:continue
+            span=words[a:b+1]
+            text=' '.join(w['word'].strip() for w in span)
+            if FILL.search(text) or len(tokens(text))<4:continue
+            if any(v['start']-u['end']>1 for u,v in zip(span,span[1:])):break
+            confidence=statistics.mean(w['probability'] for w in span)
+            if confidence<.59 or len(set(text.lower().split()))<len(span)*.52:continue
+            left=max(0,words[a-1]['end'] if a else 0)
+            right=min(entry['duration'],words[b+1]['start'] if b+1<len(words) else entry['duration'])
+            lo=max(0,round((s-min(.12,max(0,s-left)/2))*FPS))
+            hi=min(math.floor(entry['duration']*FPS),round((e+min(.18,max(0,right-e)/2))*FPS))
+            reasons=[]
+            if '?' in text:reasons.append('question')
+            if HOOK.search(text):reasons.append('emphasis')
+            if re.search(r'\d',text):reasons.append('specific figure')
+            if e-s<10 and text[-1] in '.!?':reasons.append('short complete thought')
+            score=(confidence*4+min(2,len(tokens(text))/8)+.72*len(reasons)
+                +min(1,(right-e+s-left)*1.2)-abs(9-(e-s))*.13
+                -(1.4 if re.match(r'^(and|but|so|then|or|yeah|yes|okay|you know|it|that|they)\b',text,re.I) else 0)
+                -(1 if text[-1] not in '.!?' else 0))
+            context=' '.join(w['word'].strip() for w in words[max(0,a-12):a]+words[b+1:b+13])
+            if re.search(r"\b(?:because|until|instead|but then|turned out|realized)\b",text,re.I):
+                score+=1.1
+                reasons.append('turning point')
+            if re.search(r"\b(?:lost|terrified|laugh|cry|loved|afraid|joy|proud|scared)\b",text,re.I):
+                score+=.8
+                reasons.append('emotional detail')
+            if text[-1] not in '.!?”' and right-e<.55:continue
+            if re.search(r"\b(?:and|or|the|because|so|with|then|of|to)[,. ]*$",text,re.I):continue
+            lead=s-lo/FPS
+            tail=hi/FPS-e
+            indexed.append(dict(lo=lo,hi=hi,source=entry['path'],transcript=entry['transcript'],quote=text,
+                       score=round(score,4),lead=lead,tail=tail,context=context,tone='expressive' if len(reasons)>1 else 'conversational',why=', '.join(reasons) or 'clear statement'))
+    return sorted(indexed,key=lambda c:-c['score'])
+
+FADE=3
+def overlap(c,r):
+    return c['source']==r['source'] and c['lo']<r['hi']+8 and r['lo']<c['hi']+8
+
+def layout(picked,manual=False):
+    top=sorted(picked,key=lambda r:-r['score'])
+    ordered=[top[0],*top[2::2],*reversed(top[3::2]),top[1]] if len(top)>1 else top
+    if manual:ordered=picked
+    clips=[];frame=0;clean=[]
+    for i,c in enumerate(ordered):
+        if i:
+            if min(ordered[i-1]['tail'],c['lead'])>=(FADE+.35)/FPS:frame-=FADE
+            else:clean.append(i)
+        clips.append(dict(source=c['source'],transcript=c['transcript'],start=c['lo']/FPS,end=c['hi']/FPS,
+                          timeline_start=frame/FPS,quote=c['quote'],why=c['why']))
+        frame+=c['hi']-c['lo']
+    return clips,frame,clean
+
+def choose(inventory,target,exclude=(),theme='',keep=()):
+    index=prod.read('moments-index.json')
+    terms=tokens(theme)
+    documents=Counter()
+    for candidates_for_episode in index.values():
+        vocabulary=set()
+        for c in candidates_for_episode:vocabulary.update(tokens(c['quote']))
+        documents.update(vocabulary)
+    pool=[]
+    for source,items in index.items():
+        for item in items:
+            if any(overlap(item,r) for r in exclude):continue
+            c=dict(item)
+            keys=tokens(c['quote'])
+            c['score']+=sum(math.log((len(index)+1)/documents[k]) for k in keys)/max(1,len(keys))
+            if terms&keys:
+                c['score']+=4
+                c['why']+=', matches '+sorted(terms&keys)[0]
+            c['_keys']=keys
+            pool.append(c)
+    goal=round((target-INTRO-OUTRO)*FPS)
+    tol=min(5,.05*target)*FPS-2
+    picked=list(keep)
+    use=Counter(c['source'] for c in picked)
+    # Reserve speech-free handles in frame units. Re-evaluate the actual ordered
+    # overlaps before committing a choice, including after a change request.
+    while True:
+        remaining=goal-(layout(picked)[1] if picked else 0)
+        if picked and abs(remaining)<=min(tol,18):break
+        best=None
+        prior=[tokens(c['quote']) for c in picked]
+        for c in pool:
+            length=c['hi']-c['lo']
+            left=remaining-length
+            if left < -tol-FADE*3:continue
+            if any(overlap(c,b) for b in picked):continue
+            keys=c['_keys']
+            repeated=max((len(keys & v)/max(1,len(keys)) for v in prior),default=0)
+            if repeated>.75:continue
+            if left<145:
+                left=goal-layout(picked+[c])[1]
+                if left < -tol:continue
+            rank=c['score']-repeated*3-1.8*use[c['source']]
+            if abs(left)<=tol:rank+=12-abs(left)*.13
+            elif left<130:rank-=20
+            if best is None or rank>best[0]:best=(rank,c)
+        if not best:break
+        c=best[1];picked.append(c);use[c['source']]+=1
+        if abs(goal-layout(picked)[1])<=tol:break
+    for c in picked:c.pop('_keys',None)
+    clips,frame,clean=layout(picked)
+    prod.require(clips and abs(goal-frame)<=tol,'Not enough distinct complete speech for the chosen length')
+    text=' '.join(c['quote'] for c in clips)
+    speed=len(text.split())/(frame/FPS)
+    mood='driving' if speed>2.8 else 'reflective' if speed<2.1 else 'curious'
+    flavor='personal storytelling' if re.search(r'\b(?:love|family|my|feel|afraid)\b',text,re.I) else 'question-led discussion' if '?' in text else 'conversation'
+    return dict(clips=clips,tone=mood+' '+flavor,ideal_bpm={'driving':132,'reflective':110,'curious':122}[mood],
+                body_frames=frame,show=inventory_title(inventory),clean=clean,fade=FADE/FPS,picked=picked)
+
+def finish_spec(edit):
+    state=prod.read('project_state.json')
+    prefs=state['caption_preferences']
+    brand=prod.read('branding.json')
+    rows=edit['clips']
+    punch=[]
+    for i in sorted({0,len(rows)//2,len(rows)-1}):
+        c=rows[i]
+        t=c['timeline_start']+.75+state.get('treatment',0)%4*.2
+        punch.append(dict(start=t,end=min(t+2.2,c['timeline_start']+c['end']-c['start']-.1),zoom=state.get('zoom',1.10)))
+    card=dict(title=state.get('title',edit['show']),color=brand['color'])
+    if brand.get('logo'):card['logo']=brand['logo']
+    style=dict(highlight=prefs.get('highlight','#FFE34D'),placement=prefs.get('placement','bottom'),font_size=prefs.get('font_size',17))
+    if style['placement']=='bottom':style['margin_v']=94
+    return dict(intro=dict(**card,duration=INTRO,subtitle=state.get('tagline','Selected moments')),
+                outro=dict(**card,duration=OUTRO,lines=[state.get('outro','Watch the full conversation')]),
+                captions_srt=state['caption_file'],captions=style,punch_ins=punch)

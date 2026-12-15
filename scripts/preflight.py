@@ -1,1 +1,45 @@
-IiIiRXhlcmNpc2UgdGhlIGFjdHVhbCBpbnN0YWxsZWQgbWVkaWEgc3RhY2sgaW4gYSBwcml2YXRlIGRpc3Bvc2FibGUgZm9sZGVyLiIiIgppbXBvcnQganNvbixvcyxzdWJwcm9jZXNzLHN5cyx0ZW1wZmlsZSxhc3luY2lvCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHByb2R1Y3Rpb24gaW1wb3J0IHJlcXVpcmUsIHdyaXRlCmZyb20gdmVyaWZ5X211c2ljIGltcG9ydCB1c2FibGVfY2F0YWxvZwpmcm9tIGZpbmlzaF9yZWVsIGltcG9ydCBmaW5pc2gscHJvYmUKZnJvbSBzZXNzaW9uIGltcG9ydCBhc3luY19wbGF5d3JpZ2h0LGxhdW5jaAoKYXN5bmMgZGVmIGJyb3dzZXJfY2hlY2soKToKICAgIGFzeW5jIHdpdGggYXN5bmNfcGxheXdyaWdodCgpIGFzIHB3OgogICAgICAgIGJyb3dzZXI9YXdhaXQgbGF1bmNoKHB3KQogICAgICAgIHRyeToKICAgICAgICAgICAgcGFnZT1hd2FpdCBicm93c2VyLm5ld19wYWdlKCkKICAgICAgICAgICAgYXdhaXQgcGFnZS5zZXRfY29udGVudCgnPHRpdGxlPlJlYWR5PC90aXRsZT4nKQogICAgICAgICAgICByZXF1aXJlKGF3YWl0IHBhZ2UudGl0bGUoKT09J1JlYWR5JywnYnJvd3NlciBjaGVjayBmYWlsZWQnKQogICAgICAgIGZpbmFsbHk6YXdhaXQgYnJvd3Nlci5jbG9zZSgpCgpkZWYgbWVkaWFfY2hlY2soKToKICAgIGZpbHRlcnM9c3VicHJvY2Vzcy5jaGVja19vdXRwdXQoWydmZm1wZWcnLCctaGlkZV9iYW5uZXInLCctZmlsdGVycyddLHRleHQ9VHJ1ZSkKICAgIGVuYz1zdWJwcm9jZXNzLmNoZWNrX291dHB1dChbJ2ZmbXBlZycsJy1oaWRlX2Jhbm5lcicsJy1lbmNvZGVycyddLHRleHQ9VHJ1ZSkKICAgIGZvciBuYW1lIGluICdkcmF3dGV4dCBzdWJ0aXRsZXMgc2NhbGUgY3JvcCBhY3Jvc3NmYWRlIHhmYWRlIGFtaXggc2lkZWNoYWluY29tcHJlc3MgYXJlc2FtcGxlIGFsaW1pdGVyIHRwYWQgYXRyaW0gYXBhZCcuc3BsaXQoKToKICAgICAgICByZXF1aXJlKCcgJytuYW1lKycgJyBpbiBmaWx0ZXJzLCdtaXNzaW5nIGZpbHRlciAnK25hbWUpCiAgICBmb3IgbmFtZSBpbiAoJ2FhYycsJ2xpYngyNjQnKTpyZXF1aXJlKCcgJytuYW1lKycgJyBpbiBlbmMsJ21pc3NpbmcgZW5jb2RlciAnK25hbWUpCiAgICB3aXRoIHRlbXBmaWxlLlRlbXBvcmFyeURpcmVjdG9yeShwcmVmaXg9J1NpemxlY3V0IHByZWZsaWdodCAnKSBhcyB0bXA6CiAgICAgICAgcD1QYXRoKHRtcCkucmVzb2x2ZSgpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydmZm1wZWcnLCctdicsJ2Vycm9yJywnLW5vc3RkaW4nLCctZicsJ2xhdmZpJywnLWknLCd0ZXN0c3JjMj1zPTMyMHgxODA6cj0zMDpkPTMnLAogICAgICAgICAgICctZicsJ2xhdmZpJywnLWknLCdzaW5lPWZyZXF1ZW5jeT01MDA6ZHVyYXRpb249MycsJy1jOnYnLCdsaWJ4MjY0JywnLWM6YScsJ2FhYycsJy1hYycsJzInLCctYXInLCc0ODAwMCcsc3RyKHAvJ2JvZHkubXA0JyldLAogICAgICAgICAgIGNoZWNrPVRydWUsdGltZW91dD00NSkKICAgICAgICAocC8nb25lLnNydCcpLndyaXRlX3RleHQoJzFcbjAwOjAwOjAwLDIwMCAtLT4gMDA6MDA6MDIsNDAwXG5TaXpsZWN1dFxuJyxlbmNvZGluZz0ndXRmOCcpCiAgICAgICAgd3JpdGUocC8nY2ZnLmpzb24nLGRpY3QoaW50cm89ZGljdCh0aXRsZT0nU3RhcnQnLGR1cmF0aW9uPS42KSxvdXRybz1kaWN0KHRpdGxlPSdFbmQnLGR1cmF0aW9uPS42KSwKICAgICAgICAgIGNhcHRpb25zX3NydD0nb25lLnNydCcscHVuY2hfaW5zPVtkaWN0KHN0YXJ0PTEsZW5kPTIsem9vbT0xLjEwKV0pKQogICAgICAgIGZpbmlzaChwLydib2R5Lm1wNCcscC8nY2ZnLmpzb24nLHAvJ3Rlc3QubXA0JykKICAgICAgICBtZXRhPXByb2JlKHAvJ3Rlc3QubXA0JykKICAgICAgICByZXF1aXJlKG1ldGFbJ2hhc19hdWRpbyddIGFuZCBhYnMobWV0YVsnZHVyYXRpb24nXS00LjIpPC4wNSwnZmFpbGVkIG1lZGlhIHNlbGYtdGVzdCcpCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWydmZm1wZWcnLCctdicsJ2Vycm9yJywnLW5vc3RkaW4nLCcteGVycm9yJywnLWknLHN0cihwLyd0ZXN0Lm1wNCcpLCctZicsJ251bGwnLCctJ10sY2hlY2s9VHJ1ZSx0aW1lb3V0PTMwKQoKZGVmIG1haW4oKToKICAgIGZyb20gY2F0YWxvZyBpbXBvcnQgU1RBUlQKICAgIHJlcXVpcmUobGlzdChTVEFSVCk9PWxpc3QodXNhYmxlX2NhdGFsb2coKSkgYW5kIGxlbihTVEFSVCk9PTE1IGFuZCAnTkNTJyBub3QgaW4gU1RBUlQsJ3NvdXJjZSBsaXN0IGRpZmZlcnMgZnJvbSByZWxlYXNlJykKICAgIG1lZGlhX2NoZWNrKCkKICAgIGFzeW5jaW8ucnVuKGJyb3dzZXJfY2hlY2soKSkKICAgIGZyb20gdHJhbnNjcmliZSBpbXBvcnQgbG9hZF9tb2RlbAogICAgbG9hZF9tb2RlbCgpCiAgICBwcmludChqc29uLmR1bXBzKHsndHlwZSc6J2hlYWx0aHknfSksZmx1c2g9VHJ1ZSkKaWYgX19uYW1lX189PSdfX21haW5fXyc6bWFpbigpCg==
+"""Exercise the actual installed media stack in a private disposable folder."""
+import json,os,subprocess,sys,tempfile,asyncio
+from pathlib import Path
+from production import require, write
+from verify_music import usable_catalog
+from finish_reel import finish,probe
+from session import async_playwright,launch
+
+async def browser_check():
+    async with async_playwright() as pw:
+        browser=await launch(pw)
+        try:
+            page=await browser.new_page()
+            await page.set_content('<title>Ready</title>')
+            require(await page.title()=='Ready','browser check failed')
+        finally:await browser.close()
+
+def media_check():
+    filters=subprocess.check_output(['ffmpeg','-hide_banner','-filters'],text=True)
+    enc=subprocess.check_output(['ffmpeg','-hide_banner','-encoders'],text=True)
+    for name in 'drawtext subtitles scale crop acrossfade xfade amix sidechaincompress aresample alimiter tpad atrim apad'.split():
+        require(' '+name+' ' in filters,'missing filter '+name)
+    for name in ('aac','libx264'):require(' '+name+' ' in enc,'missing encoder '+name)
+    with tempfile.TemporaryDirectory(prefix='Sizlecut preflight ') as tmp:
+        p=Path(tmp).resolve()
+        subprocess.run(['ffmpeg','-v','error','-nostdin','-f','lavfi','-i','testsrc2=s=320x180:r=30:d=3',
+           '-f','lavfi','-i','sine=frequency=500:duration=3','-c:v','libx264','-c:a','aac','-ac','2','-ar','48000',str(p/'body.mp4')],
+           check=True,timeout=45)
+        (p/'one.srt').write_text('1\n00:00:00,200 --> 00:00:02,400\nSizlecut\n',encoding='utf8')
+        write(p/'cfg.json',dict(intro=dict(title='Start',duration=.6),outro=dict(title='End',duration=.6),
+          captions_srt='one.srt',punch_ins=[dict(start=1,end=2,zoom=1.10)]))
+        finish(p/'body.mp4',p/'cfg.json',p/'test.mp4')
+        meta=probe(p/'test.mp4')
+        require(meta['has_audio'] and abs(meta['duration']-4.2)<.05,'failed media self-test')
+        subprocess.run(['ffmpeg','-v','error','-nostdin','-xerror','-i',str(p/'test.mp4'),'-f','null','-'],check=True,timeout=30)
+
+def main():
+    from catalog import START
+    require(list(START)==list(usable_catalog()) and len(START)==15 and 'NCS' not in START,'source list differs from release')
+    media_check()
+    asyncio.run(browser_check())
+    from transcribe import load_model
+    load_model()
+    print(json.dumps({'type':'healthy'}),flush=True)
+if __name__=='__main__':main()

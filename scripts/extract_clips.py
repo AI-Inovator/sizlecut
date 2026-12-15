@@ -1,1 +1,245 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJFeHRyYWN0IGZyYW1lLWFjY3VyYXRlIEguMjY0IGNsaXBzIGluIHRoZSBvcmRlciBnaXZlbi4KClVzYWdlOiBleHRyYWN0X2NsaXBzLnB5IDxpbnB1dF92aWRlbz4gPGNsaXBzX2pzb24+IFstLW91dHB1dC1kaXIgLi9jbGlwc10KQWNjZXB0cyB7ImNsaXBzIjogWy4uLl19IG9yIGEgbGlzdCBvZiB7c3RhcnQsIGVuZCwgbmFtZS9sYWJlbCwgLi4ufS4KVGhlIG1hbmlmZXN0IHN0b3JlcyBwYXRocyByZWxhdGl2ZSB0byBpdHMgb3duIGRpcmVjdG9yeS4gRXhpc3RpbmcgY2xpcHMKYXJlIHJldXNlZCBvbmx5IHdoZW4gdGhlIHNvdXJjZSwgZXhhY3QgcmFuZ2UgYW5kIGVuY29kZWQgYnl0ZXMgc3RpbGwgbWF0Y2guCgpJbnRha2UgZ2F0ZTogdGhlIGN1dCBzdGFnZSBkb2VzIG5vdCBwcm9jZWVkIHVudGlsIHRoZSByZWVsJ3MgbGVuZ3RoIGlzCm9uIHJlY29yZC4gVGhlIHByb2plY3QgZGlyZWN0b3J5ICh2aWEgLS1wcm9qZWN0LWRpciwgb3IgZGlzY292ZXJlZCBieQpzZWFyY2hpbmcgdXB3YXJkIGZyb20gdGhlIHZpZGVvLCBjdXQgbGlzdCBhbmQgb3V0cHV0IGRpciBmb3IKcHJvamVjdF9zdGF0ZS5qc29uKSBtdXN0IGhvbGQgYSBwcm9qZWN0X3N0YXRlLmpzb24gd2hvc2UKdGFyZ2V0X2R1cmF0aW9uX3MgaXMgYSBwb3NpdGl2ZSBmaW5pdGUgbnVtYmVyIGFuZCB3aG9zZQp0YXJnZXRfZHVyYXRpb25fc291cmNlIGlzICJhc2tlZCIgb3IgZXhwbGljaXRseSAiZGVmYXVsdGVkIiB3aXRoIG93bmVyCmV2aWRlbmNlLiBDdXJyZW50IG9yZGVyZWQgbW9tZW50cyBtdXN0IGhhdmUgYXBwcm92YWwuCiIiIgoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBmY250bAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgbWF0aAppbXBvcnQgb3MKZnJvbSBmcmFjdGlvbnMgaW1wb3J0IEZyYWN0aW9uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgcmUKaW1wb3J0IHNodXRpbAppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgdGVtcGZpbGUKCgpkZWYgc2hhMjU2KHBhdGgpOgogICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoKQogICAgd2l0aCBvcGVuKHBhdGgsICJyYiIpIGFzIHN0cmVhbToKICAgICAgICBmb3IgYmxvY2sgaW4gaXRlcihsYW1iZGE6IHN0cmVhbS5yZWFkKDEwMjQgKiAxMDI0KSwgYiIiKToKICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShibG9jaykKICAgIHJldHVybiBkaWdlc3QuaGV4ZGlnZXN0KCkKCgpkZWYgdmlkZW9faW5mbyhwYXRoKToKICAgIGNtZCA9IFsiZmZwcm9iZSIsICItdiIsICJlcnJvciIsICItcHJvdG9jb2xfd2hpdGVsaXN0IiwgImZpbGUiLCAiLXNlbGVjdF9zdHJlYW1zIiwgIlY6MCIsICItc2hvd19zdHJlYW1zIiwKICAgICAgICAgICAiLXNob3dfZm9ybWF0IiwgIi1vZiIsICJqc29uIiwgc3RyKHBhdGgpXQogICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oY21kLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0ZXh0PVRydWUpCiAgICBpZiByZXN1bHQucmV0dXJuY29kZToKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiQ2Fubm90IHByb2JlIHtwYXRofToge3Jlc3VsdC5zdGRlcnIuc3RyaXAoKX0iKQogICAgZGF0YSA9IGpzb24ubG9hZHMocmVzdWx0LnN0ZG91dCkKICAgIGlmIG5vdCBkYXRhLmdldCgic3RyZWFtcyIpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJObyB2aWRlbyBzdHJlYW0gaW4ge3BhdGh9IikKICAgIHZpZGVvID0gZGF0YVsic3RyZWFtcyJdWzBdCiAgICBkdXJhdGlvbiA9IGZsb2F0KHZpZGVvLmdldCgiZHVyYXRpb24iLCBkYXRhWyJmb3JtYXQiXS5nZXQoImR1cmF0aW9uIiwgMCkpKQogICAgcmF0ZSA9IEZyYWN0aW9uKHZpZGVvLmdldCgicl9mcmFtZV9yYXRlIiwgIjAvMSIpKQogICAgaWYgbm90IG1hdGguaXNmaW5pdGUoZHVyYXRpb24pIG9yIGR1cmF0aW9uIDw9IDAgb3IgcmF0ZSA8PSAwOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJObyB1c2FibGUgdmlkZW8gZHVyYXRpb24gb3IgZnJhbWUgcmF0ZSBpbiB7cGF0aH0iKQogICAgcmV0dXJuIGR1cmF0aW9uLCByYXRlCgoKZGVmIHdyaXRlX2pzb24ocGF0aCwgZGF0YSk6CiAgICBwYXRoLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhLCBpbmRlbnQ9MiwgYWxsb3dfbmFuPUZhbHNlKSArICJcbiIsIGVuY29kaW5nPSJ1dGYtOCIpCgoKZGVmIGZpbmRfcHJvamVjdF9kaXIoKnN0YXJ0cyk6CiAgICAiIiJXYWxrIHVwd2FyZCBmcm9tIGVhY2ggc3RhcnQgKGZpbGUgb3IgZGlyZWN0b3J5KSBmb3IgcHJvamVjdF9zdGF0ZS5qc29uLiIiIgogICAgZm9yIHN0YXJ0IGluIHN0YXJ0czoKICAgICAgICBoZXJlID0gUGF0aChzdGFydCkucmVzb2x2ZSgpCiAgICAgICAgaWYgaGVyZS5pc19maWxlKCk6CiAgICAgICAgICAgIGhlcmUgPSBoZXJlLnBhcmVudAogICAgICAgIGZvciBjYW5kaWRhdGUgaW4gKGhlcmUsICpoZXJlLnBhcmVudHMpOgogICAgICAgICAgICBpZiAoY2FuZGlkYXRlIC8gInByb2plY3Rfc3RhdGUuanNvbiIpLmlzX2ZpbGUoKToKICAgICAgICAgICAgICAgIHJldHVybiBjYW5kaWRhdGUKICAgIHJldHVybiBOb25lCgoKZGVmIGNoZWNrX2R1cmF0aW9uX2ludGFrZShwcm9qZWN0X2RpciwgdmlkZW8sIGNsaXBzLCBvdXRwdXRfZGlyKToKICAgICIiIlJlZnVzZSB0byBjdXQgdW50aWwgdGhlIGNob3NlbiBsZW5ndGggYW5kIGl0cyBzb3VyY2UgYXJlIG9uIHJlY29yZC4iIiIKICAgIGlmIHByb2plY3RfZGlyOgogICAgICAgIHByb2plY3QgPSBQYXRoKHByb2plY3RfZGlyKS5yZXNvbHZlKCkKICAgICAgICBpZiBub3QgKHByb2plY3QgLyAicHJvamVjdF9zdGF0ZS5qc29uIikuaXNfZmlsZSgpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKAogICAgICAgICAgICAgICAgZiJpbnRha2UgZ2F0ZTogc3RhZ2UgMSBzdGF0ZSBtaXNzaW5nIOKAlCBubyBwcm9qZWN0X3N0YXRlLmpzb24gIgogICAgICAgICAgICAgICAgZiJpbiAtLXByb2plY3QtZGlyIHtwcm9qZWN0fTsgcmVzdW1lIGZyb20gc3RhZ2UgMSAocHJvamVjdCAiCiAgICAgICAgICAgICAgICAic3RhdGUgYW5kIGludGFrZSkgYmVmb3JlIGN1dHRpbmciKQogICAgZWxzZToKICAgICAgICBwcm9qZWN0ID0gZmluZF9wcm9qZWN0X2Rpcih2aWRlbywgY2xpcHMsIG91dHB1dF9kaXIsIFBhdGguY3dkKCkpCiAgICAgICAgaWYgcHJvamVjdCBpcyBOb25lOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKAogICAgICAgICAgICAgICAgImludGFrZSBnYXRlOiBzdGFnZSAxIHN0YXRlIG1pc3Npbmcg4oCUIG5vIFNpemxlY3V0IHByb2plY3QgIgogICAgICAgICAgICAgICAgIihwcm9qZWN0X3N0YXRlLmpzb24pIGZvdW5kIGFib3ZlIHRoZSB2aWRlbywgY3V0IGxpc3Qgb3IgIgogICAgICAgICAgICAgICAgIm91dHB1dCBkaXI7IHJlc3VtZSBmcm9tIHN0YWdlIDEgKGNyZWF0ZSB0aGUgcHJvamVjdCBhbmQgIgogICAgICAgICAgICAgICAgInJlY29yZCB0aGUgcmVlbCBsZW5ndGggYXQgaW50YWtlKSBiZWZvcmUgY3V0dGluZzsgb3IgcGFzcyAiCiAgICAgICAgICAgICAgICAiLS1wcm9qZWN0LWRpciIpCiAgICBpbXBvcnQgcHJvZHVjdGlvbgogICAgcHJvZHVjdGlvbi5wcm9qZWN0KHByb2plY3QpCiAgICByZXR1cm4gcHJvamVjdAoKCmRlZiBjbGlwX2lzX2N1cnJlbnQocGF0aCwgaWRlbnRpdHkpOgogICAgdHJ5OgogICAgICAgIG1ldGEgPSBqc29uLmxvYWRzKFBhdGgoc3RyKHBhdGgpICsgIi5tZXRhLmpzb24iKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgcmV0dXJuIChpc2luc3RhbmNlKG1ldGEsIGRpY3QpCiAgICAgICAgICAgICAgICBhbmQgYWxsKG1ldGEuZ2V0KGtleSkgPT0gdmFsdWUgZm9yIGtleSwgdmFsdWUgaW4gaWRlbnRpdHkuaXRlbXMoKSkKICAgICAgICAgICAgICAgIGFuZCBwYXRoLmlzX2ZpbGUoKSBhbmQgbWV0YS5nZXQoImNsaXBfc2hhMjU2IikgPT0gc2hhMjU2KHBhdGgpKQogICAgZXhjZXB0IChPU0Vycm9yLCBWYWx1ZUVycm9yKToKICAgICAgICByZXR1cm4gRmFsc2UKCgpkZWYgcmVhZF9yZXF1ZXN0cyhjb25maWcsIGR1cmF0aW9uKToKICAgIGRhdGEgPSBqc29uLmxvYWRzKGNvbmZpZy5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04LXNpZyIpKQogICAgY2xpcHMgPSBkYXRhLmdldCgiY2xpcHMiKSBpZiBpc2luc3RhbmNlKGRhdGEsIGRpY3QpIGVsc2UgZGF0YQogICAgaWYgbm90IGlzaW5zdGFuY2UoY2xpcHMsIGxpc3QpIG9yIG5vdCBjbGlwczoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCdTdXBwbHkgYSBub25lbXB0eSBsaXN0IG9yIGFuIG9iamVjdCB3aXRoIGEgImNsaXBzIiBsaXN0JykKICAgIHJlcXVlc3RzID0gW10KICAgIGZpbGVuYW1lcyA9IHNldCgpCiAgICBmb3IgaSwgY2xpcCBpbiBlbnVtZXJhdGUoY2xpcHMpOgogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGNsaXAsIGRpY3QpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiQ2xpcCB7aSArIDF9IG11c3QgYmUgYW4gb2JqZWN0IikKICAgICAgICBsYWJlbCA9IHN0cihjbGlwLmdldCgibGFiZWwiKSBvciBjbGlwLmdldCgibmFtZSIpIG9yIGYie2k6MDNkfSIpCiAgICAgICAgZmlsZW5hbWUgPSAiY2xpcF8iICsgcmUuc3ViKHIiW15hLXpBLVowLTkuXy1dIiwgIl8iLCBsYWJlbCkgKyAiLm1wNCIKICAgICAgICAjIERlZmF1bHQgbWFjT1MgZmlsZXN5c3RlbXMgYXJlIGNhc2UtaW5zZW5zaXRpdmUuCiAgICAgICAgaWYgZmlsZW5hbWUuY2FzZWZvbGQoKSBpbiBmaWxlbmFtZXM6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJDbGlwIHtpICsgMX0gcmVwZWF0cyBvdXRwdXQgbmFtZSB7ZmlsZW5hbWV9IikKICAgICAgICBmaWxlbmFtZXMuYWRkKGZpbGVuYW1lLmNhc2Vmb2xkKCkpCiAgICAgICAgc3RhcnQsIGVuZCA9IGZsb2F0KGNsaXBbInN0YXJ0Il0pLCBmbG9hdChjbGlwWyJlbmQiXSkKICAgICAgICBpZiBub3QgKG1hdGguaXNmaW5pdGUoc3RhcnQpIGFuZCBtYXRoLmlzZmluaXRlKGVuZCkgYW5kIDAgPD0gc3RhcnQgPCBlbmQgPD0gZHVyYXRpb24gKyAxZS02KToKICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkNsaXAge2xhYmVsfTogcmFuZ2Uge3N0YXJ0feKAk3tlbmR9IGlzIG91dHNpZGUgdGhlIHtkdXJhdGlvbjpnfXMgdmlkZW8gb3IgZW1wdHkiKQogICAgICAgIHJlcXVlc3RzLmFwcGVuZCgoY2xpcCwgbGFiZWwsIGZpbGVuYW1lLCBzdGFydCwgZW5kKSkKICAgIHJldHVybiByZXF1ZXN0cwoKCmRlZiBwdWJsaXNoKGl0ZW1zLCBvdXRwdXQsIHN0YWdlKToKICAgICMgQWxsIHJlbmRlcnMgcGFzc2VkIGJlZm9yZSBwdWJsaWNhdGlvbi4gT24gYSBmaWxlc3lzdGVtIGVycm9yIG1pZHdheQogICAgIyB0aHJvdWdoIGEgYmF0Y2gsIHJlc3RvcmUgdGhlIHByaW9yIGZpbGVzIGJlZm9yZSByZWxlYXNpbmcgdGhlIGxvY2suCiAgICBiYWNrdXBzID0gc3RhZ2UgLyAicHJldmlvdXMiCiAgICBiYWNrdXBzLm1rZGlyKCkKICAgIHVwZGF0ZWQgPSBbXQogICAgdHJ5OgogICAgICAgIGZvciBpdGVtIGluIGl0ZW1zOgogICAgICAgICAgICB0YXJnZXQgPSBvdXRwdXQgLyBpdGVtLm5hbWUKICAgICAgICAgICAgaWYgdGFyZ2V0LmV4aXN0cygpOgogICAgICAgICAgICAgICAgYmFja3VwID0gYmFja3VwcyAvIGl0ZW0ubmFtZQogICAgICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgICAgIG9zLmxpbmsodGFyZ2V0LCBiYWNrdXApCiAgICAgICAgICAgICAgICBleGNlcHQgT1NFcnJvcjoKICAgICAgICAgICAgICAgICAgICBzaHV0aWwuY29weTIodGFyZ2V0LCBiYWNrdXApCiAgICAgICAgICAgIG9zLnJlcGxhY2UoaXRlbSwgdGFyZ2V0KQogICAgICAgICAgICB1cGRhdGVkLmFwcGVuZCh0YXJnZXQpCiAgICBleGNlcHQgT1NFcnJvcjoKICAgICAgICBmb3IgdGFyZ2V0IGluIHJldmVyc2VkKHVwZGF0ZWQpOgogICAgICAgICAgICBiYWNrdXAgPSBiYWNrdXBzIC8gdGFyZ2V0Lm5hbWUKICAgICAgICAgICAgaWYgYmFja3VwLmV4aXN0cygpOgogICAgICAgICAgICAgICAgb3MucmVwbGFjZShiYWNrdXAsIHRhcmdldCkKICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIHRhcmdldC51bmxpbmsoKQogICAgICAgIHJhaXNlCgoKZGVmIGV4dHJhY3Qoc291cmNlLCBjb25maWcsIG91dHB1dCwgdW5pZm9ybT1GYWxzZSk6CiAgICBzb3VyY2UgPSBzb3VyY2UucmVzb2x2ZShzdHJpY3Q9VHJ1ZSkKICAgIHN0YXQgPSBzb3VyY2Uuc3RhdCgpCiAgICBkdXJhdGlvbiwgcmF0ZSA9IHZpZGVvX2luZm8oc291cmNlKQogICAgcmVxdWVzdHMgPSByZWFkX3JlcXVlc3RzKGNvbmZpZywgZHVyYXRpb24pCiAgICBpZiB1bmlmb3JtOnJhdGU9RnJhY3Rpb24oMzAsMSkKICAgIHJlc2VydmVkID0ge3NvdXJjZSwgY29uZmlnLnJlc29sdmUoKX0KICAgIHRhcmdldHMgPSBbb3V0cHV0IC8gImNsaXBzX21hbmlmZXN0Lmpzb24iXQogICAgZm9yIF8sIF8sIGZpbGVuYW1lLCBfLCBfIGluIHJlcXVlc3RzOgogICAgICAgIHRhcmdldHMuZXh0ZW5kKChvdXRwdXQgLyBmaWxlbmFtZSwgb3V0cHV0IC8gKGZpbGVuYW1lICsgIi5tZXRhLmpzb24iKSkpCiAgICBpZiBhbnkodGFyZ2V0LnJlc29sdmUoKSBpbiByZXNlcnZlZCBmb3IgdGFyZ2V0IGluIHRhcmdldHMpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIkNsaXAgb3V0cHV0cyBhbmQgdGhlIG1hbmlmZXN0IG11c3QgZGlmZmVyIGZyb20gdGhlIHNvdXJjZSB2aWRlbyBhbmQgY3V0IGxpc3QiKQogICAgc2lnbmF0dXJlID0geyJzb3VyY2UiOiBzdHIoc291cmNlKSwgInNvdXJjZV9zaXplIjogc3RhdC5zdF9zaXplLAogICAgICAgICAgICAgICAgICJzb3VyY2VfbXRpbWVfbnMiOiBzdGF0LnN0X210aW1lX25zLCAic291cmNlX3NoYTI1NiI6IHNoYTI1Nihzb3VyY2UpfQogICAgcHJpbnQoZiJTb3VyY2UgZnJhbWVyYXRlOiB7cmF0ZX0gZnBzIikKICAgIG1hbmlmZXN0ID0gW10KICAgIHdpdGggdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KHByZWZpeD0iLnNpemxlY3V0LWV4dHJhY3QtIiwgZGlyPW91dHB1dCkgYXMgdG1wOgogICAgICAgIHN0YWdlID0gUGF0aCh0bXApCiAgICAgICAgcmVwbGFjZW1lbnRzID0gW10KICAgICAgICBmb3IgY2xpcCwgbGFiZWwsIGZpbGVuYW1lLCBzdGFydCwgZW5kIGluIHJlcXVlc3RzOgogICAgICAgICAgICB0YXJnZXQgPSBvdXRwdXQgLyBmaWxlbmFtZQogICAgICAgICAgICBpZGVudGl0eSA9IHsqKnNpZ25hdHVyZSwgInVuaWZvcm0iOnVuaWZvcm0sICJzdGFydCI6IHN0YXJ0LCAiZW5kIjogZW5kfQogICAgICAgICAgICBpZiBjbGlwX2lzX2N1cnJlbnQodGFyZ2V0LCBpZGVudGl0eSk6CiAgICAgICAgICAgICAgICBwcmludChmIiAgW3NraXBdIHtsYWJlbH0gbWF0Y2hlcyB0aGlzIHJlcXVlc3QiKQogICAgICAgICAgICAgICAgYWN0dWFsX2R1cmF0aW9uID0gdmlkZW9faW5mbyh0YXJnZXQpWzBdCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBpZiB0YXJnZXQuZXhpc3RzKCk6CiAgICAgICAgICAgICAgICAgICAgcHJpbnQoZiIgIFtyZWRvXSB7bGFiZWx9IHNvdXJjZSwgdGltZXN0YW1wcyBvciBjbGlwIGNoYW5nZWQiKQogICAgICAgICAgICAgICAgcHJpbnQoZiIgIEV4dHJhY3Rpbmcge2xhYmVsfSAoe3N0YXJ0Omd94oCTe2VuZDpnfXMpIikKICAgICAgICAgICAgICAgIHJlbmRlcmVkID0gc3RhZ2UgLyBmaWxlbmFtZQogICAgICAgICAgICAgICAgY21kID0gWyJmZm1wZWciLCAiLXYiLCAiZXJyb3IiLCAiLXhlcnJvciIsICIteSIsICItc3MiLCBzdHIoc3RhcnQpLCAiLXByb3RvY29sX3doaXRlbGlzdCIsImZpbGUiLCItaSIsIHN0cihzb3VyY2UpLAogICAgICAgICAgICAgICAgICAgICAgICItdCIsIHN0cihlbmQgLSBzdGFydCksICItbWFwIiwgIjA6VjowIiwgIi1tYXAiLCAiMDphOjA/IiwgIi1jOnYiLCAibGlieDI2NCIsCiAgICAgICAgICAgICAgICAgICAgICAgIi1wcmVzZXQiLCAibWVkaXVtIiwgIi1jcmYiLCAiMTgiLCAiLXBpeF9mbXQiLCAieXV2NDIwcCIsICItciIsIHN0cihyYXRlKSwKICAgICAgICAgICAgICAgICAgICAgICAiLWM6YSIsICJhYWMiLCAiLWI6YSIsICIxOTJrIiwgc3RyKHJlbmRlcmVkKV0KICAgICAgICAgICAgICAgIGlmIHVuaWZvcm06CiAgICAgICAgICAgICAgICAgICAgZnJvbSBleHBvcnRfcGxhdGZvcm1zIGltcG9ydCBmaXQKICAgICAgICAgICAgICAgICAgICAjIE5vcm1hbGl6ZSBvbmx5IHRoZSBzZWxlY3RlZCBpbnRlcnZhbHMuIFRoZSBzb3VyY2UgYW5kIGl0cyBkaWdlc3Qgc3RheSBpbnRhY3QuCiAgICAgICAgICAgICAgICAgICAgZnJhbWVzPXJvdW5kKChlbmQtc3RhcnQpKjMwKQogICAgICAgICAgICAgICAgICAgIGNtZFstMTotMV09WyItdmYiLGZpdCgxOTIwLDEwODApKyIsZnBzPTMwLHRwYWQ9c3RvcF9tb2RlPWNsb25lOnN0b3BfZHVyYXRpb249MC4xMix0cmltPWVuZF9mcmFtZT0iK3N0cihmcmFtZXMpLAogICAgICAgICAgICAgICAgICAgICAgICAiLWFyIiwiNDgwMDAiLCItYWMiLCIyIiwiLWFmIiwiYXJlc2FtcGxlPTQ4MDAwOmFzeW5jPTE6Zmlyc3RfcHRzPTAsYXBhZCxhdHJpbT1lbmRfc2FtcGxlPSIrc3RyKGZyYW1lcyoxNjAwKV0KICAgICAgICAgICAgICAgIHJlc3VsdCA9IHN1YnByb2Nlc3MucnVuKGNtZCwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKQogICAgICAgICAgICAgICAgaWYgcmVzdWx0LnJldHVybmNvZGU6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkZGbXBlZyBmYWlsZWQgZm9yIHtsYWJlbH06IHtyZXN1bHQuc3RkZXJyWy02MDA6XX0iKQogICAgICAgICAgICAgICAgYWN0dWFsX2R1cmF0aW9uID0gdmlkZW9faW5mbyhyZW5kZXJlZClbMF0KICAgICAgICAgICAgICAgIGlmIGFicyhhY3R1YWxfZHVyYXRpb24gLSAoZW5kIC0gc3RhcnQpKSA+IGZsb2F0KDEgLyByYXRlKSArIC4wMDI6CiAgICAgICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIkNsaXAge2xhYmVsfSBlbmNvZGVkIHthY3R1YWxfZHVyYXRpb246Z31zLCByZXF1ZXN0ZWQge2VuZC1zdGFydDpnfXMiKQogICAgICAgICAgICAgICAgc2lkZWNhciA9IFBhdGgoc3RyKHJlbmRlcmVkKSArICIubWV0YS5qc29uIikKICAgICAgICAgICAgICAgIHdyaXRlX2pzb24oc2lkZWNhciwgeyoqaWRlbnRpdHksICJzb3VyY2VfbXRpbWUiOiBzdGF0LnN0X210aW1lLCAibGFiZWwiOiBsYWJlbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJjbGlwX3NoYTI1NiI6IHNoYTI1NihyZW5kZXJlZCl9KQogICAgICAgICAgICAgICAgcmVwbGFjZW1lbnRzLmV4dGVuZCgocmVuZGVyZWQsIHNpZGVjYXIpKQogICAgICAgICAgICBtYW5pZmVzdC5hcHBlbmQoeyoqY2xpcCwgImxhYmVsIjogbGFiZWwsICJzdGFydCI6IHN0YXJ0LCAiZW5kIjogZW5kLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICJwYXRoIjogZmlsZW5hbWUsICJkdXJhdGlvbiI6IGFjdHVhbF9kdXJhdGlvbn0pCiAgICAgICAgbGF0ZXN0ID0gc291cmNlLnN0YXQoKQogICAgICAgIGlmIChsYXRlc3Quc3RfZGV2LCBsYXRlc3Quc3RfaW5vLCBsYXRlc3Quc3Rfc2l6ZSwgbGF0ZXN0LnN0X210aW1lX25zLCBsYXRlc3Quc3RfY3RpbWVfbnMpICE9ICgKICAgICAgICAgICAgc3RhdC5zdF9kZXYsIHN0YXQuc3RfaW5vLCBzdGF0LnN0X3NpemUsIHN0YXQuc3RfbXRpbWVfbnMsIHN0YXQuc3RfY3RpbWVfbnMKICAgICAgICApOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCJTb3VyY2UgY2hhbmdlZCBkdXJpbmcgZXh0cmFjdGlvbi4gUnVuIGFnYWluIHdpdGggYSBzdGFibGUgc291cmNlLiIpCiAgICAgICAgbWFuaWZlc3RfcGF0aCA9IHN0YWdlIC8gImNsaXBzX21hbmlmZXN0Lmpzb24iCiAgICAgICAgd3JpdGVfanNvbihtYW5pZmVzdF9wYXRoLCBtYW5pZmVzdCkKICAgICAgICAjIEtlZXAgdGhlIHByZXZpb3VzIHNlbGVjdGlvbiBpbnRhY3Qgb24gYW4gZW5jb2RlciBlcnJvci4gUHVibGlzaCB0aGUgbWFuaWZlc3QgbGFzdC4KICAgICAgICBwdWJsaXNoKFsqcmVwbGFjZW1lbnRzLCBtYW5pZmVzdF9wYXRoXSwgb3V0cHV0LCBzdGFnZSkKICAgIHByaW50KGYiRXh0cmFjdGVkIHtsZW4obWFuaWZlc3QpfS97bGVuKHJlcXVlc3RzKX0gY2xpcHNcbk1hbmlmZXN0OiB7b3V0cHV0IC8gJ2NsaXBzX21hbmlmZXN0Lmpzb24nfSIpCgoKZGVmIG1haW4oKToKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPSJFeHRyYWN0IGNsaXBzIGZyb20gdmlkZW8iKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS11bmlmb3JtIixhY3Rpb249InN0b3JlX3RydWUiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgidmlkZW8iLCB0eXBlPVBhdGgpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJjbGlwcyIsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tb3V0cHV0LWRpciIsIHR5cGU9UGF0aCwgZGVmYXVsdD1QYXRoKCIuL2NsaXBzIikpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLXByb2plY3QtZGlyIiwgdHlwZT1QYXRoLCBkZWZhdWx0PU5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgIGhlbHA9IlNpemxlY3V0IHByb2plY3QgZGlyZWN0b3J5IGhvbGRpbmcgcHJvamVjdF9zdGF0ZS5qc29uICIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiKGRlZmF1bHQ6IGRpc2NvdmVyZWQgdXB3YXJkIGZyb20gdGhlIHZpZGVvLCBjdXQgbGlzdCAiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIm9yIG91dHB1dCBkaXIpIikKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICB0cnk6CiAgICAgICAgY2hlY2tfZHVyYXRpb25faW50YWtlKGFyZ3MucHJvamVjdF9kaXIsIGFyZ3MudmlkZW8sIGFyZ3MuY2xpcHMsIGFyZ3Mub3V0cHV0X2RpcikKICAgICAgICBhcmdzLm91dHB1dF9kaXIubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgIGRpcmVjdG9yeSA9IG9zLm9wZW4oYXJncy5vdXRwdXRfZGlyLCBvcy5PX1JET05MWSkKICAgICAgICB0cnk6CiAgICAgICAgICAgIGZjbnRsLmZsb2NrKGRpcmVjdG9yeSwgZmNudGwuTE9DS19FWCkKICAgICAgICAgICAgZXh0cmFjdChhcmdzLnZpZGVvLCBhcmdzLmNsaXBzLCBhcmdzLm91dHB1dF9kaXIsYXJncy51bmlmb3JtKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIG9zLmNsb3NlKGRpcmVjdG9yeSkKICAgIGV4Y2VwdCAoT1NFcnJvciwgVmFsdWVFcnJvciwgVHlwZUVycm9yLCBLZXlFcnJvciwgWmVyb0RpdmlzaW9uRXJyb3IpIGFzIGV4YzoKICAgICAgICBwYXJzZXIuZXhpdCgxLCBmIltFUlJPUl0ge2V4Y31cbiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Extract frame-accurate H.264 clips in the order given.
+
+Usage: extract_clips.py <input_video> <clips_json> [--output-dir ./clips]
+Accepts {"clips": [...]} or a list of {start, end, name/label, ...}.
+The manifest stores paths relative to its own directory. Existing clips
+are reused only when the source, exact range and encoded bytes still match.
+
+Intake gate: the cut stage does not proceed until the reel's length is
+on record. The project directory (via --project-dir, or discovered by
+searching upward from the video, cut list and output dir for
+project_state.json) must hold a project_state.json whose
+target_duration_s is a positive finite number and whose
+target_duration_source is "asked" or explicitly "defaulted" with owner
+evidence. Current ordered moments must have approval.
+"""
+
+import argparse
+import fcntl
+import hashlib
+import json
+import math
+import os
+from fractions import Fraction
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with open(path, "rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def video_info(path):
+    cmd = ["ffprobe", "-v", "error", "-protocol_whitelist", "file", "-select_streams", "V:0", "-show_streams",
+           "-show_format", "-of", "json", str(path)]
+    result = subprocess.run(cmd, capture_output=True, text=True)
+    if result.returncode:
+        raise ValueError(f"Cannot probe {path}: {result.stderr.strip()}")
+    data = json.loads(result.stdout)
+    if not data.get("streams"):
+        raise ValueError(f"No video stream in {path}")
+    video = data["streams"][0]
+    duration = float(video.get("duration", data["format"].get("duration", 0)))
+    rate = Fraction(video.get("r_frame_rate", "0/1"))
+    if not math.isfinite(duration) or duration <= 0 or rate <= 0:
+        raise ValueError(f"No usable video duration or frame rate in {path}")
+    return duration, rate
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+
+
+def find_project_dir(*starts):
+    """Walk upward from each start (file or directory) for project_state.json."""
+    for start in starts:
+        here = Path(start).resolve()
+        if here.is_file():
+            here = here.parent
+        for candidate in (here, *here.parents):
+            if (candidate / "project_state.json").is_file():
+                return candidate
+    return None
+
+
+def check_duration_intake(project_dir, video, clips, output_dir):
+    """Refuse to cut until the chosen length and its source are on record."""
+    if project_dir:
+        project = Path(project_dir).resolve()
+        if not (project / "project_state.json").is_file():
+            raise ValueError(
+                f"intake gate: stage 1 state missing — no project_state.json "
+                f"in --project-dir {project}; resume from stage 1 (project "
+                "state and intake) before cutting")
+    else:
+        project = find_project_dir(video, clips, output_dir, Path.cwd())
+        if project is None:
+            raise ValueError(
+                "intake gate: stage 1 state missing — no Sizlecut project "
+                "(project_state.json) found above the video, cut list or "
+                "output dir; resume from stage 1 (create the project and "
+                "record the reel length at intake) before cutting; or pass "
+                "--project-dir")
+    import production
+    production.project(project)
+    return project
+
+
+def clip_is_current(path, identity):
+    try:
+        meta = json.loads(Path(str(path) + ".meta.json").read_text(encoding="utf-8"))
+        return (isinstance(meta, dict)
+                and all(meta.get(key) == value for key, value in identity.items())
+                and path.is_file() and meta.get("clip_sha256") == sha256(path))
+    except (OSError, ValueError):
+        return False
+
+
+def read_requests(config, duration):
+    data = json.loads(config.read_text(encoding="utf-8-sig"))
+    clips = data.get("clips") if isinstance(data, dict) else data
+    if not isinstance(clips, list) or not clips:
+        raise ValueError('Supply a nonempty list or an object with a "clips" list')
+    requests = []
+    filenames = set()
+    for i, clip in enumerate(clips):
+        if not isinstance(clip, dict):
+            raise ValueError(f"Clip {i + 1} must be an object")
+        label = str(clip.get("label") or clip.get("name") or f"{i:03d}")
+        filename = "clip_" + re.sub(r"[^a-zA-Z0-9._-]", "_", label) + ".mp4"
+        # Default macOS filesystems are case-insensitive.
+        if filename.casefold() in filenames:
+            raise ValueError(f"Clip {i + 1} repeats output name {filename}")
+        filenames.add(filename.casefold())
+        start, end = float(clip["start"]), float(clip["end"])
+        if not (math.isfinite(start) and math.isfinite(end) and 0 <= start < end <= duration + 1e-6):
+            raise ValueError(f"Clip {label}: range {start}–{end} is outside the {duration:g}s video or empty")
+        requests.append((clip, label, filename, start, end))
+    return requests
+
+
+def publish(items, output, stage):
+    # All renders passed before publication. On a filesystem error midway
+    # through a batch, restore the prior files before releasing the lock.
+    backups = stage / "previous"
+    backups.mkdir()
+    updated = []
+    try:
+        for item in items:
+            target = output / item.name
+            if target.exists():
+                backup = backups / item.name
+                try:
+                    os.link(target, backup)
+                except OSError:
+                    shutil.copy2(target, backup)
+            os.replace(item, target)
+            updated.append(target)
+    except OSError:
+        for target in reversed(updated):
+            backup = backups / target.name
+            if backup.exists():
+                os.replace(backup, target)
+            else:
+                target.unlink()
+        raise
+
+
+def extract(source, config, output, uniform=False):
+    source = source.resolve(strict=True)
+    stat = source.stat()
+    duration, rate = video_info(source)
+    requests = read_requests(config, duration)
+    if uniform:rate=Fraction(30,1)
+    reserved = {source, config.resolve()}
+    targets = [output / "clips_manifest.json"]
+    for _, _, filename, _, _ in requests:
+        targets.extend((output / filename, output / (filename + ".meta.json")))
+    if any(target.resolve() in reserved for target in targets):
+        raise ValueError("Clip outputs and the manifest must differ from the source video and cut list")
+    signature = {"source": str(source), "source_size": stat.st_size,
+                 "source_mtime_ns": stat.st_mtime_ns, "source_sha256": sha256(source)}
+    print(f"Source framerate: {rate} fps")
+    manifest = []
+    with tempfile.TemporaryDirectory(prefix=".sizlecut-extract-", dir=output) as tmp:
+        stage = Path(tmp)
+        replacements = []
+        for clip, label, filename, start, end in requests:
+            target = output / filename
+            identity = {**signature, "uniform":uniform, "start": start, "end": end}
+            if clip_is_current(target, identity):
+                print(f"  [skip] {label} matches this request")
+                actual_duration = video_info(target)[0]
+            else:
+                if target.exists():
+                    print(f"  [redo] {label} source, timestamps or clip changed")
+                print(f"  Extracting {label} ({start:g}–{end:g}s)")
+                rendered = stage / filename
+                cmd = ["ffmpeg", "-v", "error", "-xerror", "-y", "-ss", str(start), "-protocol_whitelist","file","-i", str(source),
+                       "-t", str(end - start), "-map", "0:V:0", "-map", "0:a:0?", "-c:v", "libx264",
+                       "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(rate),
+                       "-c:a", "aac", "-b:a", "192k", str(rendered)]
+                if uniform:
+                    from export_platforms import fit
+                    # Normalize only the selected intervals. The source and its digest stay intact.
+                    frames=round((end-start)*30)
+                    cmd[-1:-1]=["-vf",fit(1920,1080)+",fps=30,tpad=stop_mode=clone:stop_duration=0.12,trim=end_frame="+str(frames),
+                        "-ar","48000","-ac","2","-af","aresample=48000:async=1:first_pts=0,apad,atrim=end_sample="+str(frames*1600)]
+                result = subprocess.run(cmd, capture_output=True, text=True)
+                if result.returncode:
+                    raise ValueError(f"FFmpeg failed for {label}: {result.stderr[-600:]}")
+                actual_duration = video_info(rendered)[0]
+                if abs(actual_duration - (end - start)) > float(1 / rate) + .002:
+                    raise ValueError(f"Clip {label} encoded {actual_duration:g}s, requested {end-start:g}s")
+                sidecar = Path(str(rendered) + ".meta.json")
+                write_json(sidecar, {**identity, "source_mtime": stat.st_mtime, "label": label,
+                                     "clip_sha256": sha256(rendered)})
+                replacements.extend((rendered, sidecar))
+            manifest.append({**clip, "label": label, "start": start, "end": end,
+                             "path": filename, "duration": actual_duration})
+        latest = source.stat()
+        if (latest.st_dev, latest.st_ino, latest.st_size, latest.st_mtime_ns, latest.st_ctime_ns) != (
+            stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns
+        ):
+            raise ValueError("Source changed during extraction. Run again with a stable source.")
+        manifest_path = stage / "clips_manifest.json"
+        write_json(manifest_path, manifest)
+        # Keep the previous selection intact on an encoder error. Publish the manifest last.
+        publish([*replacements, manifest_path], output, stage)
+    print(f"Extracted {len(manifest)}/{len(requests)} clips\nManifest: {output / 'clips_manifest.json'}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Extract clips from video")
+    parser.add_argument("--uniform",action="store_true")
+    parser.add_argument("video", type=Path)
+    parser.add_argument("clips", type=Path)
+    parser.add_argument("--output-dir", type=Path, default=Path("./clips"))
+    parser.add_argument("--project-dir", type=Path, default=None,
+                        help="Sizlecut project directory holding project_state.json "
+                             "(default: discovered upward from the video, cut list "
+                             "or output dir)")
+    args = parser.parse_args()
+    try:
+        check_duration_intake(args.project_dir, args.video, args.clips, args.output_dir)
+        args.output_dir.mkdir(parents=True, exist_ok=True)
+        directory = os.open(args.output_dir, os.O_RDONLY)
+        try:
+            fcntl.flock(directory, fcntl.LOCK_EX)
+            extract(args.video, args.clips, args.output_dir,args.uniform)
+        finally:
+            os.close(directory)
+    except (OSError, ValueError, TypeError, KeyError, ZeroDivisionError) as exc:
+        parser.exit(1, f"[ERROR] {exc}\n")
+
+
+if __name__ == "__main__":
+    main()
