@@ -13,20 +13,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Restore bundle icon from its base64 transport copy (diagnostics)
+      - name: Restore bundle icon from its base64 transport copy
         run: |
-          echo "b64 sha256 (expect b3c840e7e142cea2bed9b2a35feeb3908c6fbff386d5e6b2e2431e9454c23142):"
-          shasum -a 256 desktop/Sizlecut.icns.b64 || true
-          echo "b64 size and lines:"
-          wc -c desktop/Sizlecut.icns.b64 || true
-          wc -l desktop/Sizlecut.icns.b64 || true
-          echo "b64 first line:"
-          head -1 desktop/Sizlecut.icns.b64 || true
-          base64 -D -i desktop/Sizlecut.icns.b64 -o desktop/Sizlecut.icns || echo "DECODE FAILED"
-          echo "decoded size:"
-          wc -c desktop/Sizlecut.icns || true
-          echo "decoded sha256 (expect 18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b):"
-          shasum -a 256 desktop/Sizlecut.icns || true
+          set -euo pipefail
+          base64 -D -i desktop/Sizlecut.icns.b64 -o desktop/Sizlecut.icns
+          echo "18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b  desktop/Sizlecut.icns" | shasum -a 256 -c -
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
