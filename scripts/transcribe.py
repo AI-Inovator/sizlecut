@@ -10,7 +10,7 @@ def offline(event,args):
     if event=='import' and args[0].split('.')[0]=='onnxruntime':
         raise ImportError('This build excludes ONNX Runtime')
 
-def load_model():
+def load_model(*,episode=False):
     sys.addaudithook(offline)
     os.environ.update(HF_HUB_OFFLINE='1',HF_HUB_DISABLE_TELEMETRY='1',HF_HUB_DISABLE_IMPLICIT_TOKEN='1',
                       DO_NOT_TRACK='1',TOKENIZERS_PARALLELISM='false')
@@ -18,7 +18,13 @@ def load_model():
     folder=Path(os.environ.get('SIZLECUT_MODEL',Path(__file__).resolve().parents[1]/'model'))
     for name,digest in read(Path(__file__).with_name('model.json')).items():
         require(sha(folder/name)==digest,'The local speech model is incomplete')
-    return WhisperModel(str(folder.resolve()),device='cpu',compute_type='int8',local_files_only=True,
+    # Keep the original instrumental screening path separate from the speech benchmark.
+    compute='default'
+    if episode:
+        from ctranslate2 import get_supported_compute_types
+        if 'int8' in get_supported_compute_types('cpu'):
+            compute='int8'
+    return WhisperModel(str(folder.resolve()),device='cpu',compute_type=compute,local_files_only=True,
                         cpu_threads=min(6,os.cpu_count() or 2))
 
 def transcribe(model,path,progress=None):

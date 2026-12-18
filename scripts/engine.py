@@ -72,7 +72,7 @@ def transcripts(rows,root):
             title=f'Transcribing episode {i+1} of {len(rows)}'
             report(title,elapsed=0,eta=None)
             started=time.monotonic()
-            if model is None:model=transcribe.load_model()
+            if model is None:model=transcribe.load_model(episode=True)
             decoding=time.monotonic()
             last=0
             def progress(done,total):

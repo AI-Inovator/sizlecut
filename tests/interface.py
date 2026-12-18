@@ -47,6 +47,8 @@ def check(home):
             p.locator('#primary').click()
             req=p.evaluate('request')
             assert req['length']=='15.3 seconds' and req['settings']['genre']=='Auto' and req['settings']['platform']=='both'
+            send(dict(type='progress',message='Transcribing episode 1 of 2',elapsed=30,eta=120))
+            assert 'elapsed' in p.locator('#empty').inner_text() and 'left in this episode' in p.locator('#empty').inner_text()
             send(moments);click('Approve these moments')
             assert p.evaluate('request.manifest')==moments['manifest']
             send(review)
