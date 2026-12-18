@@ -243,7 +243,30 @@ def dialogue_residual(signal, dialogue):
     return result
 
 
-def bed_evidence(signal, dialogue, reference, plan, tolerance):
+def gap_levels(residual, dialogue, reference, plan, tolerance):
+    """Measure only music correlated with the selected offset, away from the cards."""
+    rate = music.MATCH_RATE
+    width, hop = round(.16*rate), round(.04*rate)
+    end = round((plan["reel_duration_s"]-plan["outro_s"])*rate)
+    start = round(plan["intro_s"]*rate)
+    samples = []
+    while start+width <= end:
+        stop = start+width
+        if np.mean(dialogue[start:stop]**2) > 10**(-42/10):
+            start += hop
+            continue
+        m = music.match_window(residual, reference, start/rate, stop/rate, radius=tolerance+.10)
+        valid = m["correlation"] >= .35 and abs(m["lag_s"]) <= tolerance
+        samples.append(dict(at_s=round(start/rate,3), db=m["matched_rms_db"] if valid else -120))
+        start = stop
+    levels = [s["db"] for s in samples]
+    median = float(np.median(levels)) if levels else -120
+    return {"pass":bool(levels and median >= -36 and min(levels) >= -42),
+            "median_dbfs":round(median,2),"required_median_dbfs":-36,"minimum_dbfs":-42,
+            "window_ms":160,"dialogue_max_dbfs":-42,"samples":samples}
+
+
+def bed_evidence(signal, dialogue, reference, plan, tolerance, require_gaps=False):
     cards = music.measure_cards(signal, reference, plan, tolerance)
     body_start, body_end = plan["intro_s"], plan["reel_duration_s"] - plan["outro_s"]
     if body_end - body_start < 0.25 or abs(len(dialogue)-len(signal))/music.MATCH_RATE > 0.15:
@@ -299,7 +322,10 @@ def bed_evidence(signal, dialogue, reference, plan, tolerance):
           and peak_check["pass"] and missed/n <= .10 and longest*step <= 1.0
           and all(m["speech_ok"] for m in body)
           and any(m["voice_db"] > -40 for m in body))
-    return {"pass":bool(ok),"cards":cards["measurements"],"body":body,"active_sections":active,"peak":peak_check,
+    gaps = gap_levels(residual, dialogue, reference, plan, tolerance) if require_gaps else None
+    if require_gaps:
+        ok = ok and gaps["pass"]
+    return {"pass":bool(ok),"speech_gaps":gaps,"cards":cards["measurements"],"body":body,"active_sections":active,"peak":peak_check,
             "missing_fraction":missed/n,"longest_missing_s":longest*step}
 
 
@@ -472,7 +498,8 @@ def verify(args, result):
     reproduced = music.measure_cards(master,reference,plan,tolerance)
     check("alignment_reproduced", reproduced["pass"] and all(al.get(k)==v for k,v in reproduced.items()),
           "current master; both independent timing windows")
-    master_body = bed_evidence(master,dialogue,reference,plan,tolerance)
+    desktop = project_state.get("mode") == "desktop"
+    master_body = bed_evidence(master,dialogue,reference,plan,tolerance,desktop)
     result["master_bed"] = master_body
     check("master_has_selected_track", master_body["pass"], "intro, dialogue body and outro")
     master_stereo = music.waveform(args.master,channels=2)
@@ -506,7 +533,7 @@ def verify(args, result):
                   (platform not in standard or standard[platform]==shape), f"{shape}, {video['codec_name']}/{audio['codec_name']}")
             match, detail = audio_matches_master(music.waveform(path,channels=2), master_stereo)
             check(f"decoded_master_match:{label}",match,detail)
-            bed = rec["bed"] = bed_evidence(music.waveform(path), dialogue, reference, plan, tolerance)
+            bed = rec["bed"] = bed_evidence(music.waveform(path), dialogue, reference, plan, tolerance,desktop)
             check(f"selected_track_in_export:{label}",bed["pass"],"selected waveform on both cards and through dialogue")
         except (OSError, ValueError, TypeError, KeyError, subprocess.SubprocessError) as exc:
             check(f"export:{label}",False,exc)

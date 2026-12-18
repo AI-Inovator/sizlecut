@@ -57,6 +57,15 @@ def inspect(files):
     punch=base['punch'][:155]
     require(err(punch,zoom[:155])<err(punch,source[:155]),'zoom absent from sampled picture')
     voice=waveform('work/pre.mp4')
+    import verify_music as gate
+    import analyze_music as analysis
+    plan=read('MUSIC_PLAN.json')
+    reference=waveform(plan['track'],start=plan['music_start_s'],duration=plan['reel_duration_s'])
+    def check_gaps(audio):
+        levels=gate.gap_levels(gate.dialogue_residual(audio,voice),voice,reference,plan,analysis.MAX_TIMING_ERROR)
+        require(levels['pass'],'Music and dialogue failed the pause check')
+        return f"{len(levels['samples'])} pauses, median {levels['median_dbfs']} dBFS (need -36, each at least -42)"
+    master_gaps=check_gaps(waveform('work/master.mp4'))
     out={}
     for key,file in files.items():
         vertical=key=='instagram-reels'
@@ -82,6 +91,7 @@ def inspect(files):
             if name=='punch':comments[name]+=', closer to centered crop than original'
         comments['boundaries']=', '.join(comments.pop(k) for k in list(comments) if k.startswith('cut')) or 'Single shot between cards'
         mix=waveform(file)
+        comments['music']=f'Master {master_gaps}. Export {check_gaps(mix)}.'
         n=min(len(voice),len(mix))
         x,y=voice[:n],mix[:n]
         corr=float(np.dot(x,y)/max(1e-12,np.linalg.norm(x)*np.linalg.norm(y)))

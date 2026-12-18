@@ -87,7 +87,7 @@ def ride_music(pcm,video,plan,start,count,boost,bed_volume):
         speech=rms(voice[round(a*rate):round(b*rate)])*boost*.5
         raw=rms(samples[round(a*SAMPLE_RATE):round(b*SAMPLE_RATE)].mean(axis=1))
         # Aim 12 dB under dialogue, retaining a quiet bed during pauses.
-        target=min(.072,max(.0062,speech*.25))
+        target=min(.072,max(.024,speech*.28))
         gains.append(min(3.2,max(.025,2*target/(max(raw,.0001)*bed_volume))))
     # Bounded attack/release. Straddle each transition on the louder side to
     # keep short hesitations intelligible and avoid sample discontinuities.
@@ -224,7 +224,8 @@ def mix_audio(video_path, music_path, output_path,
             prod.require(alignment["pass"], "alignment failed. Check both cards and re-plan")
             ref = analysis.waveform(music_path,start=music_start,duration=plan["reel_duration_s"])
             bed = gate.bed_evidence(analysis.waveform(staged),analysis.waveform(video_path),
-                                    ref,plan,analysis.MAX_TIMING_ERROR)
+                                    ref,plan,analysis.MAX_TIMING_ERROR,
+                                    prod.read(p/"project_state.json").get("mode")=="desktop")
             if not bed["pass"]:
                 prod.write(output.parent/"mix-diagnostic.json",bed)
             prod.require(bed["pass"], "check music level, speech, peak and coverage. "

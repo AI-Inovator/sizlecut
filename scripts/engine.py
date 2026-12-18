@@ -222,8 +222,17 @@ def select_music(edit,model,root,state):
             if chosen and not state.get('own_audio') and len(used)>=8 and sum(bool(x['completed']) for x in attempts)>=2:break
         if chosen and not state.get('own_audio') and len(used)>=8 and sum(bool(x['completed']) for x in attempts)>=2:break
     if not chosen:
-        write('MUSIC_STATUS.json',dict(state='BLOCKED',reason='No verified music for this cut',attempts=attempts,rejected=rejected))
-        raise ValueError('No verified music for this cut')
+        count=sum(a['completed'] for a in attempts)
+        if not count:
+            why='No music site returned a track with usable permission. Check your connection and choose Resume to retry.'
+            if all(a['reason']=='session incomplete' for a in attempts if a['source'] in verify.usable_catalog()):
+                why='The music browser could not finish checking any sites. Choose Resume to retry.'
+        elif all('no track evidence for style' in r['reason'] for r in rejected):
+            why=f"No verified track matched {prefs.get('genre')}. Try Auto to search other styles."
+        else:
+            why=f'None of {count} recordings passed the rights, sound and timing checks. Try Auto or choose Resume to search again.'
+        write('MUSIC_STATUS.json',dict(state='BLOCKED',reason=why,attempts=attempts,rejected=rejected))
+        raise ValueError('No verified music for this cut. '+why)
     chosen.sort(key=lambda x:(x[1]['sha256']!=state.get('own_audio'),x[0]))
     for _,item,path,a,plan in chosen[1:]:
         rejected.append(dict(source=item['source'],title=item['title'],reason='weaker timing or tempo fit'))
@@ -321,7 +330,7 @@ def deliver(p):
             run('export_platforms','work/master.mp4',key,'--candidates')
         files[key]=file
     report('Inspecting both versions')
-    key=prod.fingerprints(files.values())
+    key=prod.fingerprints([*files.values(),HERE/'inspection.py'])
     if not current('work/inspection.stamp',key,['INSPECTION.json']):
         write('notes.json',inspect(files))
         run('production','inspect','--notes','notes.json',*[v for f in files.values() for v in ('--export',f)])
@@ -703,9 +712,9 @@ def main():
             print(json.dumps(dict(type='length',message='There is not enough distinct, complete speech for that length. Choose a different length or keep the current proposal.')),flush=True)
             return 0
         if 'disk space' in str(exc):msg='There is too little space for both videos.'
-        if 'No verified music' in str(exc):msg='INCOMPLETE PRODUCTION — MUSIC REQUIREMENT NOT MET. No eligible recording passed all checks. A new catalog search is needed.'
+        if 'No verified music' in str(exc):msg='INCOMPLETE PRODUCTION — MUSIC REQUIREMENT NOT MET. ' + str(exc)
         if 'No valid placement' in str(exc):msg='INCOMPLETE PRODUCTION — MUSIC REQUIREMENT NOT MET. The approved track cannot meet that placement. It has been kept.'
-        if 'Music and dialogue' in str(exc):msg='INCOMPLETE PRODUCTION — MUSIC REQUIREMENT NOT MET. The mix failed its speech or music checks. The next attempt will remix it.'
+        if 'Music and dialogue' in str(exc):msg='INCOMPLETE PRODUCTION — MUSIC REQUIREMENT NOT MET. We could not confirm clear speech and audible music in the pauses. Resume to remix. No video was released.'
         if ('music' in STAGE.lower() or 'catalog' in STAGE.lower() or 'production' in str(exc).lower()) and not msg.startswith('INCOMPLETE'):
             msg='INCOMPLETE PRODUCTION — MUSIC REQUIREMENT NOT MET. '+STAGE+' stopped. The next pass will check the saved selection and retry the affected stage.'
         if STAGE.startswith('Checking episode'):msg='An episode could not be read with both picture and sound.'

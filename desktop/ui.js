@@ -116,13 +116,13 @@ function ratios(){
 }
 function loadMonitor(showSource=false){
  playingSource=showSource;sequence=hasEdit()&&!showSource;video.pause();audio.pause();
- $('monitor').textContent=showSource?'Source monitor':'Program monitor';
+ $('monitor').textContent=showSource||(!finished()&&!sequence)?'Original episode · no added music':sequence?'Moments · music added after approval':'Checked reel · music included';
  ratios();$('empty').hidden=true;total=0;head=0;
  if(finished()&&!showSource){
    total=data.duration;video.src=data.videos[ratio==='youtube'?'youtube-1080':'instagram-reels'].url;
    if(data.song)audio.src=data.song;
  }else if(sequence){total=work.at(-1).at+work.at(-1).duration+3;}
- else if(pool.length){video.src=pool[source].url;total=pool[source].duration;}
+ else if(pool.length&&!['blocked','length'].includes(data.type)){video.src=pool[source].url;total=pool[source].duration;}
  else if(data.type==='blocked'||data.type==='length')showEmpty('Reel paused',data.message,button('Resume',()=>act('resume'),'primary'));
  else showEmpty('Make a highlight reel','Choose your episodes, set a length and review the moments. Sizlecut handles the rest.',button('Choose episodes',pick,'primary'));
  $('seek').max=total||1;
@@ -278,11 +278,11 @@ function songControls(){
  b.append(musicStyle(),select('Direction',directions,settings.direction,v=>{settings.direction=v;change('music');}));
  if(reviewing())b.append(el('small','','Tempo'),group({slower:'Slower',same:'Just right',faster:'Faster'},draft.tempo,k=>{draft.tempo=k;if(k!=='same')change('music');}));
  b.append(el('p','','Auto matches the pace of your episodes. A style choice limits the search to that sound.'));
- const own=button(localName?'Remove · '+localName:'＋ Add your own track',async()=>{
+ const own=button(localName?'Remove · '+localName:'＋ Match a song on this Mac',async()=>{
    if(localName){await api.audio(true);localName='';}
    else {const name=await api.audio(false);if(!name)return;localName=name;}
    change('music');inspector();
- });b.append(own,el('p','','Optional. Only a matching, verified catalog recording can be used. Otherwise we pick a cleared alternative.'));
+ });b.append(own,el('p','','Optional. We look for the exact song in the approved catalog. If it is unavailable, we try another verified song.'));
  if(reviewing()){
    const s=section('Music timing');
    s.append(select('Peak',{'':'Choose automatically',earlier:'Earlier',later:'Later'},draft.move||'',v=>{draft.move=v;change('music_clipping_placement');}));
@@ -345,6 +345,7 @@ function inspector(){
   if(!finished()&&data.type!=='blocked')durationControls();
   if(finished())evidence();
   if(hasEdit())section('').append(button('Review moments',()=>switchTab('Moments')));
+  if(data.type==='blocked')section('Why the reel paused').append(el('p','',data.message));
   if(data.relax)section('Music search').append(button('Try Auto instead',()=>act('relax')));
  }else if(tab==='Moments')moments();
  else if(tab==='Captions')capControls();
