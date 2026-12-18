@@ -340,6 +340,17 @@ def deliver(p):
     report('Verifying the full picture, speech and music')
     run('export_platforms','work/master.mp4','--deliver')
 
+def editable(source,delivery=None):
+    directory,package,verified=review.current(source)
+    _,state,_,last=review.snapshot(source,directory,package,verified)
+    require(last['status'] in ('prepared','awaiting_answers','complete'),'pending changes')
+    if delivery is not None:require(package['delivery_id']==delivery,'stale original')
+    if last['status']=='complete':
+        accepted=read(source/'ACCEPTED.json')
+        require(accepted==dict(state=sha(source/'project_state.json'),delivery_id=package['delivery_id']),'prior version changed')
+        run('review','check','--project-dir',source)
+    return state
+
 def fresh(root,paths,payload):
     # No job is allocated until a real length response arrives.
     text=payload['length']
@@ -351,7 +362,8 @@ def fresh(root,paths,payload):
     family=root/'Runs'/identity
     family.mkdir(exist_ok=True)
     versions=sorted(family.glob('v[0-9]*'),key=lambda v:int(v.name[1:]))
-    if versions and not (versions[-1]/'ACCEPTED.json').exists():
+    if versions and not (versions[-1]/'ACCEPTED.json').exists() and not (
+            payload.get('kind')=='copy' and (versions[-1]/'READY.json').is_file()):
         p=versions[-1]
         write(root/'active.json',dict(path=str(p)))
         return p
@@ -360,14 +372,15 @@ def fresh(root,paths,payload):
     require(kind in ('variation','copy','again'),'bad version')
     if kind!='variation':
         require(type(origin)==int and 1<=origin<=len(versions),'unknown original')
-        run('review','check','--project-dir',family/f'v{origin}')
+        if kind=='copy':editable(family/f'v{origin}',payload.get('delivery_id'))
+        else:run('review','check','--project-dir',family/f'v{origin}')
     dashboard.apply(dict(music_preferences={},caption_preferences={}),payload.get('settings',{}))
     p=family/f'v{len(versions)+1}'
     p.mkdir()
     for d in ('work','exports','clips'): (p/d).mkdir()
     write(p/'request.json',dict(paths=paths,length=text,seconds=seconds,theme=payload.get('theme',''),
          style=payload.get('style',''),settings=payload.get('settings',{}),folder=payload.get('folder',''),
-         origin=origin,kind=kind,replaceSong=payload.get('replaceSong',False),identity=identity,version=len(versions)+1))
+         origin=origin,delivery_id=payload.get('delivery_id'),kind=kind,replaceSong=payload.get('replaceSong',False),identity=identity,version=len(versions)+1))
     write(root/'active.json',dict(path=str(p)))
     return p
 
@@ -400,7 +413,12 @@ def prepare(root,p):
         scope=prod.digest(album.casefold() if album else (show.casefold() if show!='Episode highlights' else
                         sorted({str(Path(r['path']).parent) for r in rows})))
         prefs=root/'Preferences'/scope
-        if prefs.exists():state.update(read(prefs))
+        if req.get('kind')=='copy':
+            original=editable(p.parent/f"v{req['origin']}",req.get('delivery_id'))
+            for k in ('music_preferences','caption_preferences','platform','title','tagline','outro','zoom','treatment'):
+                if k in original:state[k]=original[k]
+            for k in ('relative_tempo','placement'):state['music_preferences'].pop(k,None)
+        elif prefs.exists():state.update(read(prefs))
         elif req['version']>1:
             previous=read(p.parent/f"v{req['version']-1}"/'project_state.json')
             for k in ('music_preferences','caption_preferences'):state[k]=previous[k]
@@ -425,9 +443,12 @@ def prepare(root,p):
         used=[]
         for version in range(1,req['version']):
             earlier=p.parent/f'v{version}'
-            accepted=read(earlier/'ACCEPTED.json')
-            require(sha(earlier/'project_state.json')==accepted['state'],'prior version changed')
-            old=read(earlier/'project_state.json')
+            if (earlier/'ACCEPTED.json').exists():
+                accepted=read(earlier/'ACCEPTED.json')
+                require(sha(earlier/'project_state.json')==accepted['state'],'prior version changed')
+                old=read(earlier/'project_state.json')
+            else:
+                old=editable(earlier)
             if req.get('kind','variation')=='variation' or req.get('replaceSong'):
                 mp['excluded_tracks'].extend(x['track_sha256'] for x in read(earlier/'REVIEW.json')['rounds'])
             mapping={x['sha256']:x['path'] for x in rows}
@@ -489,8 +510,18 @@ def propose(state,rows,opts):
             state['theme']=opts.get('note','')
         if request.get('kind')=='copy' and not changed and opts.get('action')!='length' and 'proposal' not in state:
             source=Path.cwd().parent/f"v{request['origin']}"
-            prod.project(source)
+            old=editable(source,request.get('delivery_id'))
             edit=read(source/'edit_manifest.json')
+            if any('trimLeft' not in c for c in edit['picked']):
+                # Re-evaluate legacy cuts against actual pauses, keeping the old version intact.
+                edit=editor.choose(rows,state['target_duration_s'])
+                state['rebuilt']=True
+            elif old['caption_preferences'].get('density')==state['caption_preferences'].get('density'):
+                prior=source/'work'/old['caption_file']
+                dst=Path('work')/state['caption_file']
+                shutil.copy2(prior,dst)
+                checkpoint(str(dst)+'.receipt.json',[sha(source/'edit_manifest.json'),state['caption_file']],[dst])
+                state['caption_deletions']=old.get('caption_deletions',[])
             require(all(c['source'] in {r['path'] for r in rows} for c in edit['clips']),'source moved')
             require(abs(5+edit['body_frames']/30-state['target_duration_s'])<=min(5,state['target_duration_s']*.05),'copy duration differs')
         else:edit=editor.choose(rows,state['target_duration_s'],state['excluded'],state['theme'],keep)
@@ -504,7 +535,7 @@ def propose(state,rows,opts):
         write('project_state.json',state)
         run('production','approve','--owner-turn',opts['turn'])
         return
-    return dict(type='moments',**dashboard.view(state,edit))
+    return dict(type='moments',rebuilt=state.get('rebuilt',False),**dashboard.view(state,edit))
 
 def produce(root,p,state):
     edit=read('edit_manifest.json')
@@ -575,7 +606,7 @@ def review_screen(p,root,opts):
         if opts.get('action')=='done':
             (root/'active.json').unlink()
             return dict(type='home')
-        return dict(type='accepted',directory=str(directory),round=package['round'],**dashboard.details(state,package,verified))
+        return dict(type='accepted',directory=str(directory),delivery_id=ident,round=package['round'],**dashboard.details(state,package,verified))
     if opts.get('action')=='answer' and last['status'] in ('prepared','awaiting_answers'):
         require(opts.get('delivery_id')==ident and opts.get('round')==package['round'],'stale review')
         answers=review.validate_answers(opts['answers'])
@@ -633,8 +664,13 @@ def process(root,opts):
     if opts.get('action')=='start':
         if active.exists():
             old=Path(read(active)['path'])
-            require((old/'ACCEPTED.json').exists(),'resume unfinished work')
-            run('review','check','--project-dir',old)
+            if opts.get('kind')=='copy':
+                require(old==root/'Runs'/prod.digest(sorted({sha(f) for f in opts['episodes']}))/f"v{opts['origin']}",'different project')
+                if not (old/'ACCEPTED.json').exists():require(opts.get('delivery_id'),'select current review')
+                editable(old,opts.get('delivery_id'))
+            else:
+                require((old/'ACCEPTED.json').exists(),'resume unfinished work')
+                run('review','check','--project-dir',old)
         p=fresh(root,opts['episodes'],opts)
     elif not active.exists():return dict(type='home')
     else:p=Path(read(active)['path'])

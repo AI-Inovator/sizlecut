@@ -69,6 +69,7 @@ function receive(e){
  const next=pendingAction;pendingAction='';
  if(hasEdit()&&next==='customize')custom=true;
  draw();
+ if(hasEdit()&&next==='customize')notify(e.rebuilt?'Older cut points were checked again. Review the new selection before approving.':'Change moments here, length under Reel, or the song under Music.');
  if(next==='play'&&finished())play();
  if(next==='open'&&finished())openFile();
  if(next==='variation'&&finished())variation();
@@ -314,6 +315,7 @@ function evidence(){
  b.append(d);
 }
 function reviewControls(){
+ section('Make changes').append(button('Edit this reel',copy,'primary'),el('p','','Keep this version and edit a copy. Change moments, length or music, then approve to render again.'));
  evidence();
  if(ready()){section('Review complete').append(el('p','','This reel is saved. Make another version or customize a copy.'));return;}
  data.questions.forEach(([k,q],i)=>{
@@ -373,7 +375,7 @@ function commit(){
   else if(Object.values(answers).every(Boolean))b.append(button('Happy with everything',()=>sendReview('Happy with everything'),'primary'));
   else b.append(button('Decide for me',()=>sendReview('Decide for me')),button('Apply my changes',()=>sendReview('Apply my changes'),'primary'));
  }else if(ready()){
-   b.append(button('Customize a copy · '+mm(data.target),copy,'primary'));
+   b.append(button('Edit this reel · '+mm(data.target),copy,'primary'));
  }else if(hasEdit()&&!draft.length){
    const approve=button('Approve these moments',()=>act('approve',{turn:'Approve these moments',manifest:data.manifest,settings}),'primary');
    approve.disabled=draft.swap.size>0;b.append(approve);
@@ -394,11 +396,11 @@ function version(kind){
  draft.kind=kind;draft.origin=origin;notify('Choose the length for this version.');
 }
 function copy(){
- if(!ready())return;
+ if(!finished())return;
  const length=data.target+' seconds';
  const b=$('commit');b.replaceChildren(button('Keep '+length,()=>{
    pendingAction='customize';
-   act('start',{kind:'copy',origin:data.version,length,settings,replaceSong:!!changes.music});
+   act('start',{kind:'copy',origin:data.version,delivery_id:data.delivery_id,length,settings,replaceSong:!!changes.music});
  },'primary'),button('Cancel',commit));
  notify('Confirm the length for the editable copy. You can trim it before approval.');
 }
@@ -408,8 +410,7 @@ function actions(){
   a.append(button(reviewing()?'Review reel':'Open file',()=>reviewing()?switchTab('Review'):openFile(),'accent'),
      button('Different variation',variation,'primary'),button('Customize it myself',()=>{
       custom=true;
-      if(ready()){switchTab('Moments');copy();return;}
-      switchTab('Captions');notify('Adjust this review here. Finish review to trim a separate copy.');
+      copy();
      }));
   if(ready())a.append(button('Run it again',()=>version('again')));
   if(reviewing())a.append(button('Run it again',()=>{change('overall');switchTab('Review');notify('Overall marked for change. Answer the remaining questions.');}));

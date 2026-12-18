@@ -72,8 +72,17 @@ def test(home):
             assert result['manifest']!=old and result==call('resume') and not (p2/'MOMENTS.json').exists()
             blocked(lambda:call('approve',manifest=old,turn='Approve these moments'))
         assert len(result['clips'])==1 and load(p2/'INTAKE.json')['target_duration_s']==d
+        before=prod.fingerprints([p/'project_state.json',p/'REVIEW.json',p/'MUSIC_VERIFICATION.json'])
+        rendered=call('approve',manifest=result['manifest'],turn='Approve these moments',settings={'genre':'Auto'})
+        assert rendered['type']=='review' and rendered['version']==2
+        checked_reel(rendered)
+        prod.unchanged(before)
+        blocked(lambda:call('start',kind='copy',origin=2,episodes=[str(src)],length=str(d)+' seconds',delivery_id='stale'))
         print('PASS authorized copy, different music, reorder, trim, drop, revised duration and stale approval rejection')
         assert len(panel.library(root))==2
+        draft=call('start',kind='copy',origin=2,episodes=[str(src)],length=str(d)+' seconds',delivery_id=rendered['delivery_id'])
+        assert draft['type']=='moments' and draft['version']==3 and draft['clips']==rendered['clips']
+        assert not (p2/'ACCEPTED.json').exists()
         for style in panel.FAMILY:
             a=dict(caption_preferences={},music_preferences={})
             panel.apply(a,{'genre':style})
