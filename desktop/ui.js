@@ -49,12 +49,24 @@ async function pick(){
  }catch{receive({type:'home'});notify('Could not read that selection. Choose episodes with picture and sound.');}
 }
 $('choose').onclick=pick;$('new').onclick=()=>act('new');
+let speechTimer;
 function receive(e){
+ clearInterval(speechTimer);
  if(e.library)library=e.library;
  busy=e.type==='progress';
  for(const id of ['controls','commit','actions','tools','pool','tabs','tracks','ratios'])$(id).inert=busy;
  if(busy){
    video.pause();audio.pause();$('new').disabled=true;$('choose').disabled=true;
+   if(Number.isFinite(e.elapsed)){
+     $('status').textContent='Transcribing';
+     const since=performance.now();
+     const update=()=>{
+       const seconds=Math.floor((performance.now()-since)/1000);
+       const eta=e.eta==null?'Estimating time…':e.eta<=seconds?'Updating estimate…':'About '+mm(e.eta-seconds)+' left in this episode';
+       showEmpty(e.message,mm(e.elapsed+seconds)+' elapsed · '+eta);
+     };
+     update();speechTimer=setInterval(update,1000);return;
+   }
    $('status').textContent='Building';showEmpty(e.message,e.music||'Your project stays on this Mac.');return;
  }
  for(const v of [video,audio]){v.pause();v.removeAttribute('src');v.load();}

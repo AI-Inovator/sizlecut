@@ -4,7 +4,8 @@ from regression import *
 import engine, contextlib, review as review_module
 from unittest.mock import patch
 
-def speech(model,path):
+def speech(model,path,progress=None):
+    if progress:progress(12,24)
     phrases=['Nobody realized the mountain village had hidden an entire railway station underground.',
              'Every bright summer morning the children collected shells along the quiet beach.',
              'Our biggest discovery changed how scientists understood the ancient bronze tools.',

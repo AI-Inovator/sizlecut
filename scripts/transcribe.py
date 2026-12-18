@@ -18,10 +18,10 @@ def load_model():
     folder=Path(os.environ.get('SIZLECUT_MODEL',Path(__file__).resolve().parents[1]/'model'))
     for name,digest in read(Path(__file__).with_name('model.json')).items():
         require(sha(folder/name)==digest,'The local speech model is incomplete')
-    return WhisperModel(str(folder.resolve()),device='cpu',compute_type='default',local_files_only=True,
+    return WhisperModel(str(folder.resolve()),device='cpu',compute_type='int8',local_files_only=True,
                         cpu_threads=min(6,os.cpu_count() or 2))
 
-def transcribe(model,path):
+def transcribe(model,path,progress=None):
     # Decode only a local container. Never let a playlist start a network request.
     pcm=subprocess.run(['ffmpeg','-v','error','-nostdin','-xerror','-protocol_whitelist','file',
          '-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg','-i',str(path),
@@ -33,6 +33,7 @@ def transcribe(model,path):
                                 language=None,vad_filter=False)
     segments=[]
     for s in parts:
+        if progress:progress(s.end,len(audio)/16000)
         words=[dict(start=w.start,end=w.end,word=w.word,probability=w.probability) for w in s.words or []]
         if words:
             segments.append(dict(start=s.start,end=s.end,text=s.text,words=words,no_speech_prob=s.no_speech_prob))

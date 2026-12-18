@@ -14,7 +14,7 @@ from rights import assess,license_text
 HERE=Path(__file__).resolve().parent
 STAGE='Checking the app'
 FORMATS={'.mp4','.mov','.m4v','.mkv','.avi','.webm','.mxf','.mpg','.mpeg'}
-def report(stage):
+def report(stage,**details):
     global STAGE
     STAGE=stage
     try:phase=read("MUSIC_STATUS.json")["state"]
@@ -23,7 +23,7 @@ def report(stage):
            "BLOCKED":"No music has cleared the checks.","SELECTED":"Music selected. Timing and mix checks pending.",
            "MIX_FAILED":"Music mix requires another check.","MIXED_UNVERIFIED":"Music mixed. Verifying both videos.",
            "VERIFIED":"Music verified for the last checked pair."}.get(phase,"Music verification pending.")
-    print(json.dumps(dict(type='progress',message=stage,music=label)),flush=True)
+    print(json.dumps(dict(type='progress',message=stage,music=label,**details)),flush=True)
 
 def run(script,*args,timeout=5400):
     cmd=[sys.executable,'-B',str(HERE/(script+'.py')),*map(str,args)]
@@ -69,8 +69,20 @@ def transcripts(rows,root):
             result=read(saved)
             require(result['segments'],'missing transcript')
         except (OSError,KeyError,ValueError):
+            title=f'Transcribing episode {i+1} of {len(rows)}'
+            report(title,elapsed=0,eta=None)
+            started=time.monotonic()
             if model is None:model=transcribe.load_model()
-            result=transcribe.transcribe(model,Path(row['path']))
+            decoding=time.monotonic()
+            last=0
+            def progress(done,total):
+                nonlocal last
+                if done<last+5:return
+                last=done
+                now=time.monotonic()
+                eta=max(0,total-done)*(now-decoding)/done
+                report(title,elapsed=int(now-started),eta=round(eta))
+            result=transcribe.transcribe(model,Path(row['path']),progress=progress)
             require(row['sha256']==sha(row['path']),'source changed')
             transcribe.save_results(result,cache)
             write(cache/'receipt.json',dict(episode=row['sha256'],transcript=sha(saved)))
