@@ -100,10 +100,15 @@ jobs:
           print('PASS packaged offline transcription and progress')
           PY
           /usr/bin/codesign --verify --deep --strict dist/Sizlecut.app
-      - name: Verify temporary ZIP and record size and digest without uploading
+      - name: Verify temporary ZIP and record size and digest
         run: |
           set -euo pipefail
           z="$RUNNER_TEMP/Sizlecut-Fix-Round-arm64.zip"
           python3 -B tools/archive.py dist/Sizlecut.app "$z"
           echo "ZIP_BYTES=$(stat -f %z "$z")"
           shasum -a 256 "$z"
+      - uses: actions/upload-artifact@v7
+        with:
+          path: ${{ runner.temp }}/Sizlecut-Fix-Round-arm64.zip
+          archive: false
+          if-no-files-found: error
