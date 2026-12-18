@@ -46,3 +46,27 @@ def controls():
     assert editor.layout([c,c])[1]==177 and editor.layout([dict(c,tail=.02),c])[2]==[1]
     print('PASS silence handles and clean spoken join')
 if __name__=='__main__':grants();controls()
+
+def boundaries():
+    from workflow import fixture,speech
+    from unittest.mock import patch
+    with tempfile.TemporaryDirectory() as d:
+        root,src=fixture(Path(d))
+        entry=dict(path=str(src),transcript=root/'words.json',duration=24)
+        transcript=speech(None,src)
+        save(entry['transcript'],transcript)
+        clips=editor.candidates(entry)
+        assert len(clips)==4
+        for clip in clips:
+            s=next(s for s in transcript['segments'] if s['text']==clip['quote'])
+            assert clip['lo']/30+.1<s['start'] and clip['hi']/30-.1>s['end']
+            print('CUT',clip['lo']/30,clip['hi']/30,s['start'],s['end'],s['text'])
+        with patch.object(editor,'pauses',return_value=[]):
+            assert not editor.candidates(entry)
+        transcript['segments'][0]['words'][-1]['word']='because'
+        transcript['segments'][2]['words'][-1]['word']='Dr.'
+        save(entry['transcript'],transcript)
+        assert not editor.candidates(entry)
+        print('PASS no arbitrary gap, abbreviation or speech-only boundary accepted')
+
+if __name__=='__main__':boundaries()

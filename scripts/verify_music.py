@@ -255,7 +255,9 @@ def gap_levels(residual, dialogue, reference, plan, tolerance):
         if np.mean(dialogue[start:stop]**2) > 10**(-42/10):
             start += hop
             continue
-        m = music.match_window(residual, reference, start/rate, stop/rate, radius=tolerance+.10)
+        # Short tonal pauses can repeat. Only match near the planned sample,
+        # leaving the independent wide alignment and coverage scans intact.
+        m = music.match_window(residual, reference, start/rate, stop/rate, radius=min(tolerance,.01))
         valid = m["correlation"] >= .35 and abs(m["lag_s"]) <= tolerance
         samples.append(dict(at_s=round(start/rate,3), db=m["matched_rms_db"] if valid else -120))
         start = stop

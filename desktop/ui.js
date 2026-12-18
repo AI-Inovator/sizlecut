@@ -440,12 +440,14 @@ function edit(op,n=0){
    [seq[i],seq[j]]=[seq[j],seq[i]];
  }else{
    if(!Number.isInteger(n)||n<1||Math.round(work[i].duration*30)-n<45)return notify('Keep at least 1.5 seconds of this moment.');
+   const safe=work[i][op==='left'?'trimLeft':'trimRight']||0;
+   if(n>safe)return notify(safe?'Trim up to '+safe+' frames here to keep the whole thought.':'No spare pause here. You can replace or drop this moment.');
    seq[i][op]=n;
  }
  let frames=150;
  for(const [j,x] of seq.entries()){
    const c=work[x.id];frames+=Math.round(c.duration*30)-x.left-x.right;
-   if(j&&!x.left&&!seq[j-1].right&&c.fadeIn&&work[seq[j-1].id].fadeOut)frames-=3;
+   if(j&&c.fadeIn&&work[seq[j-1].id].fadeOut)frames-=3;
  }
  const length=+(frames/30).toFixed(3)+' seconds';
  $('commit').replaceChildren(button('Use '+length,()=>{
@@ -457,7 +459,7 @@ function tools(){
  const t=$('tools');t.replaceChildren();
  if(!data.clips||playingSource)return;
  if(hasEdit()&&custom){
-   const amount=el('input');amount.type='number';amount.min='1';amount.step=1;amount.value='3';amount.title='Frames to trim';amount.setAttribute('aria-label',amount.title);
+   const amount=el('input');amount.type='number';amount.min='1';amount.step=1;amount.value='1';amount.title='Frames to trim';amount.setAttribute('aria-label',amount.title);
    t.append(button('←',()=>edit('up'),'','Move earlier'),button('→',()=>edit('down'),'','Move later'),
    button('Trim start',()=>edit('left',+amount.value)),amount,button('Trim end',()=>edit('right',+amount.value)),button('Drop',()=>edit('drop')),el('small','','frames · length follows edit'));
  }else if(ready())t.append(button('Edit a copy · '+mm(data.target),copy));

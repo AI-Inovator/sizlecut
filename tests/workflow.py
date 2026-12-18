@@ -49,7 +49,7 @@ def fixture(home):
     if not src.exists():
         subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','testsrc2=size=384x216:rate=10:duration=24',
           "-i",narration(home/"voice.wav"),
-          '-af','aresample=48000,volume=0.65,aloop=loop=-1:size=300000','-t','24','-ac','2','-metadata','show=Travel',str(src)],check=True)
+          '-af', "aresample=48000,volume=0.65,aloop=loop=-1:size=300000,volume='between(mod(t,6),0.31,5.15)':eval=frame",'-t','24','-ac','2','-metadata','show=Travel',str(src)],check=True)
         subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','color=c=purple:size=128x128','-frames:v','1',str(home/'logo.png')],check=True)
     return root,src
 

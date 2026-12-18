@@ -76,10 +76,10 @@ def recut(edit,changes):
         a,b=op.get('left',0),op.get('right',0)
         require(all(type(t)==int and t>=0 for t in (a,b)) and c['hi']-c['lo']-a-b>=45,'trim too far')
         if a or b:
+            require(a<=c.get('trimLeft',0) and b<=c.get('trimRight',0),'trim would cut speech or a fade')
             c['lo']+=a;c['hi']-=b
-            words=[w for seg in read(c['transcript'])['segments'] for w in seg['words'] if w['end']>c['lo']/30 and w['start']<c['hi']/30]
-            require(words,'no words left')
-            c.update(quote=' '.join(w['word'].strip() for w in words),why='Your trim',lead=0 if a else c['lead'],tail=0 if b else c['tail'])
+            c.update(lead=c['lead']-a/30,tail=c['tail']-b/30,why='Trimmed pause',
+                     trimLeft=c['trimLeft']-a,trimRight=c['trimRight']-b)
         picked.append(c)
     clips,frames,clean=editor.layout(picked,manual=True)
     return dict(edit,clips=clips,picked=picked,body_frames=frames,clean=clean)
@@ -88,6 +88,7 @@ def view(state,edit):
         manifest=sha('edit_manifest.json'),requested=bool(state.get('own_audio')),
         clips=[dict(episode=Path(c['source']).name,media=next(i for i,r in enumerate(state['episodes']) if r['path']==c['source']),
                start=c['start'],duration=c['end']-c['start'],at=2+c['timeline_start'],quote=c['quote'],why=c['why'],
+               trimLeft=x.get('trimLeft',0),trimRight=x.get('trimRight',0),
                fadeIn=x['lead']>=3.35/30,fadeOut=x['tail']>=3.35/30) for c,x in zip(edit['clips'],ordered(edit))])
 def details(state,package,verified):
     from make_captions import read_reviewed_srt

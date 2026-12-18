@@ -23,14 +23,43 @@ def inventory_title(entries):
 def tokens(t):
     return set(re.findall(r"[a-z']{4,}",t.lower()))-set('that there this what just have when which they like would more been about from some really then know your very with into could going were think right want'.split())
 
+def pauses(path):
+    """Decode once. Use real gaps in the audio, independent of ASR punctuation."""
+    import subprocess
+    result=subprocess.run(['ffmpeg','-nostdin','-nostats','-v','info','-xerror',
+        '-protocol_whitelist','file','-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg',
+        '-i',str(path),'-map','0:a:0','-vn','-af',
+        'asetpts=N/SR/TB,silencedetect=noise=-35dB:d=0.14','-f','null','-'],
+        capture_output=True,check=True)
+    log=result.stderr.decode(errors='replace')
+    return [(float(end)-float(length),float(end)) for end,length in
+            re.findall(r'\[silencedetect[^\]]*\] silence_end: ([\de.+-]+) \| silence_duration: ([\de.+-]+)',log)]
+
+
 def candidates(entry):
+    from bisect import bisect_left
     t=prod.read(entry['transcript'])
     words=[w for s in t['segments'] for w in s['words'] if w['word'].strip()]
+    quiet=pauses(entry['path'])
+    ends=[b for a,b in quiet]
+    def handle(left,right,leading):
+        # The complete fade and an extra frame must fit in measured silence.
+        for j in range(bisect_left(ends,left),len(quiet)):
+            a,b=quiet[j]
+            if a>=right:break
+            lo=math.ceil(max(left,a)*FPS-1e-6)
+            hi=math.floor(min(right,b)*FPS+1e-6)
+            if hi-lo>=FADE+1:
+                spare=min(2 if leading else 3,hi-lo-FADE-1)
+                return (hi-FADE-1-spare if leading else lo+FADE+1+spare),spare
+        return None,0
     parts=[];start=0
     for i,w in enumerate(words):
         nxt=words[i+1] if i+1<len(words) else None
-        gap=nxt['start']-w['end'] if nxt else 1
-        if gap>=.55 or re.search(r'[?!.]["”\x27]*$',w['word'].strip()) or not nxt:
+        gap=(nxt['start'] if nxt else entry['duration'])-w['end']
+        token=w['word'].strip().rstrip('"”’'+chr(39))
+        if (gap>=.20 and re.search(r'[?!.。！？]$',token)
+                and not re.search(r'(?:\.{2,}|^(?:Mr|Mrs|Ms|Dr|Sr|Jr|Prof|vs|etc|[A-Z])\.)$',token,re.I)):
             if w['end']>words[start]['start']:parts.append((start,i))
             start=i+1
     indexed=[]
@@ -47,8 +76,9 @@ def candidates(entry):
             if confidence<.59 or len(set(text.lower().split()))<len(span)*.52:continue
             left=max(0,words[a-1]['end'] if a else 0)
             right=min(entry['duration'],words[b+1]['start'] if b+1<len(words) else entry['duration'])
-            lo=max(0,round((s-min(.12,max(0,s-left)/2))*FPS))
-            hi=min(math.floor(entry['duration']*FPS),round((e+min(.18,max(0,right-e)/2))*FPS))
+            lo,trimLeft=handle(max(left,s-.35),s,True)
+            hi,trimRight=handle(e,min(right,e+.40),False)
+            if lo is None or hi is None:continue
             reasons=[]
             if '?' in text:reasons.append('question')
             if HOOK.search(text):reasons.append('emphasis')
@@ -65,11 +95,10 @@ def candidates(entry):
             if re.search(r"\b(?:lost|terrified|laugh|cry|loved|afraid|joy|proud|scared)\b",text,re.I):
                 score+=.8
                 reasons.append('emotional detail')
-            if text[-1] not in '.!?”' and right-e<.55:continue
-            if re.search(r"\b(?:and|or|the|because|so|with|then|of|to)[,. ]*$",text,re.I):continue
+            if re.search(r"\b(?:and|or|the|because|so|with|then|of|to)[,.!? ”’]*$",text,re.I):continue
             lead=s-lo/FPS
             tail=hi/FPS-e
-            indexed.append(dict(lo=lo,hi=hi,source=entry['path'],transcript=entry['transcript'],quote=text,
+            indexed.append(dict(lo=lo,hi=hi,trimLeft=trimLeft,trimRight=trimRight,source=entry['path'],transcript=entry['transcript'],quote=text,
                        score=round(score,4),lead=lead,tail=tail,context=context,tone='expressive' if len(reasons)>1 else 'conversational',why=', '.join(reasons) or 'clear statement'))
     return sorted(indexed,key=lambda c:-c['score'])
 
@@ -141,6 +170,7 @@ def choose(inventory,target,exclude=(),theme='',keep=()):
         c=best[1];picked.append(c);use[c['source']]+=1
         if abs(goal-layout(picked)[1])<=tol:break
     for c in picked:c.pop('_keys',None)
+    prod.require(picked,'Not enough distinct complete speech for the chosen length')
     clips,frame,clean=layout(picked)
     prod.require(clips and abs(goal-frame)<=tol,'Not enough distinct complete speech for the chosen length')
     text=' '.join(c['quote'] for c in clips)
