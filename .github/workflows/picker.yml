@@ -1,0 +1,16 @@
+name: macOS episode panel checks
+on:
+  push:
+    branches: [desktop-3.0-verify]
+    paths: ['.github/workflows/picker.yml', '.github/panel.swift']
+permissions:
+  contents: read
+jobs:
+  panel:
+    runs-on: macos-15
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: swift .github/panel.swift
