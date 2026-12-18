@@ -26,14 +26,38 @@ def tokens(t):
 def pauses(path):
     """Decode once. Use real gaps in the audio, independent of ASR punctuation."""
     import subprocess
-    result=subprocess.run(['ffmpeg','-nostdin','-nostats','-v','info','-xerror',
-        '-protocol_whitelist','file','-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg',
-        '-i',str(path),'-map','0:a:0','-vn','-af',
-        'asetpts=N/SR/TB,silencedetect=noise=-35dB:d=0.14','-f','null','-'],
-        capture_output=True,check=True)
-    log=result.stderr.decode(errors='replace')
-    return [(float(end)-float(length),float(end)) for end,length in
-            re.findall(r'\[silencedetect[^\]]*\] silence_end: ([\de.+-]+) \| silence_duration: ([\de.+-]+)',log)]
+    import numpy as np
+    # FFmpeg log labels vary between builds. Inspect both channels directly
+    # on a 48 kHz clock. A quiet run can cross any number of read buffers.
+    rate=48000
+    threshold=10**(-35/20)
+    minimum=round(.14*rate)
+    args=['ffmpeg','-nostdin','-v','error','-xerror','-protocol_whitelist','file',
+          '-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg',
+          '-i',str(path),'-map','0:a:0','-vn','-ac','2','-ar',str(rate),'-f','f32le','-']
+    spans=[]
+    offset=0
+    start=None
+    with subprocess.Popen(args,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as decoder:
+        try:
+            while raw:=decoder.stdout.read(rate*8*4):
+                samples=np.frombuffer(raw,dtype='<f4').reshape(-1,2)
+                prod.require(np.isfinite(samples).all(),'invalid episode audio')
+                quiet=(np.abs(samples[:,0])<threshold)&(np.abs(samples[:,1])<threshold)
+                changes=np.flatnonzero(np.diff(quiet,prepend=start is not None))
+                for place in changes:
+                    pos=offset+int(place)
+                    if quiet[place]:
+                        start=pos
+                    else:
+                        if pos-start>=minimum:spans.append((start/rate,pos/rate))
+                        start=None
+                offset+=len(quiet)
+            prod.require(decoder.wait()==0 and offset,'cannot check episode pauses')
+        finally:
+            if decoder.poll() is None:decoder.kill()
+    if start is not None and offset-start>=minimum:spans.append((start/rate,offset/rate))
+    return spans
 
 
 def candidates(entry):
