@@ -42,6 +42,8 @@ def audit(app):
     for name in ('ctranslate2','faster_whisper','av','numpy','tokenizers','bs4','playwright'):
         check((sp/name/'__init__.py').is_file(),name)
     check(not (sp/'onnxruntime').exists(),'unexpected telemetry runtime')
+    guide=r/'app/Sizlecut-Guide.pdf'
+    check(guide.read_bytes().startswith(b'%PDF-') and guide.read_bytes()==(Path(__file__).resolve().parents[1]/'desktop/Sizlecut-Guide.pdf').read_bytes(),'guide missing or differs')
     entries=json.loads((r/'runtime.json').read_text())
     check(set(entries)=={str(f.relative_to(r)) for d in ('app','engine','model') for f in (r/d).rglob('*') if f.is_file()},'incomplete manifest')
     for name,h in entries.items():check(hashlib.sha256((r/name).read_bytes()).hexdigest()==h,name)

@@ -38,6 +38,7 @@ def check(home):
                 assert s.locator('option').all_text_contents()==['Auto',*dashboard.FAMILY]
                 return s
             assert p.locator('#primary').is_disabled()
+            click('How to use');assert p.evaluate("window.opened==='guide'")
             p.locator('#choose').click()
             assert p.evaluate("window.picked==='files'")
             p.locator('#folders').click()
@@ -56,6 +57,7 @@ def check(home):
             assert p.evaluate('request.manifest')==moments['manifest']
             send(review)
             assert 'music included' in p.locator('#monitor').inner_text()
+            click('Show in Finder');assert p.evaluate("window.opened==='folder'")
             click('Edit this reel','#controls');click('Keep 15.3 seconds')
             assert p.evaluate("request.kind==='copy' && request.delivery_id==='eight'")
             send(review)

@@ -48,6 +48,7 @@ async function pick(mode){
    draft.length=previous.length;draft.theme=previous.theme;inspector();
  }catch{receive({type:'home'});notify('Could not read that selection. Choose episodes with picture and sound.');}
 }
+$('guide').onclick=()=>api.show('guide');
 $('folders').onclick=()=>pick('folders');$('choose').onclick=()=>pick('files');$('new').onclick=()=>act('new');
 let speechTimer;
 function receive(e){
@@ -322,7 +323,7 @@ function evidence(){
   if(settings.platform!=='both'&&!key.startsWith(settings.platform))continue;
   b.append(button(label+' · '+(data.videos[key].bytes/1e6).toFixed(1)+' MB',()=>api.show(key)));
  }
- b.append(el('small','',data.track+' · '+data.artist));
+ b.append(button('Show in Finder',()=>api.show('folder')),el('small','',data.track+' · '+data.artist));
  const d=el('details');d.append(el('summary','','Music credit and timing'),
  el('p','',data.credit+' · '+data.license),el('p','',data.chosen+' for a '+data.tone+'. Music peaks at '+mm(data.peak)+'. Average distance to the beat '+data.timing.map(t=>Number(t).toFixed(2)+'s').join(' → ')+'.'),button('Show music credit',()=>api.show('credit'),'mini'));
  b.append(d);

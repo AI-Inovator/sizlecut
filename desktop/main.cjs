@@ -179,7 +179,17 @@ else {
       void start(input);
     });
     ipcMain.on('show',async (e,key)=>{
-      if(!approved(e)||!delivered||working)return;
+      if(!approved(e))return;
+      if(key==='guide'){
+        try{
+          const file='app/Sizlecut-Guide.pdf';
+          const manifest=JSON.parse(fs.readFileSync(path.join(resources,'runtime.json'),'utf8'));
+          const pdf=path.join(resources,file);
+          if(await digest(pdf)!==manifest[file]||await shell.openPath(pdf))throw Error('guide');
+        }catch{dialog.showErrorBox('How to use','The guide could not be verified or opened.');}
+        return;
+      }
+      if(!delivered||working)return;
       try{const verified=await release(root,delivered.dir);if(key==='credit')shell.showItemInFolder(path.join(verified.dir,'MUSIC_LICENSE.md'));
         else if(['youtube-1080','instagram-reels'].includes(key))await shell.openPath(verified.files[key]);
         else shell.showItemInFolder(verified.files['youtube-1080']);}

@@ -32,7 +32,7 @@ def resources(res,cache):
         dst=res/folder
         if dst.exists():shutil.rmtree(dst)
         dst.mkdir(parents=True)
-    for sub,types in [('scripts',('.py','.json')),('references',('.md',)),('desktop',('.js','.cjs','.css','.json','.html'))]:
+    for sub,types in [('scripts',('.py','.json')),('references',('.md',)),('desktop',('.js','.cjs','.css','.json','.html','.pdf'))]:
         for f in (SRC/sub).iterdir():
             if f.suffix in types:shutil.copy2(f,res/('app' if sub=='desktop' else 'engine/'+sub)/f.name)
     for name,h in json.loads((SRC/'scripts/model.json').read_text()).items():
