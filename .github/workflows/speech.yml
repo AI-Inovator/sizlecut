@@ -1,0 +1,37 @@
+name: Apple silicon speech benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [desktop-3.0-verify]
+    paths: ['.github/speech.py', '.github/workflows/speech.yml']
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare pinned runtime and verified model
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          base64 -D -i desktop/Sizlecut.icns.b64 -o desktop/Sizlecut.icns
+          echo "18e882b78ca6955a8aab35aac6399e661388ebd83a5d28c60ef81e0657935f5b  desktop/Sizlecut.icns" | shasum -a 256 -c -
+          python3 -B tools/build.py
+          r="$PWD/dist/Sizlecut.app/Contents/Resources"
+          export SSL_CERT_FILE="$r/python/lib/python3.12/site-packages/certifi/cacert.pem"
+          export SIZLECUT_MODEL="$RUNNER_TEMP/speech"
+          "$r/python/bin/python3.12" -B "$r/engine/scripts/model_cache.py" > "$RUNNER_TEMP/speech.log"
+      - name: Baseline then change one setting per trial
+        run: |
+          set -euo pipefail
+          r="$PWD/dist/Sizlecut.app/Contents/Resources"
+          export PATH="$r/media/bin:$PATH" SIZLECUT_MODEL="$RUNNER_TEMP/speech"
+          export OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+          "$r/python/bin/python3.12" -B .github/speech.py
