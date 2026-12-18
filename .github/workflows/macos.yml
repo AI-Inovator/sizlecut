@@ -79,3 +79,31 @@ jobs:
           set -euo pipefail
           /usr/bin/codesign --verify --deep --strict --verbose=4 dist/Sizlecut.app
           /usr/bin/codesign --verify --deep --strict --verbose=4 "$RUNNER_TEMP/Test Applications/Sizlecut.app"
+      - name: Check packaged episode inference on generated speech
+        run: |
+          set -euo pipefail
+          r="$PWD/dist/Sizlecut.app/Contents/Resources"
+          export SIZLECUT_MODEL="$RUNNER_TEMP/Test Home/Library/Caches/Sizlecut/large-v3-turbo-4df90f75"
+          export PATH="$r/media/bin:$PATH" PYTHONPATH="$r/engine/scripts" OMP_NUM_THREADS=3
+          /usr/bin/say -r 150 -o "$RUNNER_TEMP/voice.aiff" "On the first morning, we counted forty people before breakfast. By the end of summer we needed a second platform."
+          ffmpeg -v error -i "$RUNNER_TEMP/voice.aiff" -c:a aac "$RUNNER_TEMP/voice.m4a"
+          "$r/python/bin/python3.12" -B - <<'PY'
+          import os, transcribe
+          from pathlib import Path
+          model=transcribe.load_model(episode=True)
+          print('Episode precision',model.model.compute_type)
+          assert 'int8' in model.model.compute_type
+          progress=[]
+          result=transcribe.transcribe(model,Path(os.environ['RUNNER_TEMP'])/'voice.m4a',
+                                       progress=lambda done,total:progress.append(done))
+          assert progress and progress[-1]>0 and result['segments'][0]['words']
+          print('PASS packaged offline transcription and progress')
+          PY
+          /usr/bin/codesign --verify --deep --strict dist/Sizlecut.app
+      - name: Verify temporary ZIP and record size and digest without uploading
+        run: |
+          set -euo pipefail
+          z="$RUNNER_TEMP/Sizlecut-Fix-Round-arm64.zip"
+          python3 -B tools/archive.py dist/Sizlecut.app "$z"
+          echo "ZIP_BYTES=$(stat -f %z "$z")"
+          shasum -a 256 "$z"
