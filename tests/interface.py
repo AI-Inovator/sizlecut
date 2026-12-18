@@ -1,7 +1,8 @@
 """Packaged dashboard, real local media and a small substitute for the Electron bridge."""
 from workflow import *
 import dashboard,monitor,base64
-from playwright.sync_api import sync_playwright
+import time
+from playwright.sync_api import expect, sync_playwright
 def check(home):
     root,src=fixture(home)
     with patch.object(engine.transcribe,'load_model',return_value=object()),patch.object(engine.transcribe,'transcribe',side_effect=speech),contextlib.chdir(root):
@@ -72,8 +73,15 @@ def check(home):
             send(moments);tab('Music');menu().select_option('Smooth jazz');click('＋ Match a song on this Mac')
             click('Approve these moments');assert p.evaluate("request.settings.genre==='Smooth jazz'")
             send(review);tab('Music');menu()
-            p.wait_for_function("document.querySelector('#player').readyState>1")
-            p.locator('#play').click();p.wait_for_function('!document.querySelector("video").paused')
+            # Poll via the automation protocol. wait_for_function uses in-page eval.
+            player=p.locator('#player')
+            deadline=time.monotonic()+4.5
+            while player.evaluate('video => video.readyState')<2:
+                if time.monotonic()>=deadline:
+                    raise AssertionError('The checked reel did not load a video frame')
+                time.sleep(.05)
+            p.locator('#play').click()
+            expect(player).to_have_js_property('paused',False,timeout=4500)
             p.locator('#play').click();p.locator('#next').click()
             assert p.locator('#picture .clip img').count()==2
             assert p.evaluate("document.querySelector('#wave canvas').getContext('2d').getImageData(0,0,500,150).data.some(x=>x>0)")
