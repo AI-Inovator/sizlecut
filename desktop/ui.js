@@ -36,11 +36,11 @@ function showEmpty(title,message,btn=null){
  const target=$('empty');target.hidden=false;target.replaceChildren(busy?el('div','spin'):icon(paths.film,42),el('h2','',title),el('p','',message));
  if(btn)target.append(btn);
 }
-async function pick(){
+async function pick(mode){
  if(busy||!['home','draft'].includes(data.type))return;
  busy=true;showEmpty('Reading episodes','Preparing your media pool…');
  try{
-   const a=await api.pick();
+   const a=await api.pick(mode==='folders'?'folders':'files');
    if(!a){busy=false;return draw();}
    if(!a.media.length){receive({type:'home'});return notify('No episodes found in that selection.');}
    const previous=draft,prior={...settings};
@@ -48,7 +48,7 @@ async function pick(){
    draft.length=previous.length;draft.theme=previous.theme;inspector();
  }catch{receive({type:'home'});notify('Could not read that selection. Choose episodes with picture and sound.');}
 }
-$('choose').onclick=pick;$('new').onclick=()=>act('new');
+$('folders').onclick=()=>pick('folders');$('choose').onclick=()=>pick('files');$('new').onclick=()=>act('new');
 let speechTimer;
 function receive(e){
  clearInterval(speechTimer);
@@ -88,6 +88,7 @@ function receive(e){
 }
 function draw(){
  $('new').disabled=busy;$('choose').disabled=busy||!['home','draft'].includes(data.type);
+ $('folders').disabled=$('choose').disabled;
  $('choose').textContent=pool.length?'Change':'Choose episodes';
  $('status').textContent=({home:'On this Mac',draft:'Ready to start',moments:'Your approval',review:'Waiting for your review',accepted:'✓ Reel ready',blocked:'Paused',length:'Choose a length'})[data.type]||'';
  $('version').textContent=data.version?'Version '+data.version+(data.round?' · Round '+data.round:''):'';
@@ -97,7 +98,7 @@ function mediaPool(){
  $('count').textContent=pool.length||'';
  $('folder').replaceChildren(icon(paths.folder),el('span','',folder||'Episodes'));
  $('media').replaceChildren();
- if(!pool.length)$('media').append(el('p','hint','Choose a folder or individual episodes.'));
+ if(!pool.length)$('media').append(el('p','hint','Command-click several videos, or choose a folder. If a video is grey, try its folder to see why.'));
  pool.forEach((m,i)=>{
    const b=button('',()=>{source=i;loadMonitor(true);mediaPool();timeline();},source===i?'on':'');
    const desc=el('span','truncate',m.name);desc.title=m.name;

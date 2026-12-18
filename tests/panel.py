@@ -95,3 +95,30 @@ if __name__=='__main__':
     if len(sys.argv)>1:test(Path(sys.argv[1]).resolve())
     else:
         with tempfile.TemporaryDirectory() as t:test(Path(t).resolve())
+
+def picker_test():
+    from types import SimpleNamespace
+    assert monitor.cloud_only(Path('.sample.mp4.icloud'),SimpleNamespace(st_flags=0))
+    assert monitor.cloud_only(Path('sample.mp4'),SimpleNamespace(st_flags=0x40000000))
+    with tempfile.TemporaryDirectory() as d:
+        base=Path(d).resolve()
+        root=base/'Productions'
+        root.mkdir()
+        folder=base/'shows'
+        folder.mkdir()
+        paths=[]
+        for j,name in enumerate(['one.mp4','two.MP4','three.cut.Mp4','four temp.mp4']):
+            f=folder/name
+            subprocess.run(['ffmpeg','-v','error','-f','lavfi','-i','testsrc2=s=240x120:r=15:d=1','-f','lavfi','-i',
+                            f'sine=frequency={370+j*20}:duration=1','-c:a','aac','-c:v','libx264',str(f)],check=True)
+            paths.append(str(f))
+        (folder/'.waiting.mp4.icloud').touch()
+        (folder/'broken.mp4').write_bytes(b'bad video')
+        (folder/'alias.mp4').symlink_to(paths[0])
+        for selection in (paths,[str(folder)]):
+            result=monitor.pick(root,selection)
+            assert sorted(result['accepted'])==sorted(paths) and len(result['media'])==4
+            assert all(m['name']==Path(f).name for m,f in zip(result['media'],result['accepted']))
+        assert all(any(k in warning for warning in result['skipped']) for k in ['waiting','broken','alias'])
+        print('PASS placeholders, mixed extensions, compound names, four valid MP4s retained with bad neighbors')
+if __name__=='__main__':picker_test()

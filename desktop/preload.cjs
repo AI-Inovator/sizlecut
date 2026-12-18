@@ -1,6 +1,6 @@
 const {contextBridge,ipcRenderer}=require('electron');
 contextBridge.exposeInMainWorld('sizlecut',{
-  pick:()=>ipcRenderer.invoke('pick'),
+  pick:mode=>ipcRenderer.invoke('pick',mode),
   genres:()=>ipcRenderer.invoke("genres"),audio:clear=>ipcRenderer.invoke("audio",clear),
   act:data=>ipcRenderer.send('action',data),
   show:key=>ipcRenderer.send('show',key),

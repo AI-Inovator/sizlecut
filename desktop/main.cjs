@@ -149,29 +149,26 @@ else {
     session.defaultSession.setPermissionCheckHandler(()=>false);
     session.defaultSession.webRequest.onBeforeRequest({urls:['http://*/*','https://*/*','ws://*/*','wss://*/*']},(_r,cb)=>cb({cancel:true}));
     Menu.setApplicationMenu(Menu.buildFromTemplate([{label:'Sizlecut',submenu:[{role:'about'},{type:'separator'},{role:'hide'},{role:'quit'}]},{role:'editMenu'},{role:'windowMenu'}]));
-    ipcMain.handle('pick',async e=>{
+    ipcMain.handle('pick',async(e,mode)=>{
       if(!approved(e)||working)return;
-      const result=await dialog.showOpenDialog(win,{title:'Choose episodes',buttonLabel:'Choose episodes',
-        properties:['openFile','openDirectory','multiSelections'],filters:[{name:'Episodes',extensions:['mp4','mov','m4v','mkv','webm','avi','mpg','mpeg']}]});
-      if(result.canceled||working)return;
-      const paths=[];
-      function walk(f){
-        const info=fs.lstatSync(f);
-        if(info.isSymbolicLink() || f===root || path.basename(f).startsWith('.'))return;
-        if(info.isDirectory()){
-          if(fs.existsSync(path.join(f,'project_state.json')) || fs.existsSync(path.join(f,'DELIVERY.json')))return;
-          for(const sub of fs.readdirSync(f))walk(path.join(f,sub));
-        }else if(info.isFile()&&/\.(mp4|mov|m4v|mkv|webm|avi|mpg|mpeg|mxf)$/i.test(f)&&!/(?:^|[_. -])(?:sizlecut|sizzle.reel|youtube-1080|instagram-reels|temp|partial)(?:[_. -]|$)/i.test(path.basename(f)))paths.push(f);
-      }
-      result.filePaths.forEach(walk);
-      selection=[...new Set(paths)];
-      delivered=null;media.revoke();
-      if(!selection.length)return {media:[],folder:''};
+      const folders=mode==='folders';
       working=true;
       try{
+        const result=await dialog.showOpenDialog(win,{
+          title:folders?'Choose episode folders':'Choose episodes · Command-click to select several',
+          buttonLabel:folders?'Use folders':'Use episodes',
+          properties:[folders?'openDirectory':'openFile','multiSelections']});
+        if(result.canceled)return;
         await checkFiles();
-        folder=path.basename(fs.statSync(result.filePaths[0]).isDirectory()?result.filePaths[0]:path.dirname(selection[0]));
-        const a=await launch('monitor',{paths:selection},false);
+        const {accepted,skipped,...a}=await launch('monitor',{selection:result.filePaths},false);
+        if(skipped.length){
+          await dialog.showMessageBox(win,{type:'info',message:accepted.length+' usable episodes. '+skipped.length+' items skipped.',
+            detail:skipped.join('\n'),buttons:['OK']});
+        }
+        if(!accepted.length)return;
+        selection=accepted;
+        delivered=null;media.revoke();
+        folder=path.basename(path.dirname(selection[0]));
         return {...a,media:media.sources(a.media,selection),folder};
       }finally{working=false;}
     });

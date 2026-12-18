@@ -22,7 +22,7 @@ def check(home):
         for w,h in [(1480,900),(1024,680)]:
             p=browser.new_page(viewport={'width':w,'height':h});p.set_default_timeout(4500)
             errors=[];p.on('pageerror',lambda x:errors.append(str(x)))
-            p.add_init_script("""window.sizlecut={observe:fn=>window.send=fn,act:d=>window.request=d,genres:async()=>("""+json.dumps(dashboard.FAMILIES)+"""),audio:async()=> 'my track.mp3', pick:async()=>window.assets,show:key=>window.opened=key}""")
+            p.add_init_script("""window.sizlecut={observe:fn=>window.send=fn,act:d=>window.request=d,genres:async()=>("""+json.dumps(dashboard.FAMILIES)+"""),audio:async()=> 'my track.mp3', pick:async mode=>{window.picked=mode;return window.assets},show:key=>window.opened=key}""")
             p.goto(entry)
             p.evaluate('([a,v,l])=>{window.assets=a;window.files=v;window.reels=l}',[graph,v,library])
             def send(event):
@@ -39,6 +39,9 @@ def check(home):
                 return s
             assert p.locator('#primary').is_disabled()
             p.locator('#choose').click()
+            assert p.evaluate("window.picked==='files'")
+            p.locator('#folders').click()
+            assert p.evaluate("window.picked==='folders'")
             assert p.locator('#folder').inner_text()=='My episodes' and p.locator('#primary').is_disabled()
             assert p.locator('#controls .active').first.inner_text()=='Both'
             click('Use the two-minute default');assert p.locator('#primary').is_enabled()

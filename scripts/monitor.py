@@ -25,6 +25,7 @@ def probe(path):
     data=json.loads(subprocess.check_output(['ffprobe','-v','error','-protocol_whitelist','file',
         '-format_whitelist','mov,matroska,webm,avi,mpeg,mpegts,asf,flv,ogg','-show_format','-show_streams','-of','json',str(path)],timeout=45))
     v=next(s for s in data['streams'] if s['codec_type']=='video' and not s.get('disposition',{}).get('attached_pic'))
+    if not any(s['codec_type']=='audio' for s in data['streams']):raise ValueError('no audio')
     tags=data['format'].get('tags',{})
     return dict(path=path,duration=float(data['format']['duration']),width=v['width'],height=v['height'],rate=v['r_frame_rate'],tags={k.lower():v for k,v in tags.items()})
 def generate(root,data):
@@ -34,7 +35,10 @@ def generate(root,data):
     def cached(f,t=0,n=1,d=1):
         tile=tiles/digest([str(f),os.stat(f).st_mtime_ns,t,n,d])
         if tile.exists():return tile.read_text()
-        result=capture(f,t,n,d)
+        try:result=capture(f,t,n,d)
+        except (OSError,subprocess.SubprocessError):
+            if data.get('picking'):return None
+            raise
         if result:tile.write_text(result)
         return result
     media=[dict(name=Path(r['path']).name,thumb=cached(r['path'],min(2,r['duration']/3)),
@@ -55,4 +59,50 @@ def generate(root,data):
         if thumb:(tiles/digest(data['key'])).write_text(thumb)
         event['thumb']=thumb
     return dict(event,strips=strips,wave=wave)
-if __name__=='__main__':print(json.dumps(generate(Path.cwd(),json.load(sys.stdin))))
+
+def cloud_only(path,info):
+    # Darwin SF_DATALESS, including modern File Provider placeholders without a suffix.
+    return path.name.lower().endswith('.icloud') or bool(getattr(info,'st_flags',0)&0x40000000)
+
+def pick(root,selection):
+    import stat
+    skipped=[];rows=[];seen=set()
+    def walk(f):
+        def skip(reason):skipped.append(f.name+' — '+reason)
+        try:
+            info=f.lstat()
+            if stat.S_ISLNK(info.st_mode):return skip('This is a link. Select the original file.')
+            if cloud_only(f,info):return skip('Only in cloud storage. This Mac has no local copy.')
+            if f.name.startswith('.'):return skip('Hidden item.')
+            if root==f or root in f.parents:return skip('This is part of a saved Sizlecut project.')
+            if f in seen:return skip('Already selected.')
+            seen.add(f)
+            if stat.S_ISDIR(info.st_mode):
+                if (f/'project_state.json').exists() or (f/'DELIVERY.json').exists():
+                    return skip('Saved project folder. Choose source episodes.')
+                children=sorted(f.iterdir())
+                if not children:return skip('Empty folder.')
+                for child in children:walk(child)
+                return
+            if not stat.S_ISREG(info.st_mode):return skip('Not a regular file.')
+            if f.suffix.lower() not in {'.mp4','.mov','.m4v','.mkv','.avi','.webm','.mpg','.mpeg'}:
+                return skip('Unsupported file type. Choose a video such as MP4 or MOV.')
+            if f.name.lower() in {'instagram-reels.mp4','youtube-1080.mp4'}:
+                return skip('This looks like a finished reel. Choose a source episode.')
+            if not info.st_size:return skip('Empty file.')
+            r=probe(str(f))
+            if not 0<r['duration']<1e8 or not r['width'] or not r['height']:return skip('No playable video.')
+            rows.append(r)
+        except PermissionError:skip('This Mac cannot read it with the current permissions.')
+        except FileNotFoundError:skip('File no longer available.')
+        except StopIteration:skip('No video picture.')
+        except (ValueError,KeyError):skip('Missing sound or timing information.')
+        except subprocess.TimeoutExpired:skip('The video took too long to open.')
+        except (OSError,subprocess.CalledProcessError):skip('Could not read this video. It may be incomplete.')
+    for raw in selection:walk(Path(raw))
+    event=generate(root,dict(rows=rows,picking=True)) if rows else dict(type='media',media=[])
+    return dict(event,accepted=[r['path'] for r in rows],skipped=skipped)
+
+if __name__=='__main__':
+    data=json.load(sys.stdin)
+    print(json.dumps(pick(Path.cwd(),data['selection']) if 'selection' in data else generate(Path.cwd(),data)))
