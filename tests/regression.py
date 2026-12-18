@@ -189,6 +189,13 @@ def audio_checks():
         r=ref.copy()
         r[int(start_s*n):int(end_s*n)]=0
         assert bed(.2*r,r) == expected,(start_s,end_s)
+    speech[5*n:6*n]=0
+    def audited(track):
+        return gate.bed_evidence(speech+track,speech,ref,plan,.1,require_gaps=True)["pass"]
+    assert audited(.2*ref)
+    quiet=.2*ref
+    quiet[5*n:6*n]=.04*ref[5*n:6*n]
+    assert not audited(quiet)
     print("PASS wrong, quiet, muted, cards only, six-second gap, missing peak and natural pauses")
 
 def rejection_tests():
